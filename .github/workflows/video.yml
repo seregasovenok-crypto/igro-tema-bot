@@ -27,9 +27,19 @@ jobs:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
       - run: pip install -r requirements-video.txt
-      - run: python video.py
+      - name: Ролик 1
+        run: python video.py
         env:
           VIDEO_NEWS: ${{ github.event.inputs.news || '3' }}
+          VIDEO_SKIP: "0"
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL || '@IgRo_Tema' }}
+          TELEGRAM_VIDEO_CHAT: ${{ secrets.TELEGRAM_VIDEO_CHAT }}
+      - name: Ролик 2 (другие новости)
+        run: python video.py
+        env:
+          VIDEO_NEWS: ${{ github.event.inputs.news || '3' }}
+          VIDEO_SKIP: ${{ github.event.inputs.news || '3' }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL || '@IgRo_Tema' }}
           TELEGRAM_VIDEO_CHAT: ${{ secrets.TELEGRAM_VIDEO_CHAT }}
@@ -40,11 +50,15 @@ jobs:
           retention-days: 14
       - name: Положить свежий ролик в ветку videos
         run: |
-          mkdir -p /tmp/pub && cp out/*.mp4 /tmp/pub/latest.mp4 && cp out/caption.txt /tmp/pub/caption.txt
+          mkdir -p /tmp/pub
+          for n in 1 2; do
+            f=$(ls out/igro_tema_*_$n.mp4 2>/dev/null | head -1)
+            [ -n "$f" ] && cp "$f" /tmp/pub/latest_$n.mp4 && cp out/caption_$n.txt /tmp/pub/caption_$n.txt
+          done
           cd /tmp/pub
           git init -q -b videos
           git config user.name "autopost-bot"
           git config user.email "actions@users.noreply.github.com"
-          printf '# Свежий ролик для TikTok\n\n[Скачать latest.mp4](latest.mp4) → кнопка «Download raw file».\nОписание и хэштеги: [caption.txt](caption.txt)\n' > README.md
+          printf '# Свежие ролики для TikTok\n\nРолик 1: [latest_1.mp4](latest_1.mp4), описание [caption_1.txt](caption_1.txt)\nРолик 2: [latest_2.mp4](latest_2.mp4), описание [caption_2.txt](caption_2.txt)\n\nСкачать: открыть файл → «Download raw file».\n' > README.md
           git add -A && git commit -q -m "Ролик $(date -u +%Y-%m-%d)"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" videos

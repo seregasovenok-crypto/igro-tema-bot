@@ -34,6 +34,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 STATE_FILE = os.path.join(ROOT, "data", "state.json")
 OUT_DIR = os.environ.get("VIDEO_OUT", "out")
 N_NEWS = int(os.environ.get("VIDEO_NEWS", "3"))
+SKIP = int(os.environ.get("VIDEO_SKIP", "0"))  # для второго ролика: пропустить новости первого
 VOICE = os.environ.get("VIDEO_VOICE", "ru-RU-DmitryNeural")
 VOICE_RATE = os.environ.get("VIDEO_VOICE_RATE", "+8%")
 HOURS = int(os.environ.get("VIDEO_HOURS", "26"))
@@ -81,18 +82,23 @@ def gather_news():
     pool = posted + [q for q in state.get("queue", []) if q.get("title")]
     pool = [p for p in pool if not (p.get("expires") and p["expires"] < now)]
     pool.sort(key=lambda p: (KIND_ORDER.get(p["kind"], 9), -p.get("priority", 0)))
-    picked, titles = [], set()
-    # первый проход: по одной лучшей новости каждого типа (халява, скидка, бета, релиз),
-    # второй: добираем самыми важными
-    for first_pass in (True, False):
-        kinds = {p["kind"] for p in picked}
-        for p in pool:
-            t = p["title"].lower()
-            if len(picked) >= N_NEWS or t in titles or (first_pass and p["kind"] in kinds):
-                continue
-            picked.append(p)
-            titles.add(t)
-            kinds.add(p["kind"])
+    # раскладываем по кругу: халява, скидка, бета, релиз, снова халява… чтобы в каждом ролике был микс
+    need = N_NEWS + SKIP
+    by_kind = {}
+    titles = set()
+    for p in pool:
+        t = p["title"].lower()
+        if t in titles:
+            continue
+        titles.add(t)
+        by_kind.setdefault(p["kind"], []).append(p)
+    order = sorted(by_kind, key=lambda k: KIND_ORDER.get(k, 9))
+    picked = []
+    while len(picked) < need and any(by_kind.values()):
+        for k in order:
+            if by_kind[k] and len(picked) < need:
+                picked.append(by_kind[k].pop(0))
+    picked = picked[SKIP:SKIP + N_NEWS]
     picked.sort(key=lambda p: KIND_ORDER.get(p["kind"], 9))
     return picked
 
@@ -619,10 +625,10 @@ def main():
         part, has_voice = render_segment(seg, i, work, *voices[i], art=art, arts=good)
         parts.append(part)
         voiced = voiced and has_voice
-    out = os.path.join(OUT_DIR, f"igro_tema_{date:%Y%m%d_%H%M}.mp4")
+    out = os.path.join(OUT_DIR, f"igro_tema_{date:%Y%m%d}_{SKIP // max(N_NEWS, 1) + 1}.mp4")
     concat(parts, out)
     caption = build_caption(news)
-    with open(os.path.join(OUT_DIR, "caption.txt"), "w", encoding="utf-8") as f:
+    with open(os.path.join(OUT_DIR, f"caption_{SKIP // max(N_NEWS, 1) + 1}.txt"), "w", encoding="utf-8") as f:
         f.write(caption)
     if not os.environ.get("VIDEO_KEEP_WORK"):
         shutil.rmtree(work, ignore_errors=True)
