@@ -58,6 +58,10 @@ def epic_free():
                     if (o.get("discountSetting") or {}).get("discountPercentage") == 0]
         if not free_now:
             continue
+        # настоящая раздача: игра обычно платная. Free-to-play и «подарки» внутри игр пропускаем
+        orig = ((g.get("price") or {}).get("totalPrice") or {}).get("originalPrice") or 0
+        if orig <= 0 or g.get("offerType") not in (None, "BASE_GAME", "BUNDLE", "OTHERS"):
+            continue
         end = _iso_to_ts(free_now[0].get("endDate"))
         if end and end < now:
             continue
