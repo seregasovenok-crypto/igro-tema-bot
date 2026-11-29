@@ -1,18 +1,6 @@
 {
  "queue": [
   {
-   "key": "gog-sale-1207659002-26 ₽",
-   "kind": "discount",
-   "title": "Hitman 2: Silent Assassin",
-   "text": "Скидка −90%. GOG без DRM, игра навсегда ваша.",
-   "url": "https://www.gog.com/ru/game/hitman_2_silent_assassin",
-   "image": "https://images.gog-statics.com/a2b90a3c1e0ebc0d294d862ee9992fd9b48f74e3adde6453b76145c7ca413776.png",
-   "price": "26 ₽ вместо 269 ₽",
-   "expires": 1796132309,
-   "priority": 80,
-   "found": 1795959508
-  },
-  {
    "key": "gog-sale-1757179626-39 ₽",
    "kind": "discount",
    "title": "Hitman: Absolution",
@@ -122,6 +110,19 @@
    "expires": 1796132309,
    "priority": 76,
    "found": 1795959508
+  },
+  {
+   "key": "gog-sale-1390579243-356 ₽",
+   "kind": "discount",
+   "store": "GOG",
+   "title": "DOOM (2016)",
+   "text": "Скидка −80%. GOG без DRM, игра навсегда ваша.",
+   "url": "https://www.gog.com/ru/game/doom_2016",
+   "image": "https://images.gog-statics.com/82a7cd303997644e10450fad1be3a3666f5cb0cfbc1fa44b38b429e607e64426.png",
+   "price": "356 ₽ вместо 1 783 ₽",
+   "expires": 1796157538,
+   "priority": 75,
+   "found": 1795984736
   },
   {
    "key": "gog-sale-1711230643-713 ₽",
@@ -528,6 +529,19 @@
    "found": 1795959508
   },
   {
+   "key": "steam-sale-1874880-1796396400",
+   "kind": "discount",
+   "store": "Steam",
+   "title": "Arma Reforger",
+   "text": "Скидка −30%.",
+   "url": "https://store.steampowered.com/app/1874880/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1874880/header.jpg?t=1793882747",
+   "price": "1 883 ₽ вместо 2 690 ₽",
+   "expires": 1796396400,
+   "priority": 55,
+   "found": 1795984736
+  },
+  {
    "key": "steam-sale-1086940-1796061600",
    "kind": "discount",
    "title": "Baldur's Gate 3",
@@ -536,18 +550,6 @@
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040",
    "price": "1 399 ₽ вместо 1 999 ₽",
    "expires": 1796061600,
-   "priority": 55,
-   "found": 1795959508
-  },
-  {
-   "key": "rss-https://www.igromania.ru/news/170298/subnautica-2-poluchila-trejler-obnovleniya-tar-trek-reliz-1-dekabrya/",
-   "kind": "news",
-   "title": "Subnautica 2 получила трейлер обновления Tar Trek — релиз 1 декабря",
-   "text": "Разработчики Subnautica 2 показали трейлер большого обновления Tar Trek, которое выйдет 1 декабря. Главной новинкой станет мрачнейший регион из всех, что существуют в игре.",
-   "url": "https://www.igromania.ru/news/170298/subnautica-2-poluchila-trejler-obnovleniya-tar-trek-reliz-1-dekabrya/",
-   "image": "https://newcdn.igromania.ru//r/911eb909f4b56d6ae60596aabc224fd7/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/29/8f33d921-5f22-4494-a0d1-5174158edfe1.jpg",
-   "price": null,
-   "expires": 1796132313,
    "priority": 55,
    "found": 1795959508
   },
@@ -855,6 +857,45 @@
    "priority": 55,
    "image": "https://images.stopgame.ru/news/2026/11/27/IEWvjih.jpg",
    "text": "Французская студия Deep Denizens при поддержке издателя Kwalee объявила дату релиза своего дебютного проекта. Как следует из свежего трейлера, данжен-кроулер HARK THE GHOUL стартует в начале следующего года, а если точнее 21 января.… […]"
+  },
+  "gog-sale-1207659002-26 ₽": {
+   "at": 1795984741,
+   "t": "hitman2silentassassin",
+   "title": "Hitman 2: Silent Assassin",
+   "kind": "discount",
+   "store": "GOG",
+   "url": "https://www.gog.com/ru/game/hitman_2_silent_assassin",
+   "price": "26 ₽ вместо 269 ₽",
+   "expires": 1796132309,
+   "priority": 80,
+   "image": "https://images.gog-statics.com/a2b90a3c1e0ebc0d294d862ee9992fd9b48f74e3adde6453b76145c7ca413776.png",
+   "text": "Скидка −90%. GOG без DRM, игра навсегда ваша."
+  },
+  "steam-release-4881420": {
+   "at": 1795984802,
+   "t": "engardegambit",
+   "title": "En Garde Gambit",
+   "kind": "release",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/4881420/",
+   "price": "192 ₽",
+   "expires": 1796243937,
+   "priority": 60,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4881420/9f04874b2796ca0f17aedbae24ead9522ef53f63/header.jpg?t=1795965670",
+   "text": "Новинка уже доступна."
+  },
+  "rss-https://www.igromania.ru/news/170298/subnautica-2-poluchila-trejler-obnovleniya-tar-trek-reliz-1-dekabrya/": {
+   "at": 1795984862,
+   "t": "subnautica2получилатрейлеробновленияtartrekрелиз1декабря",
+   "title": "Subnautica 2 получила трейлер обновления Tar Trek — релиз 1 декабря",
+   "kind": "news",
+   "store": null,
+   "url": "https://www.igromania.ru/news/170298/subnautica-2-poluchila-trejler-obnovleniya-tar-trek-reliz-1-dekabrya/",
+   "price": null,
+   "expires": 1796132313,
+   "priority": 55,
+   "image": "https://newcdn.igromania.ru//r/911eb909f4b56d6ae60596aabc224fd7/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/29/8f33d921-5f22-4494-a0d1-5174158edfe1.jpg",
+   "text": "Разработчики Subnautica 2 показали трейлер большого обновления Tar Trek, которое выйдет 1 декабря. Главной новинкой станет мрачнейший регион из всех, что существуют в игре."
   }
  }
 }
