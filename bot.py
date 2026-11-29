@@ -150,10 +150,14 @@ def main():
     per_run = int(os.environ.get("POSTS_PER_RUN", "3"))
     gap = int(os.environ.get("POST_GAP_SECONDS", "60"))
     posted, attempts = 0, 0
+    used_kinds = set()
     # битая картинка или отказ Telegram: берём следующий, но не больше per_run*2 попыток
     while state["queue"] and posted < per_run and attempts < per_run * 2:
         attempts += 1
-        p = state["queue"].pop(0)
+        # разнообразие: за один запуск стараемся не ставить два поста одного типа подряд
+        idx = next((i for i, q in enumerate(state["queue"]) if q["kind"] not in used_kinds), 0)
+        p = state["queue"].pop(idx)
+        used_kinds.add(p["kind"])
         if dry:
             print(f"\n----- ПОСТ {posted + 1} (DRY RUN) -----\n" + p["image"] + "\n" + caption(p))
             posted += 1
