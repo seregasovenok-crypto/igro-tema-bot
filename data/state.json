@@ -318,6 +318,32 @@
    "found": 1795959508
   },
   {
+   "key": "steam-release-5575840",
+   "kind": "release",
+   "store": "Steam",
+   "title": "ОЛОИД - мистическая визуальная новелла",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5575840/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575840/0ec18e45d610b0d51e2204c5fa7702a483b4d884/header_russian.jpg?t=1795986181",
+   "price": "224 ₽",
+   "expires": 1796250913,
+   "priority": 60,
+   "found": 1795991712
+  },
+  {
+   "key": "steam-release-5439690",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Sternenreich",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5439690/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5439690/41f75c2cc146ef2c4645ac386022a565421eb78f/header.jpg?t=1795977335",
+   "price": "170 ₽",
+   "expires": 1796250913,
+   "priority": 60,
+   "found": 1795991712
+  },
+  {
    "key": "steam-release-5298480",
    "kind": "release",
    "store": "Steam",
