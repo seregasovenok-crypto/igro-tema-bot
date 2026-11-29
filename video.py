@@ -179,7 +179,6 @@ def build_script(news, date):
         "kind": "intro",
         "voice": f"{hook} {n} новости, которые нельзя пропустить. Смотри до конца!",
         "title": f"{n} ИГРОВЫЕ НОВОСТИ ДНЯ",
-        "date": f"{date.day} {MONTHS[date.month - 1]}",
     }]
     for i, p in enumerate(news, 1):
         segments.append({
@@ -353,9 +352,41 @@ def draw_gamepad(d, cx, cy, s, fill, hole):
         d.ellipse([bx - r, by - r, bx + r, by + r], fill=hole)
 
 
-def background(seg, art):
-    """Фон: размытая обложка игры, иначе градиент с геймпадом."""
+def collage(arts):
+    """Фон для начала и конца: наклонная стена из обложек игр дня с неоновой подсветкой."""
+    tile_w, tile_h, gap = 520, 300, 26
+    big = Image.new("RGB", (W * 2, H * 2), (10, 8, 22))
+    k = 0
+    for row, y in enumerate(range(0, H * 2, tile_h + gap)):
+        shift = (row % 2) * (tile_w // 2)
+        for x in range(-tile_w, W * 2, tile_w + gap):
+            a = arts[k % len(arts)]
+            k += 1
+            big.paste(ImageOps.fit(a, (tile_w, tile_h), method=Image.LANCZOS), (x + shift, y))
+    big = big.rotate(-14, resample=Image.BICUBIC, fillcolor=(10, 8, 22))
+    bg = big.crop((W // 2, H // 2, W // 2 + W, H // 2 + H)).filter(ImageFilter.GaussianBlur(2))
+    # тёмный слой + неоновый градиент снизу, чтобы текст читался
+    shade = Image.new("RGBA", (W, H))
+    sd = ImageDraw.Draw(shade)
+    for y in range(H):
+        t = y / H
+        c = mix((60, 20, 120), (255, 60, 140), t)
+        sd.line((0, y, W, y), fill=c + (int(150 + 40 * abs(t - 0.45)),))
+    bg = bg.convert("RGBA")
+    bg.alpha_composite(shade)
+    top = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    td = ImageDraw.Draw(top)
+    for y in range(900):  # затемнение под заголовком
+        td.line((0, y, W, y), fill=(0, 0, 0, int(150 * (1 - y / 900))))
+    bg.alpha_composite(top)
+    return bg.convert("RGB")
+
+
+def background(seg, art, arts=()):
+    """Фон: размытая обложка игры; для начала и конца коллаж обложек; иначе градиент."""
     color = KIND[seg["item"]["kind"]][1] if seg["kind"] == "news" else BRAND
+    if seg["kind"] != "news" and arts:
+        return collage(list(arts))
     if art is not None:
         bg = ImageOps.fit(art, (W, H), method=Image.LANCZOS).filter(ImageFilter.GaussianBlur(28))
         bg = Image.blend(bg, Image.new("RGB", (W, H), (6, 6, 14)), 0.55)
@@ -430,8 +461,6 @@ def foreground(seg, art):
         for i, line in enumerate(lines):
             d.text((W // 2, 380 + i * 115), line, font=f_big, fill="white", anchor="ma",
                    stroke_width=5, stroke_fill=(0, 0, 0))
-        pill(d, W // 2, 400 + len(lines) * 115, seg["date"].upper(), font(FONT_BOLD, 52),
-             (255, 221, 51, 255), color=(20, 12, 40), center=True)
     else:
         f_big = font(FONT_BOLD, 104)
         d.text((W // 2, 380), "БОЛЬШЕ", font=f_big, fill="white", anchor="ma", stroke_width=5, stroke_fill="black")
@@ -494,14 +523,13 @@ def run(cmd):
         raise RuntimeError("ffmpeg error")
 
 
-def render_segment(seg, i, work, audio, words):
+def render_segment(seg, i, work, audio, words, art=None, arts=()):
     text = for_voice(seg["voice"])
     speech = ffprobe_duration(audio) if audio else max(3.0, len(text) / 15)
     dur = speech + 0.45
-    art = download_image(seg["item"].get("image")) if seg["kind"] == "news" else None
     bg = os.path.join(work, f"bg{i}.png")
     fg = os.path.join(work, f"fg{i}.png")
-    background(seg, art).save(bg)
+    background(seg, art, arts).save(bg)
     foreground(seg, art).save(fg)
     subs = subtitle_chunks(text, words, speech)
     inputs = ["-loop", "1", "-framerate", str(FPS), "-t", f"{dur:.2f}", "-i", bg, "-i", fg]
@@ -581,10 +609,13 @@ def main():
     work = os.path.join(OUT_DIR, "work")
     os.makedirs(work, exist_ok=True)
     voices = synth_all([for_voice(s["voice"]) for s in segments], work)
+    arts = [download_image(p.get("image")) for p in news]
+    good = [a for a in arts if a is not None]
     parts, voiced = [], True
     for i, seg in enumerate(segments):
         print(f"Сегмент {i + 1}/{len(segments)}: {seg['title'][:60]}")
-        part, has_voice = render_segment(seg, i, work, *voices[i])
+        art = arts[seg["index"] - 1] if seg["kind"] == "news" else None
+        part, has_voice = render_segment(seg, i, work, *voices[i], art=art, arts=good)
         parts.append(part)
         voiced = voiced and has_voice
     out = os.path.join(OUT_DIR, f"igro_tema_{date:%Y%m%d_%H%M}.mp4")
