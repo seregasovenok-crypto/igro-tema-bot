@@ -12,6 +12,8 @@
   QUIET_HOURS=1-8     ночная пауза по Москве (пусто = без паузы)
   POSTS_PER_RUN=3     сколько постов за один запуск
   POST_GAP_SECONDS=60 пауза между постами
+
+  python bot.py digest   еженедельная подборка «Халява и скидки недели»
 """
 import os
 import sys
@@ -95,34 +97,132 @@ def cleanup(state):
                        if now - v.get("at", 0) < POSTED_KEEP_DAYS * 86400}
 
 
+STORE_TAG = {"Steam": "#steam", "Epic Games": "#epic", "GOG": "#gog"}
+KEY_STORE = {"epic": "Epic Games", "steam": "Steam", "gog": "GOG"}
+CHANNEL_NAME = os.environ.get("CHANNEL_NAME", "Игро Тема")
+
+
+def store_of(p):
+    if "store" in p:
+        return p["store"]
+    return KEY_STORE.get(p["key"].split("-", 1)[0])
+
+
+def plural_days(n):
+    if n % 10 == 1 and n % 100 != 11:
+        return f"{n} день"
+    if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14:
+        return f"{n} дня"
+    return f"{n} дней"
+
+
+def countdown(p):
+    """«⏳ Осталось 3 дня (до 03.12)» для раздач и скидок с известным сроком."""
+    exp = p.get("expires")
+    if p["kind"] not in ("free", "discount") or not exp or p["key"].startswith(("gog-",)):
+        return None
+    left = exp - time.time()
+    if left <= 0:
+        return None
+    until = datetime.fromtimestamp(exp, MSK).strftime("%d.%m")
+    if left < 86400:
+        return f"⏳ Последний день! До {datetime.fromtimestamp(exp, MSK).strftime('%H:%M')} МСК"
+    return f"⏳ Осталось {plural_days(int(left // 86400))} (до {until})"
+
+
+def channel_link():
+    return "https://t.me/" + os.environ.get("TELEGRAM_CHANNEL", "@IgRo_Tema").lstrip("@")
+
+
 def caption(p):
     e = html.escape
-    lines = [f"{EMOJI[p['kind']]} <b>{HEAD[p['kind']]}</b>", "", f"<b>{e(p['title'])}</b>"]
+    store = store_of(p)
+    head = HEAD[p["kind"]] + (f" · {store}" if store else "")
+    lines = [f"{EMOJI[p['kind']]} <b>{e(head)}</b>", "", f"<b>{e(p['title'])}</b>"]
     if p.get("text"):
         lines += ["", e(p["text"])]
+    extra = []
     if p.get("price"):
-        lines += ["", f"💰 {e(p['price'])}"]
-    lines += ["", f'👉 <a href="{e(p["url"], quote=True)}">Открыть в магазине</a>' if p["kind"] in ("free", "discount", "release")
-              else f'👉 <a href="{e(p["url"], quote=True)}">Подробнее</a>']
-    channel = os.environ.get("TELEGRAM_CHANNEL", "@IgRo_Tema")
-    lines += ["", f"{TAGS[p['kind']]} · <a href=\"https://t.me/{channel.lstrip('@')}\">Подписаться на {e(channel)}</a>"]
+        extra.append(f"💰 {e(p['price'])}")
+    cd = countdown(p)
+    if cd:
+        extra.append(cd)
+    if extra:
+        lines += [""] + extra
+    link_text = "Забрать" if p["kind"] == "free" else ("Открыть в магазине" if store else "Подробнее")
+    lines += ["", f'👉 <a href="{e(p["url"], quote=True)}">{link_text}</a>']
+    tags = " ".join(t for t in (TAGS[p["kind"]], STORE_TAG.get(store)) if t)
+    lines += ["", tags, f'🎮 <a href="{channel_link()}">{e(CHANNEL_NAME)}</a> | подписывайся']
     text = "\n".join(lines)
     if len(text) > 1024:  # лимит подписи к фото
-        p = dict(p, text=p["text"][: max(0, len(p["text"]) - (len(text) - 1020))] + "…")
-        return caption(p)
+        cut = len(text) - 1020
+        return caption(dict(p, text=p["text"][: max(0, len(p["text"]) - cut)] + "…"))
     return text
 
 
-def send(p):
+def tg(method, **kw):
     token = os.environ["TELEGRAM_BOT_TOKEN"]
-    channel = os.environ.get("TELEGRAM_CHANNEL", "@IgRo_Tema")
-    r = requests.post(f"https://api.telegram.org/bot{token}/sendPhoto", timeout=30, data={
-        "chat_id": channel, "photo": p["image"], "caption": caption(p), "parse_mode": "HTML",
-    })
+    r = requests.post(f"https://api.telegram.org/bot{token}/{method}", timeout=60, **kw)
     ok = r.ok and r.json().get("ok")
     if not ok:
-        log.warning("Telegram отказал (%s): %s", r.status_code, r.text[:300])
+        log.warning("Telegram %s отказал (%s): %s", method, r.status_code, r.text[:300])
     return ok
+
+
+def send(p):
+    return tg("sendPhoto", data={
+        "chat_id": os.environ.get("TELEGRAM_CHANNEL", "@IgRo_Tema"),
+        "photo": p["image"], "caption": caption(p), "parse_mode": "HTML",
+    })
+
+
+# ---------- еженедельная подборка ----------
+DIGEST_IMAGE = os.path.join(os.path.dirname(__file__), "assets", "digest.png")
+
+
+def digest_text(state):
+    e = html.escape
+    now = time.time()
+    week = [v for v in state["posted"].values()
+            if now - v.get("at", 0) < 7 * 86400 and v.get("kind") in ("free", "discount") and v.get("url")]
+    free = [v for v in week if v["kind"] == "free" and (not v.get("expires") or v["expires"] > now)]
+    sales = sorted([v for v in week if v["kind"] == "discount"], key=lambda v: v.get("priority", 0), reverse=True)
+    if not free and not sales:
+        return None
+
+    def row(v):
+        store = f" · {e(v['store'])}" if v.get("store") else ""
+        price = f" — {e(v['price'])}" if v.get("price") and v["kind"] == "discount" else ""
+        return f'• <a href="{e(v["url"], quote=True)}">{e(v["title"])}</a>{store}{price}'
+
+    lines = ["🗓 <b>ХАЛЯВА И ЛУЧШИЕ СКИДКИ НЕДЕЛИ</b>", ""]
+    if free:
+        lines += ["🎁 <b>Бесплатно прямо сейчас:</b>"] + [row(v) for v in free[:5]] + [""]
+    head = lines[:]
+    lines += ["🔥 <b>Топ скидок:</b>"]
+    footer = ["", "Сохраняй, чтобы не потерять 📌", "#подборка", f'🎮 <a href="{channel_link()}">{e(CHANNEL_NAME)}</a> | подписывайся']
+    for v in sales[:10]:
+        candidate = lines + [row(v)]
+        if len("\n".join(candidate + footer)) > 1024:
+            break
+        lines = candidate
+    if lines[-1] == "🔥 <b>Топ скидок:</b>":
+        lines = head
+    return "\n".join(lines + footer)
+
+
+def digest(dry):
+    state = load_state()
+    text = digest_text(state)
+    if not text:
+        log.info("за неделю нечего собрать в подборку")
+        return
+    if dry:
+        print(text)
+        return
+    with open(DIGEST_IMAGE, "rb") as f:
+        tg("sendPhoto", data={"chat_id": os.environ.get("TELEGRAM_CHANNEL", "@IgRo_Tema"),
+                              "caption": text, "parse_mode": "HTML"}, files={"photo": f})
 
 
 def quiet_now():
@@ -138,6 +238,8 @@ def quiet_now():
 
 def main():
     dry = os.environ.get("DRY_RUN") == "1"
+    if len(sys.argv) > 1 and sys.argv[1] == "digest":
+        return digest(dry)
     state = load_state()
     collect(state)
     cleanup(state)
@@ -165,7 +267,11 @@ def main():
         if posted:
             time.sleep(gap)  # пауза между постами, чтобы не выглядело как спам
         ok = send(p)
-        state["posted"][p["key"]] = {"at": int(time.time()), "t": title_key(p["title"])}
+        state["posted"][p["key"]] = {
+            "at": int(time.time()), "t": title_key(p["title"]), "title": p["title"], "kind": p["kind"],
+            "store": store_of(p), "url": p["url"], "price": p.get("price"),
+            "expires": p.get("expires"), "priority": p.get("priority", 0),
+        }
         if ok:
             posted += 1
             log.info("опубликовано: %s", p["title"])

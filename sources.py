@@ -75,13 +75,12 @@ def epic_free():
             image = next((i["url"] for i in g.get("keyImages", []) if i.get("type") == kind), None)
             if image:
                 break
-        until = datetime.fromtimestamp(end, timezone.utc).astimezone().strftime("%d.%m") if end else None
         out.append({
             "key": f"epic-free-{g.get('id')}",
             "kind": "free",
+            "store": "Epic Games",
             "title": g.get("title"),
-            "text": "Бесплатная раздача в Epic Games Store! Забираем и игра остаётся навсегда."
-                    + (f" Успейте до {until}." if until else ""),
+            "text": "Забираем бесплатно, игра остаётся в библиотеке навсегда.",
             "url": link,
             "image": image,
             "price": "Бесплатно",
@@ -102,12 +101,13 @@ def steam_featured():
             continue
         price = f"{_rub(it['final_price'])} вместо {_rub(it['original_price'])}" if it.get("final_price") else None
         if it.get("final_price") == 0:
-            kind, prio, text = "free", 95, "Игра временно бесплатна в Steam!"
+            kind, prio, text = "free", 95, "Игру временно отдают бесплатно, успейте забрать."
         else:
-            kind, prio, text = "discount", 40 + pct // 2, f"Скидка −{pct}% в Steam."
+            kind, prio, text = "discount", 40 + pct // 2, f"Скидка −{pct}%."
         out.append({
             "key": f"steam-sale-{it['id']}-{it.get('discount_expiration', '')}",
             "kind": kind,
+            "store": "Steam",
             "title": it.get("name"),
             "text": text,
             "url": f"https://store.steampowered.com/app/{it['id']}/",
@@ -120,8 +120,9 @@ def steam_featured():
         out.append({
             "key": f"steam-release-{it['id']}",
             "kind": "release",
+            "store": "Steam",
             "title": it.get("name"),
-            "text": "Новинка вышла в Steam.",
+            "text": "Новинка уже доступна.",
             "url": f"https://store.steampowered.com/app/{it['id']}/",
             "image": it.get("header_image") or it.get("large_capsule_image"),
             "price": _rub(it["final_price"]) if it.get("final_price") else None,
@@ -132,8 +133,9 @@ def steam_featured():
         out.append({
             "key": f"steam-soon-{it['id']}",
             "kind": "release",
+            "store": "Steam",
             "title": it.get("name"),
-            "text": "Скоро выходит в Steam, добавляйте в список желаемого.",
+            "text": "Скоро выходит, добавляйте в список желаемого.",
             "url": f"https://store.steampowered.com/app/{it['id']}/",
             "image": it.get("header_image") or it.get("large_capsule_image"),
             "price": None,
@@ -162,8 +164,9 @@ def gog_discounts():
         out.append({
             "key": f"gog-sale-{p.get('id')}-{final}",
             "kind": "discount",
+            "store": "GOG",
             "title": p.get("title"),
-            "text": f"Скидка −{pct}% в GOG (без DRM, игра навсегда ваша).",
+            "text": f"Скидка −{pct}%. GOG без DRM, игра навсегда ваша.",
             "url": p.get("storeLink") or f"https://www.gog.com/ru/game/{p.get('slug')}",
             "image": p.get("coverHorizontal") or p.get("coverVertical"),
             "price": f"{final} вместо {base}" if final and base else final,
@@ -216,6 +219,7 @@ def rss_news():
             out.append({
                 "key": "rss-" + (item.findtext("link") or title),
                 "kind": "beta" if is_beta else "news",
+                "store": None,
                 "title": title,
                 "text": desc,
                 "url": item.findtext("link"),
