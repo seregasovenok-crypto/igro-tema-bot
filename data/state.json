@@ -1,18 +1,6 @@
 {
  "queue": [
   {
-   "key": "gog-sale-1942346586-28 ₽",
-   "kind": "discount",
-   "title": "Hitman: Blood Money",
-   "text": "Скидка −90%. GOG без DRM, игра навсегда ваша.",
-   "url": "https://www.gog.com/ru/game/hitman_blood_money",
-   "image": "https://images.gog-statics.com/cec1348b3067dec876242af1a972eedc6e7dad695b724a130914ec85a68ec8b7.png",
-   "price": "28 ₽ вместо 289 ₽",
-   "expires": 1796132309,
-   "priority": 80,
-   "found": 1795959508
-  },
-  {
    "key": "gog-sale-1207659002-26 ₽",
    "kind": "discount",
    "title": "Hitman 2: Silent Assassin",
@@ -329,6 +317,58 @@
    "found": 1795959508
   },
   {
+   "key": "steam-release-5298480",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Ignite: The Ritual",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5298480/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5298480/9347493545b8acb014dbac875dcc896b8601c9b2/header.jpg?t=1795970992",
+   "price": "216 ₽",
+   "expires": 1796236453,
+   "priority": 60,
+   "found": 1795977252
+  },
+  {
+   "key": "steam-release-5393560",
+   "kind": "release",
+   "store": "Steam",
+   "title": "SisterFall",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5393560/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5393560/ea7b263bf292a018302d96436b8a099b391fd424/header.jpg?t=1795966822",
+   "price": "378 ₽",
+   "expires": 1796236453,
+   "priority": 60,
+   "found": 1795977252
+  },
+  {
+   "key": "steam-release-5535350",
+   "kind": "release",
+   "store": "Steam",
+   "title": "FORGE",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5535350/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5535350/0ce52770c4e10fba23f7a777ffd5a69fee135f33/header.jpg?t=1795961414",
+   "price": "517 ₽",
+   "expires": 1796236453,
+   "priority": 60,
+   "found": 1795977252
+  },
+  {
+   "key": "steam-release-5346390",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Just Take Me to My Floor!",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5346390/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346390/b2bbe1e3d7b2d7f2b707b8c234c1fd603e84eb51/header.jpg?t=1795961287",
+   "price": "117 ₽",
+   "expires": 1796236453,
+   "priority": 60,
+   "found": 1795977252
+  },
+  {
    "key": "steam-release-5474420",
    "kind": "release",
    "store": "Steam",
@@ -500,18 +540,6 @@
    "found": 1795959508
   },
   {
-   "key": "rss-https://stopgame.ru/newsdata/73651/danzhen_krouler_hark_the_ghoul_obrel_datu_reliza_v_svezhem_trailere",
-   "kind": "news",
-   "title": "Данжен-кроулер HARK THE GHOUL обрёл дату релиза в свежем трейлере",
-   "text": "Французская студия Deep Denizens при поддержке издателя Kwalee объявила дату релиза своего дебютного проекта. Как следует из свежего трейлера, данжен-кроулер HARK THE GHOUL стартует в начале следующего года, а если точнее 21 января.… […]",
-   "url": "https://stopgame.ru/newsdata/73651/danzhen_krouler_hark_the_ghoul_obrel_datu_reliza_v_svezhem_trailere",
-   "image": "https://images.stopgame.ru/news/2026/11/27/IEWvjih.jpg",
-   "price": null,
-   "expires": 1796132311,
-   "priority": 55,
-   "found": 1795959508
-  },
-  {
    "key": "rss-https://www.igromania.ru/news/170298/subnautica-2-poluchila-trejler-obnovleniya-tar-trek-reliz-1-dekabrya/",
    "kind": "news",
    "title": "Subnautica 2 получила трейлер обновления Tar Trek — релиз 1 декабря",
@@ -558,6 +586,32 @@
    "expires": 1796132313,
    "priority": 55,
    "found": 1795959508
+  },
+  {
+   "key": "steam-soon-5189950",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Winx Club - Moonlight Quest",
+   "text": "Скоро выходит, добавляйте в список желаемого.",
+   "url": "https://store.steampowered.com/app/5189950/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189950/a88e7eae1eaf0b47c56b4e0ede9b2a24f618ec1d/header.jpg?t=1795937676",
+   "price": null,
+   "expires": 1796409253,
+   "priority": 45,
+   "found": 1795977252
+  },
+  {
+   "key": "steam-soon-4264000",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Orion Blue",
+   "text": "Скоро выходит, добавляйте в список желаемого.",
+   "url": "https://store.steampowered.com/app/4264000/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264000/62d758d13b1e090df5ae96d9cc67e57b05f6f226/header.jpg?t=1795953814",
+   "price": null,
+   "expires": 1796409253,
+   "priority": 45,
+   "found": 1795977252
   },
   {
    "key": "steam-soon-5366140",
@@ -762,6 +816,45 @@
    "priority": 55,
    "image": "https://images.stopgame.ru/news/2026/11/27/Cp4OjzuzF.jpg",
    "text": "Сотрудники польской студии Bloober Team анонсировали полное издание своего сурвайвал-хоррора Cronos: The New Dawn. Новая версия с подзаголовком The Final Countdown Edition появится на виртуальных прилавках уже 3 декабря — в один день с релизом сюжетного дополнения […]"
+  },
+  "gog-sale-1942346586-28 ₽": {
+   "at": 1795977257,
+   "t": "hitmanbloodmoney",
+   "title": "Hitman: Blood Money",
+   "kind": "discount",
+   "store": "GOG",
+   "url": "https://www.gog.com/ru/game/hitman_blood_money",
+   "price": "28 ₽ вместо 289 ₽",
+   "expires": 1796132309,
+   "priority": 80,
+   "image": "https://images.gog-statics.com/cec1348b3067dec876242af1a972eedc6e7dad695b724a130914ec85a68ec8b7.png",
+   "text": "Скидка −90%. GOG без DRM, игра навсегда ваша."
+  },
+  "steam-release-5311780": {
+   "at": 1795977318,
+   "t": "ablation",
+   "title": "ABLATION",
+   "kind": "release",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/5311780/",
+   "price": "199 ₽",
+   "expires": 1796236453,
+   "priority": 60,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5311780/12e37086c891b2a41b4903c58e63a0f4f339e356/header.jpg?t=1795971861",
+   "text": "Новинка уже доступна."
+  },
+  "rss-https://stopgame.ru/newsdata/73651/danzhen_krouler_hark_the_ghoul_obrel_datu_reliza_v_svezhem_trailere": {
+   "at": 1795977379,
+   "t": "данженкроулерharktheghoulобрёлдатурелизавсвежемтрейлере",
+   "title": "Данжен-кроулер HARK THE GHOUL обрёл дату релиза в свежем трейлере",
+   "kind": "news",
+   "store": null,
+   "url": "https://stopgame.ru/newsdata/73651/danzhen_krouler_hark_the_ghoul_obrel_datu_reliza_v_svezhem_trailere",
+   "price": null,
+   "expires": 1796132311,
+   "priority": 55,
+   "image": "https://images.stopgame.ru/news/2026/11/27/IEWvjih.jpg",
+   "text": "Французская студия Deep Denizens при поддержке издателя Kwalee объявила дату релиза своего дебютного проекта. Как следует из свежего трейлера, данжен-кроулер HARK THE GHOUL стартует в начале следующего года, а если точнее 21 января.… […]"
   }
  }
 }
