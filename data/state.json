@@ -1,18 +1,6 @@
 {
  "queue": [
   {
-   "key": "gog-sale-1207658996-25 ₽",
-   "kind": "discount",
-   "title": "Hitman: Codename 47",
-   "text": "Скидка −90%. GOG без DRM, игра навсегда ваша.",
-   "url": "https://www.gog.com/ru/game/hitman_codename_47",
-   "image": "https://images.gog-statics.com/e2f458e5d9f469a604aeb9438df998f74f78bc39c38b77b4c6f05e463ce800d8.png",
-   "price": "25 ₽ вместо 259 ₽",
-   "expires": 1796132309,
-   "priority": 80,
-   "found": 1795959508
-  },
-  {
    "key": "gog-sale-1942346586-28 ₽",
    "kind": "discount",
    "title": "Hitman: Blood Money",
@@ -229,18 +217,6 @@
    "found": 1795959508
   },
   {
-   "key": "rss-https://www.igromania.ru/news/170281/no-rest-for-the-wicked-gotovyat-k-otkryitomu-beta-testu-sistemyi-klassov-s-17-dekabrya-po-4-yanvarya/",
-   "kind": "beta",
-   "title": "No Rest for the Wicked готовят к открытому бета-тесту системы классов с 17 декабря по 4 января",
-   "text": "Moon Studios назвала точные сроки проведения открытого бета-тестирования системы классов в No Rest for the Wicked. Отмечайте в календаре: с 17 декабря по 4 января на PC (Steam).",
-   "url": "https://www.igromania.ru/news/170281/no-rest-for-the-wicked-gotovyat-k-otkryitomu-beta-testu-sistemyi-klassov-s-17-dekabrya-po-4-yanvarya/",
-   "image": "https://newcdn.igromania.ru//r/e03de2a03b56be62362d79f74f6e1112/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/28/d3d3ad71-102e-4e73-81d8-b36ba11356cf.jpg",
-   "price": null,
-   "expires": 1796132313,
-   "priority": 70,
-   "found": 1795959508
-  },
-  {
    "key": "steam-sale-1808500-1796317200",
    "kind": "discount",
    "title": "ARC Raiders",
@@ -299,6 +275,32 @@
    "expires": 1796132309,
    "priority": 65,
    "found": 1795959508
+  },
+  {
+   "key": "steam-release-5502050",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Rail Rush Multiplayer",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5502050/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5502050/c5de4c0cac6310a2525bc604c70b21f45607b576/header.jpg?t=1795957055",
+   "price": "690 ₽",
+   "expires": 1796222180,
+   "priority": 60,
+   "found": 1795962980
+  },
+  {
+   "key": "gog-sale-1207659240-224 ₽",
+   "kind": "discount",
+   "store": "GOG",
+   "title": "Vampire®: The Masquerade - Bloodlines™",
+   "text": "Скидка −50%. GOG без DRM, игра навсегда ваша.",
+   "url": "https://www.gog.com/ru/game/vampire_the_masquerade_bloodlines",
+   "image": "https://images.gog-statics.com/8bbb356c33d8a97cd6ec70793c81aa29d55680f38e93688d61d69fe3fa831719.png",
+   "price": "224 ₽ вместо 449 ₽",
+   "expires": 1796135780,
+   "priority": 60,
+   "found": 1795962980
   },
   {
    "key": "steam-release-5569950",
@@ -577,6 +579,45 @@
   "steam-sale-668580-1796407200": {
    "at": 1795959634,
    "t": "atomicheart"
+  },
+  "gog-sale-1207658996-25 ₽": {
+   "at": 1795962983,
+   "t": "hitmancodename47",
+   "title": "Hitman: Codename 47",
+   "kind": "discount",
+   "store": "GOG",
+   "url": "https://www.gog.com/ru/game/hitman_codename_47",
+   "price": "25 ₽ вместо 259 ₽",
+   "expires": 1796132309,
+   "priority": 80,
+   "image": "https://images.gog-statics.com/e2f458e5d9f469a604aeb9438df998f74f78bc39c38b77b4c6f05e463ce800d8.png",
+   "text": "Скидка −90%. GOG без DRM, игра навсегда ваша."
+  },
+  "rss-https://www.igromania.ru/news/170281/no-rest-for-the-wicked-gotovyat-k-otkryitomu-beta-testu-sistemyi-klassov-s-17-dekabrya-po-4-yanvarya/": {
+   "at": 1795963043,
+   "t": "norestforthewickedготовяткоткрытомубетатестусистемыклассовс1",
+   "title": "No Rest for the Wicked готовят к открытому бета-тесту системы классов с 17 декабря по 4 января",
+   "kind": "beta",
+   "store": null,
+   "url": "https://www.igromania.ru/news/170281/no-rest-for-the-wicked-gotovyat-k-otkryitomu-beta-testu-sistemyi-klassov-s-17-dekabrya-po-4-yanvarya/",
+   "price": null,
+   "expires": 1796132313,
+   "priority": 70,
+   "image": "https://newcdn.igromania.ru//r/e03de2a03b56be62362d79f74f6e1112/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/28/d3d3ad71-102e-4e73-81d8-b36ba11356cf.jpg",
+   "text": "Moon Studios назвала точные сроки проведения открытого бета-тестирования системы классов в No Rest for the Wicked. Отмечайте в календаре: с 17 декабря по 4 января на PC (Steam)."
+  },
+  "steam-release-5370390": {
+   "at": 1795963104,
+   "t": "skyvaridle",
+   "title": "Skyvar Idle",
+   "kind": "release",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/5370390/",
+   "price": "690 ₽",
+   "expires": 1796222180,
+   "priority": 60,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5370390/9656de2fd1de0713df93c5a022c965cbb56fe43c/header.jpg?t=1795960428",
+   "text": "Новинка уже доступна."
   }
  }
 }
