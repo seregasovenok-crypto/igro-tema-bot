@@ -567,7 +567,8 @@ def concat(parts, out):
         for p in parts:
             f.write(f"file '{os.path.abspath(p)}'\n")
     run(["ffmpeg", "-y", "-hide_banner", "-f", "concat", "-safe", "0", "-i", lst,
-         "-c", "copy", "-movflags", "+faststart", out])
+         "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "160k",
+         "-ar", "44100", "-movflags", "+faststart", out])
     os.remove(lst)
 
 
