@@ -1,0 +1,50 @@
+name: Видео для TikTok
+
+on:
+  schedule:
+    - cron: "0 16 * * *"   # каждый день в 19:00 МСК
+  workflow_dispatch:
+    inputs:
+      news:
+        description: "Сколько новостей в ролике"
+        default: "3"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: video
+  cancel-in-progress: true
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - run: pip install -r requirements-video.txt
+      - run: python video.py
+        env:
+          VIDEO_NEWS: ${{ github.event.inputs.news || '3' }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL || '@IgRo_Tema' }}
+          TELEGRAM_VIDEO_CHAT: ${{ secrets.TELEGRAM_VIDEO_CHAT }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tiktok-video
+          path: out/*.mp4
+          retention-days: 14
+      - name: Положить свежий ролик в ветку videos
+        run: |
+          mkdir -p /tmp/pub && cp out/*.mp4 /tmp/pub/latest.mp4 && cp out/caption.txt /tmp/pub/caption.txt
+          cd /tmp/pub
+          git init -q -b videos
+          git config user.name "autopost-bot"
+          git config user.email "actions@users.noreply.github.com"
+          printf '# Свежий ролик для TikTok\n\n[Скачать latest.mp4](latest.mp4) → кнопка «Download raw file».\nОписание и хэштеги: [caption.txt](caption.txt)\n' > README.md
+          git add -A && git commit -q -m "Ролик $(date -u +%Y-%m-%d)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" videos

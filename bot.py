@@ -271,6 +271,7 @@ def main():
             "at": int(time.time()), "t": title_key(p["title"]), "title": p["title"], "kind": p["kind"],
             "store": store_of(p), "url": p["url"], "price": p.get("price"),
             "expires": p.get("expires"), "priority": p.get("priority", 0),
+            "image": p.get("image"), "text": p.get("text"),
         }
         if ok:
             posted += 1
