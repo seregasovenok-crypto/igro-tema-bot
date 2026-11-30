@@ -281,13 +281,12 @@ def gamerpower_free():
 
 # ---------- CheapShark: лучшие скидки сразу в нескольких магазинах ----------
 CS_STORES = {"1": "Steam", "7": "GOG", "11": "Humble Store", "15": "Fanatical", "3": "GreenManGaming",
-             "25": "Epic Games", "13": "Ubisoft Store", "8": "EA app", "31": "Blizzard"}
+             "25": "Epic Games", "13": "Ubisoft Store"}
 
 
 def cheapshark_deals():
     data = _get("https://www.cheapshark.com/api/1.0/deals", params={
-        "storeID": ",".join(CS_STORES), "sortBy": "Deal Rating", "pageSize": 40,
-        "onSale": 1, "AAA": 0, "steamRating": 70,
+        "storeID": ",".join(CS_STORES), "sortBy": "Deal Rating", "pageSize": 40, "onSale": 1,
     }).json()
     out = []
     for d in data:
