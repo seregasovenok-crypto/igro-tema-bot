@@ -1,32 +1,6 @@
 {
  "queue": [
   {
-   "key": "gog-sale-1232709808-523 ₽",
-   "kind": "discount",
-   "store": "GOG",
-   "title": "Dungeons & Dragons: Enhanced Classics Ultimate Bundle",
-   "text": "Скидка −86%. GOG без DRM, игра навсегда ваша.",
-   "url": "https://www.gog.com/ru/game/dungeons_dragons_enhanced_classics_ultimate_bundle",
-   "image": "https://images.gog-statics.com/29a6faaf5a0dc87223a0f581d547c56bd0ff954cc70c83f85438c6574003dbf5.png",
-   "price": "523 ₽ вместо 3 856 ₽",
-   "expires": 1796179886,
-   "priority": 78,
-   "found": 1796007085
-  },
-  {
-   "key": "steam-sale-1850570-1796320800",
-   "kind": "discount",
-   "store": "Steam",
-   "title": "DEATH STRANDING DIRECTOR'S CUT",
-   "text": "Скидка −75%.",
-   "url": "https://store.steampowered.com/app/1850570/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/header.jpg?t=1793287496",
-   "price": "824 ₽ вместо 3 299 ₽",
-   "expires": 1796320800,
-   "priority": 77,
-   "found": 1795970066
-  },
-  {
    "key": "gog-sale-1741843789-89 ₽",
    "kind": "discount",
    "store": "GOG",
@@ -330,6 +304,58 @@
    "expires": 1796132309,
    "priority": 65,
    "found": 1795959508
+  },
+  {
+   "key": "steam-release-4325760",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Ночь на Лысой горе",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4325760/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4325760/ed4ddd3a5d34c4478fe5d91f001d651ba1633619/header_russian.jpg?t=1796032510",
+   "price": "130 ₽",
+   "expires": 1796295553,
+   "priority": 60,
+   "found": 1796036352
+  },
+  {
+   "key": "steam-release-5596280",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Mall Chaos",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5596280/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5596280/44cd8ab017b323ed6401c32fbddf25a029df0140/header.jpg?t=1796032131",
+   "price": "136 ₽",
+   "expires": 1796295553,
+   "priority": 60,
+   "found": 1796036352
+  },
+  {
+   "key": "steam-release-3784840",
+   "kind": "release",
+   "store": "Steam",
+   "title": "H.A.M. – Hamster Automated Mining",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/3784840/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3784840/8d8f5c13d8c379c0b9dc2211a96046b2c2df232c/header.jpg?t=1796031188",
+   "price": null,
+   "expires": 1796295553,
+   "priority": 60,
+   "found": 1796036352
+  },
+  {
+   "key": "steam-release-5601690",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Tidy Spools",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5601690/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5601690/3527b69e841d03e420c2889ebebd4e155c653c26/header.jpg?t=1796029496",
+   "price": "320 ₽",
+   "expires": 1796295553,
+   "priority": 60,
+   "found": 1796036352
   },
   {
    "key": "steam-release-5278970",
@@ -878,6 +904,71 @@
    "expires": 1796061600,
    "priority": 55,
    "found": 1795959508
+  },
+  {
+   "key": "steam-soon-5368050",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Daycare Simulator",
+   "text": "Скоро выходит, добавляйте в список желаемого.",
+   "url": "https://store.steampowered.com/app/5368050/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5368050/41a9067826a60828118aa05d1e3af31b5ed58398/header.jpg?t=1795976062",
+   "price": null,
+   "expires": 1796468353,
+   "priority": 45,
+   "found": 1796036352
+  },
+  {
+   "key": "steam-soon-5106680",
+   "kind": "release",
+   "store": "Steam",
+   "title": "DIGITRE:SUM 10/20",
+   "text": "Скоро выходит, добавляйте в список желаемого.",
+   "url": "https://store.steampowered.com/app/5106680/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5106680/4bb7b37a32343d41f53abd846cb2c8fb060589a7/header.jpg?t=1795708435",
+   "price": null,
+   "expires": 1796468353,
+   "priority": 45,
+   "found": 1796036352
+  },
+  {
+   "key": "steam-soon-5548590",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Equilibria",
+   "text": "Скоро выходит, добавляйте в список желаемого.",
+   "url": "https://store.steampowered.com/app/5548590/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5548590/0e0da6a30ca27150f46163283d1985a664a65c72/header.jpg?t=1794304601",
+   "price": null,
+   "expires": 1796468353,
+   "priority": 45,
+   "found": 1796036352
+  },
+  {
+   "key": "steam-soon-4869280",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Defender of Darkness",
+   "text": "Скоро выходит, добавляйте в список желаемого.",
+   "url": "https://store.steampowered.com/app/4869280/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4869280/36c9cca1c9b535d430ac38787c46bbd5f4a8f1b4/header.jpg?t=1796024371",
+   "price": null,
+   "expires": 1796468353,
+   "priority": 45,
+   "found": 1796036352
+  },
+  {
+   "key": "steam-soon-5410650",
+   "kind": "release",
+   "store": "Steam",
+   "title": "重走西游路",
+   "text": "Скоро выходит, добавляйте в список желаемого.",
+   "url": "https://store.steampowered.com/app/5410650/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5410650/06737dd5fa6c2097ad3dc765cd342de9f5e18db4/header.jpg?t=1793066858",
+   "price": null,
+   "expires": 1796468353,
+   "priority": 45,
+   "found": 1796036352
   },
   {
    "key": "steam-soon-5510400",
@@ -1615,6 +1706,45 @@
    "priority": 55,
    "image": "https://newcdn.igromania.ru//r/72000087346bce411120d0a9aea95f8b/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/28/c86d33df-f397-43cc-aef6-043369e024f8.jpg",
    "text": "Digital Extremes запускает новую эру Warframe с 9 декабря. В этот день на всех актуальных платформах выйдет крупное обновление «Тау», которое откроет совершенно новую Звёздную карту."
+  },
+  "gog-sale-1232709808-523 ₽": {
+   "at": 1796036356,
+   "t": "dungeonsdragonsenhancedclassicsultimatebundle",
+   "title": "Dungeons & Dragons: Enhanced Classics Ultimate Bundle",
+   "kind": "discount",
+   "store": "GOG",
+   "url": "https://www.gog.com/ru/game/dungeons_dragons_enhanced_classics_ultimate_bundle",
+   "price": "523 ₽ вместо 3 856 ₽",
+   "expires": 1796179886,
+   "priority": 78,
+   "image": "https://images.gog-statics.com/29a6faaf5a0dc87223a0f581d547c56bd0ff954cc70c83f85438c6574003dbf5.png",
+   "text": "Скидка −86%. GOG без DRM, игра навсегда ваша."
+  },
+  "steam-release-5474170": {
+   "at": 1796036417,
+   "t": "punchthrough",
+   "title": "Punch Through",
+   "kind": "release",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/5474170/",
+   "price": "196 ₽",
+   "expires": 1796295553,
+   "priority": 60,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5474170/0cf48465a9ea04b884adf1383bb7a9aac353306d/header.jpg?t=1796032568",
+   "text": "Новинка уже доступна."
+  },
+  "steam-sale-1850570-1796320800": {
+   "at": 1796036477,
+   "t": "deathstrandingdirectorscut",
+   "title": "DEATH STRANDING DIRECTOR'S CUT",
+   "kind": "discount",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/1850570/",
+   "price": "824 ₽ вместо 3 299 ₽",
+   "expires": 1796320800,
+   "priority": 77,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/header.jpg?t=1793287496",
+   "text": "Скидка −75%."
   }
  }
 }
