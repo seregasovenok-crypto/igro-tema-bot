@@ -1,19 +1,6 @@
 {
  "queue": [
   {
-   "key": "gog-sale-1833855510-65 ₽",
-   "kind": "discount",
-   "store": "GOG",
-   "title": "Just Cause 2 - Complete Edition",
-   "text": "Скидка −90%. GOG без DRM, игра навсегда ваша.",
-   "url": "https://www.gog.com/ru/game/just_cause_2_complete_edition",
-   "image": "https://images.gog-statics.com/96e6f2caf36956248deb6bab6bd096b8a971b663fb817fc9ea60a78a2fd45fd9.png",
-   "price": "65 ₽ вместо 659 ₽",
-   "expires": 1796179886,
-   "priority": 80,
-   "found": 1796007085
-  },
-  {
    "key": "gog-sale-1757179626-39 ₽",
    "kind": "discount",
    "title": "Hitman: Absolution",
@@ -355,6 +342,58 @@
    "expires": 1796132309,
    "priority": 65,
    "found": 1795959508
+  },
+  {
+   "key": "steam-release-3985280",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Song of Kings",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/3985280/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3985280/5a14543972dfe2a35a1e22a30cf6eb70b7234a6b/header.jpg?t=1796021356",
+   "price": "923 ₽",
+   "expires": 1796281643,
+   "priority": 60,
+   "found": 1796022442
+  },
+  {
+   "key": "steam-release-5590730",
+   "kind": "release",
+   "store": "Steam",
+   "title": "HONKSHOT",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5590730/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590730/cdacc0d95f262f98880022350e1a877d8872f0a0/header.jpg?t=1796020981",
+   "price": null,
+   "expires": 1796281643,
+   "priority": 60,
+   "found": 1796022442
+  },
+  {
+   "key": "steam-release-5381720",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Artillery Deluxe",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5381720/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381720/5bf18593df85edc51b676770b0dd3accda9b9d9b/header.jpg?t=1796016503",
+   "price": null,
+   "expires": 1796281643,
+   "priority": 60,
+   "found": 1796022442
+  },
+  {
+   "key": "steam-release-4655010",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Digi Dice",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4655010/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4655010/b0579a43ddf969c73176fe639b50818d76228aaf/header.jpg?t=1796015849",
+   "price": "272 ₽",
+   "expires": 1796281643,
+   "priority": 60,
+   "found": 1796022442
   },
   {
    "key": "steam-release-5564550",
@@ -749,18 +788,6 @@
    "found": 1795959508
   },
   {
-   "key": "rss-https://www.igromania.ru/news/170293/nekotoryie-sozdateli-gta-6-ne-verili-chto-reliz-igryi-sostoitsya/",
-   "kind": "news",
-   "title": "Некоторые создатели GTA 6 не верили, что релиз игры состоится",
-   "text": "Глава разработки Grand Theft Auto VI Роб Нельсон высказался о затянувшейся разработке игры. По его словам, некоторые члены команды не верили, что день релиза вообще состоится.",
-   "url": "https://www.igromania.ru/news/170293/nekotoryie-sozdateli-gta-6-ne-verili-chto-reliz-igryi-sostoitsya/",
-   "image": "https://newcdn.igromania.ru//r/64a3aadca77363466af33cf44a99ab83/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/29/603257a2-4ec6-4826-976e-d8ac5ce67c4f.jpg",
-   "price": null,
-   "expires": 1796132313,
-   "priority": 55,
-   "found": 1795959508
-  },
-  {
    "key": "rss-https://www.igromania.ru/news/170277/s-relizom-warframe-tau-9-dekabrya-igroki-smogut-issledovat-novuyu-zvyozdnuyu-kartu-i-ulitsyi-fornaksa/",
    "kind": "news",
    "title": "С релизом Warframe: Тау 9 декабря игроки смогут исследовать новую Звёздную карту и улицы Форнакса",
@@ -771,6 +798,71 @@
    "expires": 1796132313,
    "priority": 55,
    "found": 1795959508
+  },
+  {
+   "key": "steam-soon-5169310",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Shadows of Hollow Creek",
+   "text": "Скоро выходит, добавляйте в список желаемого.",
+   "url": "https://store.steampowered.com/app/5169310/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169310/f6208df9fe10401554068d909ec2c04754ecf476/header.jpg?t=1795549265",
+   "price": null,
+   "expires": 1796454443,
+   "priority": 45,
+   "found": 1796022442
+  },
+  {
+   "key": "steam-soon-867300",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Ricochet: Moonlit Gardens",
+   "text": "Скоро выходит, добавляйте в список желаемого.",
+   "url": "https://store.steampowered.com/app/867300/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/867300/625543023ed9a154de01d038bdf82447651a9600/header.jpg?t=1791805444",
+   "price": null,
+   "expires": 1796454443,
+   "priority": 45,
+   "found": 1796022442
+  },
+  {
+   "key": "steam-soon-2089870",
+   "kind": "release",
+   "store": "Steam",
+   "title": "RouteDom",
+   "text": "Скоро выходит, добавляйте в список желаемого.",
+   "url": "https://store.steampowered.com/app/2089870/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2089870/dcae0103caa6a7003a8d54461b4dba958a46d49b/header.jpg?t=1792598431",
+   "price": null,
+   "expires": 1796454443,
+   "priority": 45,
+   "found": 1796022442
+  },
+  {
+   "key": "steam-soon-3686720",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Find Alien",
+   "text": "Скоро выходит, добавляйте в список желаемого.",
+   "url": "https://store.steampowered.com/app/3686720/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3686720/b914851a25e1864b2b7c9d06019e64cb7cdf6313/header.jpg?t=1795736989",
+   "price": null,
+   "expires": 1796454443,
+   "priority": 45,
+   "found": 1796022442
+  },
+  {
+   "key": "steam-soon-4341570",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Hold My Cargo",
+   "text": "Скоро выходит, добавляйте в список желаемого.",
+   "url": "https://store.steampowered.com/app/4341570/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4341570/3777548d66e27c9adbb789797d339dde93898339/header.jpg?t=1794253545",
+   "price": null,
+   "expires": 1796454443,
+   "priority": 45,
+   "found": 1796022442
   },
   {
    "key": "steam-soon-5482190",
@@ -1300,6 +1392,45 @@
    "priority": 55,
    "image": "https://newcdn.igromania.ru//r/26f75b252ee99eab543142319a573877/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/29/76d07a23-bbb4-4f38-be5a-973cbf9a2583.jpeg",
    "text": "В создавшей ArcheAge Chronicles компании XL Games могут пройти сокращения. Такая информация появилась в южнокорейских СМИ."
+  },
+  "gog-sale-1833855510-65 ₽": {
+   "at": 1796022447,
+   "t": "justcause2completeedition",
+   "title": "Just Cause 2 - Complete Edition",
+   "kind": "discount",
+   "store": "GOG",
+   "url": "https://www.gog.com/ru/game/just_cause_2_complete_edition",
+   "price": "65 ₽ вместо 659 ₽",
+   "expires": 1796179886,
+   "priority": 80,
+   "image": "https://images.gog-statics.com/96e6f2caf36956248deb6bab6bd096b8a971b663fb817fc9ea60a78a2fd45fd9.png",
+   "text": "Скидка −90%. GOG без DRM, игра навсегда ваша."
+  },
+  "steam-release-5103030": {
+   "at": 1796022508,
+   "t": "asproutingale",
+   "title": "a sproutingale",
+   "kind": "release",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/5103030/",
+   "price": null,
+   "expires": 1796281643,
+   "priority": 60,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5103030/99603af9d0c3ba22593575ce2187f28228d4a4f0/header.jpg?t=1796021842",
+   "text": "Новинка уже доступна."
+  },
+  "rss-https://www.igromania.ru/news/170293/nekotoryie-sozdateli-gta-6-ne-verili-chto-reliz-igryi-sostoitsya/": {
+   "at": 1796022568,
+   "t": "некоторыесоздателиgta6невериличторелизигрысостоится",
+   "title": "Некоторые создатели GTA 6 не верили, что релиз игры состоится",
+   "kind": "news",
+   "store": null,
+   "url": "https://www.igromania.ru/news/170293/nekotoryie-sozdateli-gta-6-ne-verili-chto-reliz-igryi-sostoitsya/",
+   "price": null,
+   "expires": 1796132313,
+   "priority": 55,
+   "image": "https://newcdn.igromania.ru//r/64a3aadca77363466af33cf44a99ab83/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/29/603257a2-4ec6-4826-976e-d8ac5ce67c4f.jpg",
+   "text": "Глава разработки Grand Theft Auto VI Роб Нельсон высказался о затянувшейся разработке игры. По его словам, некоторые члены команды не верили, что день релиза вообще состоится."
   }
  }
 }
