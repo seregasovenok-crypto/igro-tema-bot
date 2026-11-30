@@ -313,4 +313,5 @@ def cheapshark_deals():
     return out
 
 
-ALL_SOURCES = [epic_free, gamerpower_free, steam_featured, gog_discounts, cheapshark_deals, rss_news]
+# cheapshark_deals отключён: сервис отвечает 400 на запросы из GitHub Actions
+ALL_SOURCES = [epic_free, gamerpower_free, steam_featured, gog_discounts, rss_news]
