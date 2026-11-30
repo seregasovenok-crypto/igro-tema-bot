@@ -386,7 +386,7 @@ def draw_gamepad(d, cx, cy, s, fill, hole):
 
 
 def collage(arts):
-    """Фон для начала и конца: наклонная стена из обложек игр дня с неоновой подсветкой."""
+    """Фон для начала и конца: наклонная стена из обложек игр дня."""
     tile_w, tile_h, gap = 520, 300, 26
     big = Image.new("RGB", (W * 2, H * 2), (10, 8, 22))
     k = 0
@@ -397,21 +397,20 @@ def collage(arts):
             k += 1
             big.paste(ImageOps.fit(a, (tile_w, tile_h), method=Image.LANCZOS), (x + shift, y))
     big = big.rotate(-14, resample=Image.BICUBIC, fillcolor=(10, 8, 22))
-    bg = big.crop((W // 2, H // 2, W // 2 + W, H // 2 + H)).filter(ImageFilter.GaussianBlur(2))
-    # тёмный слой + неоновый градиент снизу, чтобы текст читался
-    shade = Image.new("RGBA", (W, H))
+    bg = big.crop((W // 2, H // 2, W // 2 + W, H // 2 + H))
+    # без цветной заливки: только лёгкое затемнение сверху (под заголовок) и снизу (под субтитры)
+    shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     sd = ImageDraw.Draw(shade)
     for y in range(H):
-        t = y / H
-        c = mix((60, 20, 120), (255, 60, 140), t)
-        sd.line((0, y, W, y), fill=c + (int(150 + 40 * abs(t - 0.45)),))
+        if y < 900:
+            a = int(170 * (1 - y / 900))
+        elif y > 1300:
+            a = int(150 * (y - 1300) / (H - 1300))
+        else:
+            a = 0
+        sd.line((0, y, W, y), fill=(0, 0, 0, a))
     bg = bg.convert("RGBA")
     bg.alpha_composite(shade)
-    top = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    td = ImageDraw.Draw(top)
-    for y in range(900):  # затемнение под заголовком
-        td.line((0, y, W, y), fill=(0, 0, 0, int(150 * (1 - y / 900))))
-    bg.alpha_composite(top)
     return bg.convert("RGB")
 
 
