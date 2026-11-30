@@ -34,7 +34,10 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 STATE_FILE = os.path.join(ROOT, "data", "state.json")
 OUT_DIR = os.environ.get("VIDEO_OUT", "out")
 N_NEWS = int(os.environ.get("VIDEO_NEWS", "3"))
-SKIP = int(os.environ.get("VIDEO_SKIP", "0"))  # для второго ролика: пропустить новости первого
+SKIP = int(os.environ.get("VIDEO_SKIP", "0"))
+INDEX = int(os.environ.get("VIDEO_INDEX", "1"))  # номер ролика за день (для имени файла)
+USED_FILE = os.path.join(ROOT, "data", "video_used.json")
+USED_DAYS = 14  # игра не повторяется в роликах 2 недели
 VOICE = os.environ.get("VIDEO_VOICE", "ru-RU-DmitryNeural")
 VOICE_RATE = os.environ.get("VIDEO_VOICE_RATE", "+8%")
 HOURS = int(os.environ.get("VIDEO_HOURS", "26"))
@@ -70,6 +73,28 @@ def load_state():
         return {"queue": [], "posted": {}}
 
 
+def used_key(title):
+    return " ".join(title.split()).lower()
+
+
+def load_used():
+    try:
+        with open(USED_FILE, encoding="utf-8") as f:
+            data = json.load(f)
+    except (OSError, ValueError):
+        return {}
+    return {t: ts for t, ts in data.items() if time.time() - ts < USED_DAYS * 86400}
+
+
+def save_used(news):
+    used = load_used()
+    for p in news:
+        used[used_key(p["title"])] = int(time.time())
+    os.makedirs(os.path.dirname(USED_FILE), exist_ok=True)
+    with open(USED_FILE, "w", encoding="utf-8") as f:
+        json.dump(used, f, ensure_ascii=False, indent=1)
+
+
 def gather_news():
     path = os.environ.get("VIDEO_NEWS_FILE")
     if path:
@@ -81,6 +106,8 @@ def gather_news():
               if now - v.get("at", 0) < HOURS * 3600 and v.get("title") and v.get("kind")]
     pool = posted + [q for q in state.get("queue", []) if q.get("title")]
     pool = [p for p in pool if not (p.get("expires") and p["expires"] < now)]
+    used = load_used()
+    pool = [p for p in pool if used_key(p["title"]) not in used]
     pool.sort(key=lambda p: (KIND_ORDER.get(p["kind"], 9), -p.get("priority", 0)))
     # раскладываем по кругу: халява, скидка, бета, релиз, снова халява… чтобы в каждом ролике был микс
     need = N_NEWS + SKIP
@@ -625,10 +652,12 @@ def main():
         part, has_voice = render_segment(seg, i, work, *voices[i], art=art, arts=good)
         parts.append(part)
         voiced = voiced and has_voice
-    out = os.path.join(OUT_DIR, f"igro_tema_{date:%Y%m%d}_{SKIP // max(N_NEWS, 1) + 1}.mp4")
+    out = os.path.join(OUT_DIR, f"igro_tema_{date:%Y%m%d}_{INDEX}.mp4")
     concat(parts, out)
     caption = build_caption(news)
-    with open(os.path.join(OUT_DIR, f"caption_{SKIP // max(N_NEWS, 1) + 1}.txt"), "w", encoding="utf-8") as f:
+    if not os.environ.get("VIDEO_NEWS_FILE"):
+        save_used(news)
+    with open(os.path.join(OUT_DIR, f"caption_{INDEX}.txt"), "w", encoding="utf-8") as f:
         f.write(caption)
     if not os.environ.get("VIDEO_KEEP_WORK"):
         shutil.rmtree(work, ignore_errors=True)
