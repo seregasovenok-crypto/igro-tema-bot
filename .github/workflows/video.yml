@@ -8,6 +8,9 @@ on:
       news:
         description: "Сколько новостей в ролике"
         default: "3"
+      count:
+        description: "Сколько роликов собрать (1 или 2)"
+        default: "2"
       remake:
         description: "Пересобрать 2 последних ролика с теми же новостями"
         type: boolean
@@ -41,6 +44,7 @@ jobs:
           TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL || '@IgRo_Tema' }}
           TELEGRAM_VIDEO_CHAT: ${{ secrets.TELEGRAM_VIDEO_CHAT }}
       - name: Ролик 2 (другие новости)
+        if: ${{ github.event.inputs.count != '1' }}
         run: python video.py
         env:
           VIDEO_NEWS: ${{ github.event.inputs.news || '3' }}
