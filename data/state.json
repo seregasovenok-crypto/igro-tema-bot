@@ -1,19 +1,6 @@
 {
  "queue": [
   {
-   "key": "gog-sale-1403000599-178 ₽",
-   "kind": "discount",
-   "store": "GOG",
-   "title": "The Saboteur™",
-   "text": "Скидка −90%. GOG без DRM, игра навсегда ваша.",
-   "url": "https://www.gog.com/ru/game/saboteur",
-   "image": "https://images.gog-statics.com/9a75d59eaa74cc18c107944890a824fdac9decc652c126b1de6a0f427b311bb0.png",
-   "price": "178 ₽ вместо 1 783 ₽",
-   "expires": 1796179886,
-   "priority": 80,
-   "found": 1796007085
-  },
-  {
    "key": "gog-sale-1833855510-65 ₽",
    "kind": "discount",
    "store": "GOG",
@@ -368,6 +355,32 @@
    "expires": 1796132309,
    "priority": 65,
    "found": 1795959508
+  },
+  {
+   "key": "steam-release-5564550",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Glacier Fishing",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5564550/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5564550/eb0408157cd4bf244855250f8679a57f7b12f68e/header.jpg?t=1796004497",
+   "price": "316 ₽",
+   "expires": 1796274106,
+   "priority": 60,
+   "found": 1796014905
+  },
+  {
+   "key": "gog-sale-1409964317-445 ₽",
+   "kind": "discount",
+   "store": "GOG",
+   "title": "SWAT 4: Gold Edition",
+   "text": "Скидка −50%. GOG без DRM, игра навсегда ваша.",
+   "url": "https://www.gog.com/ru/game/swat_4_gold_edition",
+   "image": "https://images.gog-statics.com/8aedca783fb59e220e652474143af83b4eb537bb0f77da5a8de8c5d52285db90.png",
+   "price": "445 ₽ вместо 891 ₽",
+   "expires": 1796187706,
+   "priority": 60,
+   "found": 1796014905
   },
   {
    "key": "steam-release-4973950",
@@ -736,18 +749,6 @@
    "found": 1795959508
   },
   {
-   "key": "rss-https://www.igromania.ru/news/170294/sozdatelyam-archeage-chronicles-grozyat-sokrascheniya-posle-problemnogo-reliza-igryi/",
-   "kind": "news",
-   "title": "Создателям ArcheAge Chronicles грозят сокращения после проблемного релиза игры",
-   "text": "В создавшей ArcheAge Chronicles компании XL Games могут пройти сокращения. Такая информация появилась в южнокорейских СМИ.",
-   "url": "https://www.igromania.ru/news/170294/sozdatelyam-archeage-chronicles-grozyat-sokrascheniya-posle-problemnogo-reliza-igryi/",
-   "image": "https://newcdn.igromania.ru//r/26f75b252ee99eab543142319a573877/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/29/76d07a23-bbb4-4f38-be5a-973cbf9a2583.jpeg",
-   "price": null,
-   "expires": 1796132313,
-   "priority": 55,
-   "found": 1795959508
-  },
-  {
    "key": "rss-https://www.igromania.ru/news/170293/nekotoryie-sozdateli-gta-6-ne-verili-chto-reliz-igryi-sostoitsya/",
    "kind": "news",
    "title": "Некоторые создатели GTA 6 не верили, что релиз игры состоится",
@@ -770,6 +771,58 @@
    "expires": 1796132313,
    "priority": 55,
    "found": 1795959508
+  },
+  {
+   "key": "steam-soon-5482190",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Gliding Together",
+   "text": "Скоро выходит, добавляйте в список желаемого.",
+   "url": "https://store.steampowered.com/app/5482190/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482190/ba3967844d689bfc48843f8578467ed962072f73/header.jpg?t=1795970107",
+   "price": null,
+   "expires": 1796446906,
+   "priority": 45,
+   "found": 1796014905
+  },
+  {
+   "key": "steam-soon-4924860",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Best American Point-And-Click Adventury",
+   "text": "Скоро выходит, добавляйте в список желаемого.",
+   "url": "https://store.steampowered.com/app/4924860/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924860/86cfaf5fdf330bf23762cb674052a88052035bd5/header.jpg?t=1795891272",
+   "price": null,
+   "expires": 1796446906,
+   "priority": 45,
+   "found": 1796014905
+  },
+  {
+   "key": "steam-soon-4059090",
+   "kind": "release",
+   "store": "Steam",
+   "title": "VITA: Observa.Momento.Adservo.",
+   "text": "Скоро выходит, добавляйте в список желаемого.",
+   "url": "https://store.steampowered.com/app/4059090/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4059090/f4d22c9a3d4dfa90537af8900a612f6b6001f6aa/header.jpg?t=1795983650",
+   "price": null,
+   "expires": 1796446906,
+   "priority": 45,
+   "found": 1796014905
+  },
+  {
+   "key": "steam-soon-5386090",
+   "kind": "release",
+   "store": "Steam",
+   "title": "HexWorldDefence",
+   "text": "Скоро выходит, добавляйте в список желаемого.",
+   "url": "https://store.steampowered.com/app/5386090/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5386090/5cffd237b7b1483bc6d0256dd03ac96cdb8ed88c/header.jpg?t=1794841455",
+   "price": null,
+   "expires": 1796446906,
+   "priority": 45,
+   "found": 1796014905
   },
   {
    "key": "steam-soon-5235560",
@@ -1208,6 +1261,45 @@
    "priority": 55,
    "image": "https://newcdn.igromania.ru//r/911eb909f4b56d6ae60596aabc224fd7/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/29/8f33d921-5f22-4494-a0d1-5174158edfe1.jpg",
    "text": "Разработчики Subnautica 2 показали трейлер большого обновления Tar Trek, которое выйдет 1 декабря. Главной новинкой станет мрачнейший регион из всех, что существуют в игре."
+  },
+  "gog-sale-1403000599-178 ₽": {
+   "at": 1796014908,
+   "t": "thesaboteur",
+   "title": "The Saboteur™",
+   "kind": "discount",
+   "store": "GOG",
+   "url": "https://www.gog.com/ru/game/saboteur",
+   "price": "178 ₽ вместо 1 783 ₽",
+   "expires": 1796179886,
+   "priority": 80,
+   "image": "https://images.gog-statics.com/9a75d59eaa74cc18c107944890a824fdac9decc652c126b1de6a0f427b311bb0.png",
+   "text": "Скидка −90%. GOG без DRM, игра навсегда ваша."
+  },
+  "steam-release-4416070": {
+   "at": 1796014969,
+   "t": "naishitaithepartsimmissing",
+   "title": "Naishitai: The parts I'm missing.",
+   "kind": "release",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/4416070/",
+   "price": "165 ₽",
+   "expires": 1796274106,
+   "priority": 60,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4416070/e56fbb76084379caa4227e66387a395fa9357e74/header.jpg?t=1796007577",
+   "text": "Новинка уже доступна."
+  },
+  "rss-https://www.igromania.ru/news/170294/sozdatelyam-archeage-chronicles-grozyat-sokrascheniya-posle-problemnogo-reliza-igryi/": {
+   "at": 1796015029,
+   "t": "создателямarcheagechroniclesгрозятсокращенияпослепроблемного",
+   "title": "Создателям ArcheAge Chronicles грозят сокращения после проблемного релиза игры",
+   "kind": "news",
+   "store": null,
+   "url": "https://www.igromania.ru/news/170294/sozdatelyam-archeage-chronicles-grozyat-sokrascheniya-posle-problemnogo-reliza-igryi/",
+   "price": null,
+   "expires": 1796132313,
+   "priority": 55,
+   "image": "https://newcdn.igromania.ru//r/26f75b252ee99eab543142319a573877/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/29/76d07a23-bbb4-4f38-be5a-973cbf9a2583.jpeg",
+   "text": "В создавшей ArcheAge Chronicles компании XL Games могут пройти сокращения. Такая информация появилась в южнокорейских СМИ."
   }
  }
 }
