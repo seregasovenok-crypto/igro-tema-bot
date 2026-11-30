@@ -1,6 +1,32 @@
 {
  "queue": [
   {
+   "key": "gog-sale-1403000599-178 ₽",
+   "kind": "discount",
+   "store": "GOG",
+   "title": "The Saboteur™",
+   "text": "Скидка −90%. GOG без DRM, игра навсегда ваша.",
+   "url": "https://www.gog.com/ru/game/saboteur",
+   "image": "https://images.gog-statics.com/9a75d59eaa74cc18c107944890a824fdac9decc652c126b1de6a0f427b311bb0.png",
+   "price": "178 ₽ вместо 1 783 ₽",
+   "expires": 1796179886,
+   "priority": 80,
+   "found": 1796007085
+  },
+  {
+   "key": "gog-sale-1833855510-65 ₽",
+   "kind": "discount",
+   "store": "GOG",
+   "title": "Just Cause 2 - Complete Edition",
+   "text": "Скидка −90%. GOG без DRM, игра навсегда ваша.",
+   "url": "https://www.gog.com/ru/game/just_cause_2_complete_edition",
+   "image": "https://images.gog-statics.com/96e6f2caf36956248deb6bab6bd096b8a971b663fb817fc9ea60a78a2fd45fd9.png",
+   "price": "65 ₽ вместо 659 ₽",
+   "expires": 1796179886,
+   "priority": 80,
+   "found": 1796007085
+  },
+  {
    "key": "gog-sale-1757179626-39 ₽",
    "kind": "discount",
    "title": "Hitman: Absolution",
@@ -11,6 +37,19 @@
    "expires": 1796132309,
    "priority": 80,
    "found": 1795959508
+  },
+  {
+   "key": "gog-sale-1232709808-523 ₽",
+   "kind": "discount",
+   "store": "GOG",
+   "title": "Dungeons & Dragons: Enhanced Classics Ultimate Bundle",
+   "text": "Скидка −86%. GOG без DRM, игра навсегда ваша.",
+   "url": "https://www.gog.com/ru/game/dungeons_dragons_enhanced_classics_ultimate_bundle",
+   "image": "https://images.gog-statics.com/29a6faaf5a0dc87223a0f581d547c56bd0ff954cc70c83f85438c6574003dbf5.png",
+   "price": "523 ₽ вместо 3 856 ₽",
+   "expires": 1796179886,
+   "priority": 78,
+   "found": 1796007085
   },
   {
    "key": "steam-sale-1850570-1796320800",
@@ -329,6 +368,58 @@
    "expires": 1796132309,
    "priority": 65,
    "found": 1795959508
+  },
+  {
+   "key": "steam-release-4973950",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Impersonal",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4973950/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4973950/b05f0c976f600e012e5785b03e3813b036de9a8d/header.jpg?t=1796001574",
+   "price": "196 ₽",
+   "expires": 1796266286,
+   "priority": 60,
+   "found": 1796007085
+  },
+  {
+   "key": "steam-release-3378830",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Occultus Vitae - Hidden Life",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/3378830/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3378830/624dd3422d95cfe13c1d12a8aee9a6bb455bce91/header.jpg?t=1795999247",
+   "price": "306 ₽",
+   "expires": 1796266286,
+   "priority": 60,
+   "found": 1796007085
+  },
+  {
+   "key": "steam-release-5340690",
+   "kind": "release",
+   "store": "Steam",
+   "title": "ハムスタイピング！",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5340690/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340690/c27f923096210cdd3b3e30190c98a1a8589f9c12/header.jpg?t=1795999063",
+   "price": "38 ₽",
+   "expires": 1796266286,
+   "priority": 60,
+   "found": 1796007085
+  },
+  {
+   "key": "steam-release-5116920",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Pixel Sky Waystation",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5116920/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5116920/8c9dc80715fc8ba85a11c3a51149800ec2239f93/header.jpg?t=1795997654",
+   "price": "517 ₽",
+   "expires": 1796266286,
+   "priority": 60,
+   "found": 1796007085
   },
   {
    "key": "steam-release-4923250",
@@ -679,6 +770,71 @@
    "expires": 1796132313,
    "priority": 55,
    "found": 1795959508
+  },
+  {
+   "key": "steam-soon-5235560",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Zombie Day Protocol",
+   "text": "Скоро выходит, добавляйте в список желаемого.",
+   "url": "https://store.steampowered.com/app/5235560/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5235560/327c64b12f28b4533308a136cb3462ab0b524310/header.jpg?t=1794923537",
+   "price": null,
+   "expires": 1796439086,
+   "priority": 45,
+   "found": 1796007085
+  },
+  {
+   "key": "steam-soon-4505410",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Crystal Core",
+   "text": "Скоро выходит, добавляйте в список желаемого.",
+   "url": "https://store.steampowered.com/app/4505410/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4505410/850db8c976d7096edb848283e8a2a9480922bccd/header.jpg?t=1795939381",
+   "price": null,
+   "expires": 1796439086,
+   "priority": 45,
+   "found": 1796007085
+  },
+  {
+   "key": "steam-soon-5220670",
+   "kind": "release",
+   "store": "Steam",
+   "title": "BE@RBRICK HEROES",
+   "text": "Скоро выходит, добавляйте в список желаемого.",
+   "url": "https://store.steampowered.com/app/5220670/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5220670/b81d641827d7d4c02969f25055be212060cbf391/header.jpg?t=1795671087",
+   "price": null,
+   "expires": 1796439086,
+   "priority": 45,
+   "found": 1796007085
+  },
+  {
+   "key": "steam-soon-5137580",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Esper Overload",
+   "text": "Скоро выходит, добавляйте в список желаемого.",
+   "url": "https://store.steampowered.com/app/5137580/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5137580/da5c48226b84962b26a5d91561694c9865554cf1/header.jpg?t=1796004990",
+   "price": null,
+   "expires": 1796439086,
+   "priority": 45,
+   "found": 1796007085
+  },
+  {
+   "key": "steam-soon-5119550",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Soul of Slime",
+   "text": "Скоро выходит, добавляйте в список желаемого.",
+   "url": "https://store.steampowered.com/app/5119550/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119550/025fb2f8ca170bd2592382526f0e89da575396e3/header.jpg?t=1791574697",
+   "price": null,
+   "expires": 1796439086,
+   "priority": 45,
+   "found": 1796007085
   },
   {
    "key": "steam-soon-5062420",
