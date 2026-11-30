@@ -285,11 +285,11 @@ CS_STORES = {"1": "Steam", "7": "GOG", "11": "Humble Store", "15": "Fanatical", 
 
 
 def cheapshark_deals():
-    data = _get("https://www.cheapshark.com/api/1.0/deals", params={
-        "storeID": ",".join(CS_STORES), "sortBy": "Deal Rating", "pageSize": 40, "onSale": 1,
-    }).json()
+    data = _get("https://www.cheapshark.com/api/1.0/deals?pageSize=60").json()
     out = []
     for d in data:
+        if str(d.get("storeID")) not in CS_STORES:
+            continue
         pct = int(float(d.get("savings") or 0))
         if pct < 50:
             continue
