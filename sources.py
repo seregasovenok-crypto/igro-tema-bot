@@ -153,7 +153,7 @@ def gog_discounts():
         "locale": "ru-RU", "currencyCode": "RUB",
     }).json()
     out = []
-    for p in data.get("products", []):
+    for p in data.get("products", [])[:12]:
         price = p.get("price") or {}
         disc = price.get("discount") or ""
         m = re.search(r"(\d+)", disc)
@@ -180,7 +180,14 @@ def gog_discounts():
 RSS_FEEDS = [
     "https://stopgame.ru/rss/rss_news.xml",
     "https://www.igromania.ru/rss/news.rss",
+    "https://www.playground.ru/rss/news.xml",
+    "https://gamemag.ru/rss/feed",
+    "https://www.goha.ru/rss/news",
+    "https://www.cybersport.ru/rss/materials",
 ]
+# громкие игровые новости без слов «бета/релиз» тоже берём, но реже
+HOT_RE = re.compile(r"трейлер|анонс|показал|дата выхода|выйдет|вышел|вышла|обновлени|дополнени|"
+                    r"ремейк|ремастер|сиквел|продолжени|бесплатн|раздач|распродаж|скидк", re.I)
 BETA_RE = re.compile(r"\bбет[аыуе]|\bbeta\b|ранн(ий|его|ем) доступ|early access|плейтест|playtest|"
                      r"вышла из|покинула ранний|релиз|вышла на|состоялся выход|дата выхода", re.I)
 
@@ -206,7 +213,7 @@ def rss_news():
             continue
         for item in root.iter("item"):
             title = (item.findtext("title") or "").strip()
-            if not title or not BETA_RE.search(title):
+            if not title or not (BETA_RE.search(title) or HOT_RE.search(title)):
                 continue
             image = _rss_image(item)
             if not image:
@@ -226,9 +233,85 @@ def rss_news():
                 "image": image,
                 "price": None,
                 "expires": int(time.time()) + 2 * 86400,
-                "priority": 70 if is_beta else 55,
+                "priority": 70 if is_beta else (55 if BETA_RE.search(title) else 48),
             })
     return out
 
 
-ALL_SOURCES = [epic_free, steam_featured, gog_discounts, rss_news]
+# ---------- GamerPower: раздачи со всех площадок (Steam, Epic, GOG, itch.io, PlayStation, Xbox…) ----------
+GP_PLATFORMS = {"pc": "ПК", "steam": "Steam", "epic-games-store": "Epic Games", "gog": "GOG",
+                "itchio": "itch.io", "ubisoft": "Ubisoft", "ea-origin": "EA app", "battlenet": "Battle.net",
+                "ps4": "PlayStation", "ps5": "PlayStation", "xbox-one": "Xbox", "xbox-series-xs": "Xbox",
+                "nintendo-switch": "Nintendo Switch", "android": "Android", "ios": "iOS"}
+
+
+def gamerpower_free():
+    data = _get("https://www.gamerpower.com/api/giveaways", params={"type": "game", "sort-by": "popularity"}).json()
+    out = []
+    now = time.time()
+    for g in data[:25] if isinstance(data, list) else []:
+        if g.get("status") and g["status"].lower() != "active":
+            continue
+        plats = [x.strip() for x in (g.get("platforms") or "").split(",") if x.strip()]
+        store = None
+        for name in ("Epic Games Store", "Steam", "GOG", "Itch.io", "Ubisoft", "PlayStation", "Xbox", "Nintendo"):
+            if any(name.lower() in pl.lower() for pl in plats):
+                store = {"Epic Games Store": "Epic Games", "Itch.io": "itch.io"}.get(name, name)
+                break
+        end = _iso_to_ts((g.get("end_date") or "").replace(" ", "T")) if g.get("end_date") not in (None, "N/A") else None
+        if end and end < now:
+            continue
+        title = re.sub(r"\s*\((Steam|Epic Games|GOG|PC|Xbox|PS\d|IndieGala|itch\.io)[^)]*\)\s*Giveaway$|\s*Giveaway$",
+                       "", g.get("title") or "", flags=re.I).strip()
+        worth = g.get("worth") or ""
+        out.append({
+            "key": f"gp-{g.get('id')}",
+            "kind": "free",
+            "store": store,
+            "title": title,
+            "text": "Раздают бесплатно, игра остаётся навсегда." + (f" Обычно стоит {worth}." if worth not in ("", "N/A") else ""),
+            "url": g.get("open_giveaway_url") or g.get("gamerpower_url"),
+            "image": g.get("image") or g.get("thumbnail"),
+            "price": "Бесплатно",
+            "expires": end,
+            "priority": 92,
+        })
+    return out
+
+
+# ---------- CheapShark: лучшие скидки сразу в нескольких магазинах ----------
+CS_STORES = {"1": "Steam", "7": "GOG", "11": "Humble Store", "15": "Fanatical", "3": "GreenManGaming",
+             "25": "Epic Games", "13": "Ubisoft Store", "8": "EA app", "31": "Blizzard"}
+
+
+def cheapshark_deals():
+    data = _get("https://www.cheapshark.com/api/1.0/deals", params={
+        "storeID": ",".join(CS_STORES), "sortBy": "Deal Rating", "pageSize": 40,
+        "onSale": 1, "AAA": 0, "steamRating": 70,
+    }).json()
+    out = []
+    for d in data:
+        pct = int(float(d.get("savings") or 0))
+        if pct < 50:
+            continue
+        store = CS_STORES.get(str(d.get("storeID")))
+        image = None
+        if d.get("steamAppID"):
+            image = f"https://cdn.cloudflare.steamstatic.com/steam/apps/{d['steamAppID']}/header.jpg"
+        image = image or d.get("thumb")
+        out.append({
+            "key": f"cs-{d.get('gameID')}-{d.get('salePrice')}",
+            "kind": "discount",
+            "store": store,
+            "title": d.get("title"),
+            "text": f"Скидка −{pct}%.",
+            "url": f"https://www.cheapshark.com/redirect?dealID={d.get('dealID')}",
+            "image": image,
+            "price": f"${d.get('salePrice')} вместо ${d.get('normalPrice')}",
+            "expires": int(time.time()) + 2 * 86400,
+            "priority": 38 + pct // 2,
+        })
+    return out
+
+
+ALL_SOURCES = [epic_free, gamerpower_free, steam_featured, gog_discounts, cheapshark_deals, rss_news]

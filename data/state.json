@@ -77,18 +77,6 @@
    "found": 1795959508
   },
   {
-   "key": "gog-sale-1242989820-356 ₽",
-   "kind": "discount",
-   "title": "The Elder Scrolls IV: Oblivion - Game of the Year Edition Deluxe",
-   "text": "Скидка −80%. GOG без DRM, игра навсегда ваша.",
-   "url": "https://www.gog.com/ru/game/elder_scrolls_iv_oblivion_game_of_the_year_edition_deluxe_the",
-   "image": "https://images.gog-statics.com/437047af723933d9686fd99c53436f214bd615883298a885009e5056d0437815.png",
-   "price": "356 ₽ вместо 1 783 ₽",
-   "expires": 1796132309,
-   "priority": 75,
-   "found": 1795959508
-  },
-  {
    "key": "gog-sale-2086050016-178 ₽",
    "kind": "discount",
    "title": "SimCity™ 3000 Unlimited",
@@ -112,18 +100,6 @@
    "expires": 1796216030,
    "priority": 73,
    "found": 1796043229
-  },
-  {
-   "key": "gog-sale-1440163901-334 ₽",
-   "kind": "discount",
-   "title": "The Elder Scrolls III: Morrowind GOTY Edition",
-   "text": "Скидка −75%. GOG без DRM, игра навсегда ваша.",
-   "url": "https://www.gog.com/ru/game/the_elder_scrolls_iii_morrowind_goty_edition",
-   "image": "https://images.gog-statics.com/408994da00dea6d8c398cdc0e0d419c386355441216f74573880155dbf4deb79.png",
-   "price": "334 ₽ вместо 1 337 ₽",
-   "expires": 1796132309,
-   "priority": 72,
-   "found": 1795959508
   },
   {
    "key": "gog-sale-1993442013-275 ₽",
@@ -157,18 +133,6 @@
    "url": "https://www.gog.com/ru/game/fallout_4_game_of_the_year_edition",
    "image": "https://images.gog-statics.com/8b074a51347f0377d0a60ac241e8c5535d829540fe9c2e7ddf9277e4cc6d53d1.png",
    "price": "891 ₽ вместо 3 567 ₽",
-   "expires": 1796132309,
-   "priority": 72,
-   "found": 1795959508
-  },
-  {
-   "key": "gog-sale-1312824873-445 ₽",
-   "kind": "discount",
-   "title": "Fallout: New Vegas Ultimate Edition",
-   "text": "Скидка −75%. GOG без DRM, игра навсегда ваша.",
-   "url": "https://www.gog.com/ru/game/fallout_new_vegas_ultimate_edition",
-   "image": "https://images.gog-statics.com/d18b14716866d6edda0361a30661f25a4e326698561e03d3b5ac1ce15d97e884.png",
-   "price": "445 ₽ вместо 1 783 ₽",
    "expires": 1796132309,
    "priority": 72,
    "found": 1795959508
@@ -256,18 +220,6 @@
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4000/header.jpg?t=1776868682",
    "price": "375 ₽ вместо 750 ₽",
    "expires": 1796234400,
-   "priority": 65,
-   "found": 1795959508
-  },
-  {
-   "key": "gog-sale-1274966284-2 854 ₽",
-   "kind": "discount",
-   "title": "Cyberpunk 2077: Полное издание",
-   "text": "Скидка −60%. GOG без DRM, игра навсегда ваша.",
-   "url": "https://www.gog.com/ru/game/cyberpunk_2077_ultimate_edition",
-   "image": "https://images.gog-statics.com/257b1513b1de9146a3e003b3766f14b0073f0152c4eddc01223dc3585ba50320.png",
-   "price": "2 854 ₽ вместо 7 135 ₽",
-   "expires": 1796132309,
    "priority": 65,
    "found": 1795959508
   },
@@ -648,32 +600,6 @@
    "found": 1796030340
   },
   {
-   "key": "steam-release-5542070",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Tidy Up the Grocery Warehouse",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5542070/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5542070/ca0455268e68151139e95d589a0faf7214531019/header.jpg?t=1796026357",
-   "price": "195 ₽",
-   "expires": 1796289540,
-   "priority": 60,
-   "found": 1796030340
-  },
-  {
-   "key": "steam-release-5547370",
-   "kind": "release",
-   "store": "Steam",
-   "title": "文明融合",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5547370/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5547370/9c6313dd52312effa38f13ba960e39b36fd139a4/header.jpg?t=1796007906",
-   "price": null,
-   "expires": 1796289540,
-   "priority": 60,
-   "found": 1796030340
-  },
-  {
    "key": "steam-release-5228390",
    "kind": "release",
    "store": "Steam",
@@ -799,19 +725,6 @@
    "url": "https://store.steampowered.com/app/3378830/",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3378830/624dd3422d95cfe13c1d12a8aee9a6bb455bce91/header.jpg?t=1795999247",
    "price": "306 ₽",
-   "expires": 1796266286,
-   "priority": 60,
-   "found": 1796007085
-  },
-  {
-   "key": "steam-release-5340690",
-   "kind": "release",
-   "store": "Steam",
-   "title": "ハムスタイピング！",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5340690/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340690/c27f923096210cdd3b3e30190c98a1a8589f9c12/header.jpg?t=1795999063",
-   "price": "38 ₽",
    "expires": 1796266286,
    "priority": 60,
    "found": 1796007085
@@ -1059,18 +972,6 @@
    "found": 1795959508
   },
   {
-   "key": "steam-release-4249700",
-   "kind": "release",
-   "title": "末日危城-希望",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/4249700/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249700/4195797ebc63f10d536379724072658104c0d674/header.jpg?t=1795940122",
-   "price": "391 ₽",
-   "expires": 1796218709,
-   "priority": 60,
-   "found": 1795959508
-  },
-  {
    "key": "steam-release-5086460",
    "kind": "release",
    "title": "PeeVPee",
@@ -1078,30 +979,6 @@
    "url": "https://store.steampowered.com/app/5086460/",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5086460/5cf13f8ef535f54851fa4ebfd4d5c9ac905e3ec6/header.jpg?t=1795931656",
    "price": "268 ₽",
-   "expires": 1796218709,
-   "priority": 60,
-   "found": 1795959508
-  },
-  {
-   "key": "steam-release-5521340",
-   "kind": "release",
-   "title": "Vampire Must Die: Chain Divine",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5521340/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5521340/46cfce1093db84dbb55be925ee8e31aa5b480c5a/header.jpg?t=1795929505",
-   "price": "196 ₽",
-   "expires": 1796218709,
-   "priority": 60,
-   "found": 1795959508
-  },
-  {
-   "key": "steam-release-5440590",
-   "kind": "release",
-   "title": "扑克江湖",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5440590/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5440590/00b56bde3be4a0ad661203f949d367de062b6b5c/header.jpg?t=1795923231",
-   "price": "196 ₽",
    "expires": 1796218709,
    "priority": 60,
    "found": 1795959508
@@ -1235,19 +1112,6 @@
    "found": 1796050462
   },
   {
-   "key": "steam-soon-5346840",
-   "kind": "release",
-   "store": "Steam",
-   "title": "ピクセルヒーロースクランブル プラス：ユニット自動解放",
-   "text": "Скоро выходит, добавляйте в список желаемого.",
-   "url": "https://store.steampowered.com/app/5346840/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346840/ed07de2e5509a05e3a5920c81bc60190fd3b7732/header.jpg?t=1795168326",
-   "price": null,
-   "expires": 1796482463,
-   "priority": 45,
-   "found": 1796050462
-  },
-  {
    "key": "steam-soon-5586290",
    "kind": "release",
    "store": "Steam",
@@ -1255,19 +1119,6 @@
    "text": "Скоро выходит, добавляйте в список желаемого.",
    "url": "https://store.steampowered.com/app/5586290/",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586290/6db83cf7adea5c52d5455089f2a431a73955c692/header.jpg?t=1794170928",
-   "price": null,
-   "expires": 1796482463,
-   "priority": 45,
-   "found": 1796050462
-  },
-  {
-   "key": "steam-soon-5557100",
-   "kind": "release",
-   "store": "Steam",
-   "title": "フィルネティアの魔法雑貨店",
-   "text": "Скоро выходит, добавляйте в список желаемого.",
-   "url": "https://store.steampowered.com/app/5557100/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557100/8caee21ad36fce3a95a916162077668bff3786c2/header.jpg?t=1794275818",
    "price": null,
    "expires": 1796482463,
    "priority": 45,
@@ -1385,19 +1236,6 @@
    "text": "Скоро выходит, добавляйте в список желаемого.",
    "url": "https://store.steampowered.com/app/4869280/",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4869280/36c9cca1c9b535d430ac38787c46bbd5f4a8f1b4/header.jpg?t=1796024371",
-   "price": null,
-   "expires": 1796468353,
-   "priority": 45,
-   "found": 1796036352
-  },
-  {
-   "key": "steam-soon-5410650",
-   "kind": "release",
-   "store": "Steam",
-   "title": "重走西游路",
-   "text": "Скоро выходит, добавляйте в список желаемого.",
-   "url": "https://store.steampowered.com/app/5410650/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5410650/06737dd5fa6c2097ad3dc765cd342de9f5e18db4/header.jpg?t=1793066858",
    "price": null,
    "expires": 1796468353,
    "priority": 45,
@@ -1781,19 +1619,6 @@
    "found": 1795970066
   },
   {
-   "key": "steam-soon-5534070",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Winx Club - Moonlight Quest: Bloom Cardix Transformation Skin",
-   "text": "Скоро выходит, добавляйте в список желаемого.",
-   "url": "https://store.steampowered.com/app/5534070/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534070/91e888804e193ba5b79f827a059924aa28e04792/header.jpg?t=1794302028",
-   "price": null,
-   "expires": 1796402066,
-   "priority": 45,
-   "found": 1795970066
-  },
-  {
    "key": "steam-soon-4966990",
    "kind": "release",
    "title": "Arcane Abyss（Аркейн Эбисс）",
@@ -1806,36 +1631,12 @@
    "found": 1795959508
   },
   {
-   "key": "steam-soon-5579450",
-   "kind": "release",
-   "title": "死霊の棲む廃屋敷からの脱出",
-   "text": "Скоро выходит, добавляйте в список желаемого.",
-   "url": "https://store.steampowered.com/app/5579450/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5579450/a77dc4123347001c685c180076aab59328e65908/header.jpg?t=1794517776",
-   "price": null,
-   "expires": 1796391509,
-   "priority": 45,
-   "found": 1795959508
-  },
-  {
    "key": "steam-soon-3543160",
    "kind": "release",
    "title": "Sakura Arms ~Radiant Duels~ Characters \"Another\" Form",
    "text": "Скоро выходит, добавляйте в список желаемого.",
    "url": "https://store.steampowered.com/app/3543160/",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543160/45f929b466d800bb831eb8125f5d7ee62e61ddef/header.jpg?t=1795513632",
-   "price": null,
-   "expires": 1796391509,
-   "priority": 45,
-   "found": 1795959508
-  },
-  {
-   "key": "steam-soon-3446770",
-   "kind": "release",
-   "title": "桜降る代に決闘を〜絢爛競演〜",
-   "text": "Скоро выходит, добавляйте в список желаемого.",
-   "url": "https://store.steampowered.com/app/3446770/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3446770/0598ff938348206fa98b7bcd8c218cc36a7d0a25/header.jpg?t=1795420926",
    "price": null,
    "expires": 1796391509,
    "priority": 45,

@@ -16,6 +16,7 @@
   python bot.py digest   еженедельная подборка «Халява и скидки недели»
 """
 import os
+import re
 import sys
 import json
 import time
@@ -58,12 +59,24 @@ def title_key(t):
     return "".join(ch for ch in (t or "").lower() if ch.isalnum())[:60]
 
 
+STOP = {"the", "a", "an", "of", "in", "on", "and", "игра", "новая", "новый"}
+
+
+def franchise_key(title):
+    """Серия игры: «Hitman: Blood Money» и «Hitman 2» → «hitman». Чтобы не было 5 новостей про одну серию."""
+    words = re.findall(r"[a-zа-яё0-9]+", (title or "").lower())
+    words = [w for w in words if w not in STOP]
+    return words[0] if words and len(words[0]) >= 3 else " ".join(words[:2])
+
+
 def collect(state):
     now = time.time()
     known = set(state["posted"]) | {p["key"] for p in state["queue"]}
     # одна игра не чаще раза в 3 дня, даже из разных магазинов
     recent_titles = {v.get("t") for v in state["posted"].values() if now - v.get("at", 0) < 3 * 86400}
     recent_titles |= {title_key(p["title"]) for p in state["queue"]}
+    # одна серия игр в очереди одновременно только один раз (кроме новостей СМИ)
+    series = {franchise_key(p["title"]) for p in state["queue"] if p["kind"] != "news"}
     added = 0
     for src in ALL_SOURCES:
         try:
@@ -76,8 +89,11 @@ def collect(state):
             if not p.get("title") or not p.get("image") or not p.get("url"):
                 continue
             tk = title_key(p["title"])
-            if p["key"] in known or tk in recent_titles:
+            fk = franchise_key(p["title"])
+            if p["key"] in known or tk in recent_titles or (p["kind"] != "news" and fk in series):
                 continue
+            if p["kind"] != "news":
+                series.add(fk)
             p["found"] = int(now)
             state["queue"].append(p)
             known.add(p["key"])

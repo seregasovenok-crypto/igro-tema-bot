@@ -73,6 +73,15 @@ def load_state():
         return {"queue": [], "posted": {}}
 
 
+STOP = {"the", "a", "an", "of", "in", "on", "and", "игра", "новая", "новый"}
+
+
+def series_key(title):
+    words = re.findall(r"[a-zа-яё0-9]+", (title or "").lower())
+    words = [w for w in words if w not in STOP]
+    return "series:" + (words[0] if words and len(words[0]) >= 3 else " ".join(words[:2]))
+
+
 def used_key(title):
     return " ".join(title.split()).lower()
 
@@ -90,6 +99,8 @@ def save_used(news):
     used = load_used()
     for p in news:
         used[used_key(p["title"])] = int(time.time())
+        if p["kind"] != "news":
+            used[series_key(p["title"])] = int(time.time())
     os.makedirs(os.path.dirname(USED_FILE), exist_ok=True)
     with open(USED_FILE, "w", encoding="utf-8") as f:
         json.dump(used, f, ensure_ascii=False, indent=1)
@@ -112,7 +123,8 @@ def gather_news():
     pool = posted + [q for q in state.get("queue", []) if q.get("title")]
     pool = [p for p in pool if not (p.get("expires") and p["expires"] < now)]
     used = load_used()
-    pool = [p for p in pool if used_key(p["title"]) not in used]
+    pool = [p for p in pool if used_key(p["title"]) not in used
+            and (p["kind"] == "news" or series_key(p["title"]) not in used)]
     pool.sort(key=lambda p: (KIND_ORDER.get(p["kind"], 9), -p.get("priority", 0)))
     # раскладываем по кругу: халява, скидка, бета, релиз, снова халява… чтобы в каждом ролике был микс
     need = N_NEWS + SKIP
@@ -120,9 +132,10 @@ def gather_news():
     titles = set()
     for p in pool:
         t = p["title"].lower()
-        if t in titles:
+        sk = series_key(p["title"]) if p["kind"] != "news" else t
+        if t in titles or sk in titles:
             continue
-        titles.add(t)
+        titles.update((t, sk))
         by_kind.setdefault(p["kind"], []).append(p)
     order = sorted(by_kind, key=lambda k: KIND_ORDER.get(k, 9))
     picked = []
