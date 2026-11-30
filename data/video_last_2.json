@@ -1,0 +1,41 @@
+[
+ {
+  "at": 1795984741,
+  "t": "hitman2silentassassin",
+  "title": "Hitman 2: Silent Assassin",
+  "kind": "discount",
+  "store": "GOG",
+  "url": "https://www.gog.com/ru/game/hitman_2_silent_assassin",
+  "price": "26 ₽ вместо 269 ₽",
+  "expires": 1796132309,
+  "priority": 80,
+  "image": "https://images.gog-statics.com/a2b90a3c1e0ebc0d294d862ee9992fd9b48f74e3adde6453b76145c7ca413776.png",
+  "text": "Скидка −90%. GOG без DRM, игра навсегда ваша."
+ },
+ {
+  "at": 1795984802,
+  "t": "engardegambit",
+  "title": "En Garde Gambit",
+  "kind": "release",
+  "store": "Steam",
+  "url": "https://store.steampowered.com/app/4881420/",
+  "price": "192 ₽",
+  "expires": 1796243937,
+  "priority": 60,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4881420/9f04874b2796ca0f17aedbae24ead9522ef53f63/header.jpg?t=1795965670",
+  "text": "Новинка уже доступна."
+ },
+ {
+  "at": 1795984862,
+  "t": "subnautica2получилатрейлеробновленияtartrekрелиз1декабря",
+  "title": "Subnautica 2 получила трейлер обновления Tar Trek — релиз 1 декабря",
+  "kind": "news",
+  "store": null,
+  "url": "https://www.igromania.ru/news/170298/subnautica-2-poluchila-trejler-obnovleniya-tar-trek-reliz-1-dekabrya/",
+  "price": null,
+  "expires": 1796132313,
+  "priority": 55,
+  "image": "https://newcdn.igromania.ru//r/911eb909f4b56d6ae60596aabc224fd7/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/29/8f33d921-5f22-4494-a0d1-5174158edfe1.jpg",
+  "text": "Разработчики Subnautica 2 показали трейлер большого обновления Tar Trek, которое выйдет 1 декабря. Главной новинкой станет мрачнейший регион из всех, что существуют в игре."
+ }
+]

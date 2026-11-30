@@ -96,6 +96,11 @@ def save_used(news):
 
 
 def gather_news():
+    if os.environ.get("VIDEO_REMAKE") == "1":  # пересобрать последний ролик с теми же новостями
+        last = os.path.join(ROOT, "data", f"video_last_{INDEX}.json")
+        if os.path.exists(last):
+            with open(last, encoding="utf-8") as f:
+                return json.load(f)
     path = os.environ.get("VIDEO_NEWS_FILE")
     if path:
         with open(path, encoding="utf-8") as f:
@@ -654,8 +659,10 @@ def main():
     out = os.path.join(OUT_DIR, f"igro_tema_{date:%Y%m%d}_{INDEX}.mp4")
     concat(parts, out)
     caption = build_caption(news)
-    if not os.environ.get("VIDEO_NEWS_FILE"):
+    if not os.environ.get("VIDEO_NEWS_FILE") and os.environ.get("VIDEO_REMAKE") != "1":
         save_used(news)
+        with open(os.path.join(ROOT, "data", f"video_last_{INDEX}.json"), "w", encoding="utf-8") as f:
+            json.dump(news, f, ensure_ascii=False, indent=1)
     with open(os.path.join(OUT_DIR, f"caption_{INDEX}.txt"), "w", encoding="utf-8") as f:
         f.write(caption)
     if not os.environ.get("VIDEO_KEEP_WORK"):

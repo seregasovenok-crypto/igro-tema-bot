@@ -8,6 +8,10 @@ on:
       news:
         description: "Сколько новостей в ролике"
         default: "3"
+      remake:
+        description: "Пересобрать 2 последних ролика с теми же новостями"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -32,6 +36,7 @@ jobs:
         env:
           VIDEO_NEWS: ${{ github.event.inputs.news || '3' }}
           VIDEO_INDEX: "1"
+          VIDEO_REMAKE: ${{ inputs.remake && '1' || '' }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL || '@IgRo_Tema' }}
           TELEGRAM_VIDEO_CHAT: ${{ secrets.TELEGRAM_VIDEO_CHAT }}
@@ -40,6 +45,7 @@ jobs:
         env:
           VIDEO_NEWS: ${{ github.event.inputs.news || '3' }}
           VIDEO_INDEX: "2"
+          VIDEO_REMAKE: ${{ inputs.remake && '1' || '' }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL || '@IgRo_Tema' }}
           TELEGRAM_VIDEO_CHAT: ${{ secrets.TELEGRAM_VIDEO_CHAT }}
@@ -47,7 +53,7 @@ jobs:
         run: |
           git config user.name "autopost-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/video_used.json
+          git add data/video_used.json data/video_last_*.json
           git diff --cached --quiet || git commit -m "Запомнить игры из роликов"
           git pull --rebase -X theirs origin main || true
           git push || true
