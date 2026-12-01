@@ -1,41 +1,41 @@
 [
  {
-  "at": 1796104756,
-  "t": "mysterioushouse",
-  "title": "Mysterious House",
+  "at": 1796126310,
+  "t": "contractorthecleanuppart2",
+  "title": "Contractor: The Clean Up Part 2",
   "kind": "free",
-  "store": null,
-  "url": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway",
+  "store": "Epic Games",
+  "url": "https://www.gamerpower.com/open/contractor-the-clean-up-part-2-epic-games-giveaway",
   "price": "Бесплатно",
-  "expires": null,
+  "expires": 1796255940,
   "priority": 92,
-  "image": "https://www.gamerpower.com/offers/1b/68fcca241e9d0.jpg",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $0.99."
+  "image": "https://www.gamerpower.com/offers/1b/6afc554f06761.jpg",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $4.99."
  },
  {
-  "key": "steam-sale-1340886-1796148000",
+  "key": "steam-sale-570940-1796666400",
   "kind": "discount",
   "store": "Steam",
-  "title": "Hunt: Showdown 1896 - Starter Edition",
-  "text": "Скидка −65%.",
-  "url": "https://store.steampowered.com/app/1340886/",
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1340886/0a8ac53d27da747a73e13e6b74e9bb420947b79c/header_ratio.jpg?t=1765189918",
-  "price": "566 ₽ вместо 1 619 ₽",
-  "expires": 1796148000,
-  "priority": 72,
-  "found": 1796133453
+  "title": "DARK SOULS™: REMASTERED",
+  "text": "Скидка −50%.",
+  "url": "https://store.steampowered.com/app/570940/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/header.jpg?t=1778518110",
+  "price": "1 199 ₽ вместо 2 399 ₽",
+  "expires": 1796666400,
+  "priority": 65,
+  "found": 1796096696
  },
  {
-  "at": 1796104878,
-  "t": "открытыйплейтестскандинавскогоградострояthveitначнется3декаб",
-  "title": "Открытый плейтест скандинавского градостроя Thveit начнется 3 декабря",
+  "at": 1796126431,
+  "t": "интригующаяпиксельнаяmmorpgdrakantosвыйдетвапреле2027годаран",
+  "title": "Интригующая пиксельная MMORPG Drakantos выйдет в апреле 2027 года — ранний доступ только для купивших наборы основателя",
   "kind": "beta",
   "store": null,
-  "url": "https://www.playground.ru/thveit/news/otkrytyj_plejtest_skandinavskogo_gradostroya_thveit_nachnetsya_3_dekabrya-1895258#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "url": "https://www.goha.ru/intriguyushhaya-pikselnaya-mmorpg-drakantos-vyjdet-v-aprele-2027-goda-rannij-dostup-tolko-dlya-kupivshih-nabory-osnovatelya-dvLKPw",
   "price": null,
-  "expires": 1796277552,
+  "expires": 1796299108,
   "priority": 70,
-  "image": "https://i.playground.ru/e/mv951oiGYObKkqTbpXwwCQ.jpeg",
-  "text": "Рады сообщить всем ценителям градостроительных симуляторов, что 3 декабря с 21:00 МСК все желающие получат возможность поиграть в Thveit."
+  "image": "https://images.goha.ru/E:Mn/es/AHs2G4U1jN.jpg",
+  "text": "Студия Wingeon Game Studios опубликовала свежий дневник разработки пиксельной MMORPG Drakantos, объявив о выходе игры в раннем доступе в апреле 2027 года. Читать дальше →"
  }
 ]
