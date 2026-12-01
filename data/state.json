@@ -157,32 +157,6 @@
    "found": 1796064756
   },
   {
-   "key": "gog-sale-1993442013-275 ₽",
-   "kind": "discount",
-   "store": "GOG",
-   "title": "Dungeons & Dragons Neverwinter Nights 2: Enhanced Edition",
-   "text": "Скидка −75%. GOG без DRM, игра навсегда ваша.",
-   "url": "https://www.gog.com/ru/game/dungeons_dragons_neverwinter_nights_2_enhanced_edition",
-   "image": "https://images.gog-statics.com/8427fe05ff030b02c326f0345448c2138218b210aeee794b6e445b0d721e538c.png",
-   "price": "275 ₽ вместо 1 100 ₽",
-   "expires": 1796313714,
-   "priority": 72,
-   "found": 1796140912
-  },
-  {
-   "key": "gog-sale-1998527297-891 ₽",
-   "kind": "discount",
-   "store": "GOG",
-   "title": "Fallout 4: Game of the Year Edition",
-   "text": "Скидка −75%. GOG без DRM, игра навсегда ваша.",
-   "url": "https://www.gog.com/ru/game/fallout_4_game_of_the_year_edition",
-   "image": "https://images.gog-statics.com/8b074a51347f0377d0a60ac241e8c5535d829540fe9c2e7ddf9277e4cc6d53d1.png",
-   "price": "891 ₽ вместо 3 567 ₽",
-   "expires": 1796313714,
-   "priority": 72,
-   "found": 1796140912
-  },
-  {
    "key": "steam-sale-1340886-1796148000",
    "kind": "discount",
    "store": "Steam",
@@ -246,19 +220,6 @@
    "expires": 1796666400,
    "priority": 67,
    "found": 1796079455
-  },
-  {
-   "key": "gog-sale-1274966284-2 854 ₽",
-   "kind": "discount",
-   "store": "GOG",
-   "title": "Cyberpunk 2077: Полное издание",
-   "text": "Скидка −60%. GOG без DRM, игра навсегда ваша.",
-   "url": "https://www.gog.com/ru/game/cyberpunk_2077_ultimate_edition",
-   "image": "https://images.gog-statics.com/257b1513b1de9146a3e003b3766f14b0073f0152c4eddc01223dc3585ba50320.png",
-   "price": "2 854 ₽ вместо 7 135 ₽",
-   "expires": 1796313714,
-   "priority": 65,
-   "found": 1796140912
   },
   {
    "key": "steam-sale-570940-1796666400",
@@ -657,19 +618,6 @@
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540640/7633af5371e71c1030a79c9f67a5a060b2331590/header.jpg?t=1796120854",
    "price": "168 ₽",
    "expires": 1796385502,
-   "priority": 60,
-   "found": 1796126301
-  },
-  {
-   "key": "gog-sale-1207659126-445 ₽",
-   "kind": "discount",
-   "store": "GOG",
-   "title": "Medal of Honor: Allied Assault War Chest",
-   "text": "Скидка −50%. GOG без DRM, игра навсегда ваша.",
-   "url": "https://www.gog.com/ru/game/medal_of_honor_allied_assault_war_chest",
-   "image": "https://images.gog-statics.com/5c91eb2e789f75422df7dbd85964dddcd38d90102db901049c48882d1fce26a2.png",
-   "price": "445 ₽ вместо 891 ₽",
-   "expires": 1796299102,
    "priority": 60,
    "found": 1796126301
   },
@@ -1762,19 +1710,6 @@
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5564550/eb0408157cd4bf244855250f8679a57f7b12f68e/header.jpg?t=1796004497",
    "price": "316 ₽",
    "expires": 1796274106,
-   "priority": 60,
-   "found": 1796014905
-  },
-  {
-   "key": "gog-sale-1409964317-445 ₽",
-   "kind": "discount",
-   "store": "GOG",
-   "title": "SWAT 4: Gold Edition",
-   "text": "Скидка −50%. GOG без DRM, игра навсегда ваша.",
-   "url": "https://www.gog.com/ru/game/swat_4_gold_edition",
-   "image": "https://images.gog-statics.com/8aedca783fb59e220e652474143af83b4eb537bb0f77da5a8de8c5d52285db90.png",
-   "price": "445 ₽ вместо 891 ₽",
-   "expires": 1796187706,
    "priority": 60,
    "found": 1796014905
   },

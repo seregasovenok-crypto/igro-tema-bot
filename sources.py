@@ -261,6 +261,8 @@ def gamerpower_free():
         end = _iso_to_ts((g.get("end_date") or "").replace(" ", "T")) if g.get("end_date") not in (None, "N/A") else None
         if end and end < now:
             continue
+        if store == "GOG":
+            continue
         title = re.sub(r"\s*\((Steam|Epic Games|GOG|PC|Xbox|PS\d|IndieGala|itch\.io)[^)]*\)\s*Giveaway$|\s*Giveaway$",
                        "", g.get("title") or "", flags=re.I).strip()
         worth = g.get("worth") or ""
@@ -314,4 +316,5 @@ def cheapshark_deals():
 
 
 # cheapshark_deals отключён: сервис отвечает 400 на запросы из GitHub Actions
-ALL_SOURCES = [epic_free, gamerpower_free, steam_featured, gog_discounts, rss_news]
+# GOG убран по просьбе владельца канала (01.12.2026)
+ALL_SOURCES = [epic_free, gamerpower_free, steam_featured, rss_news]
