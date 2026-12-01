@@ -245,6 +245,58 @@
    "found": 1795959508
   },
   {
+   "key": "steam-release-4026160",
+   "kind": "release",
+   "store": "Steam",
+   "title": "CONTRAXIS",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4026160/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4026160/8dac89187779e999590f27f3b61dcf0c76354ec6/header.jpg?t=1796162497",
+   "price": "180 ₽",
+   "expires": 1796427131,
+   "priority": 60,
+   "found": 1796167929
+  },
+  {
+   "key": "steam-release-5221760",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Send 'em Flying",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5221760/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221760/32d746579fc6102596a5df3f9458fbcfda658499/header.jpg?t=1796162434",
+   "price": "153 ₽",
+   "expires": 1796427131,
+   "priority": 60,
+   "found": 1796167929
+  },
+  {
+   "key": "steam-release-4838510",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Perfect Shot: Light On",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4838510/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4838510/5abc7188f4759cda2b51be77b6a9a578fc10792d/header.jpg?t=1796162075",
+   "price": "64 ₽",
+   "expires": 1796427131,
+   "priority": 60,
+   "found": 1796167929
+  },
+  {
+   "key": "steam-release-5567200",
+   "kind": "release",
+   "store": "Steam",
+   "title": "1000 Milliarden Dollar - Kohle und Stahl",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5567200/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5567200/90951f68e307fea80ce7a29f1d191133da1eb6bd/header.jpg?t=1796161843",
+   "price": "1 189 ₽",
+   "expires": 1796427131,
+   "priority": 60,
+   "found": 1796167929
+  },
+  {
    "key": "steam-release-2732480",
    "kind": "release",
    "store": "Steam",
@@ -2201,6 +2253,19 @@
    "found": 1795959508
   },
   {
+   "key": "rss-https://www.playground.ru/misc/news/svezhaya_statistika_steam_v_2026_godu_pometku_ii_poluchili_svyshe_12_tysyach_igr_a_83_noyabrskih_relizov_provalilis-1895546#utm_source=rss&utm_medium=referral&utm_campaign=news",
+   "kind": "news",
+   "store": null,
+   "title": "Свежая статистика Steam: в 2026 году пометку ИИ получили свыше 12 тысяч игр, а 83% ноябрьских релизов провалились",
+   "text": "Наплыв низкокачественных проектов, созданных с помощью нейросетей, становится всё более серьёзной проблемой для магазина Steam. Согласно свежим данным портала SteamDB и аналитиков Alinea Analytics, за последние два года количество релизов с обязательным уведомлением об использовании...",
+   "url": "https://www.playground.ru/misc/news/svezhaya_statistika_steam_v_2026_godu_pometku_ii_poluchili_svyshe_12_tysyach_igr_a_83_noyabrskih_relizov_provalilis-1895546#utm_source=rss&utm_medium=referral&utm_campaign=news",
+   "image": "https://i.playground.ru/e/9JVWZIUpNZotzP2NaBD2jg.webp",
+   "price": null,
+   "expires": 1796340736,
+   "priority": 55,
+   "found": 1796167929
+  },
+  {
    "key": "rss-https://stopgame.ru/newsdata/73704/subnautica_2_obnovilas_do_versii_20_s_relizom_apdeyta_tar_trek",
    "kind": "news",
    "store": null,
@@ -2513,43 +2578,17 @@
    "found": 1795984736
   },
   {
-   "key": "rss-https://stopgame.ru/newsdata/73702/anonsirovana_junkers_kooperativnaya_igra_o_razrushenii_i_ohote_za_metallolomom",
+   "key": "rss-https://stopgame.ru/newsdata/73707/vizualnaya_novella_ot_solo_razrabotchika_come_to_my_party_vyydet_28_yanvarya_2027_goda",
    "kind": "news",
    "store": null,
-   "title": "Анонсирована JUNKERS — кооперативная игра о разрушении и охоте за металлоломом",
-   "text": "Анонсирующий трейлер JUNKERS.… […]",
-   "url": "https://stopgame.ru/newsdata/73702/anonsirovana_junkers_kooperativnaya_igra_o_razrushenii_i_ohote_za_metallolomom",
-   "image": "https://images.stopgame.ru/news/2026/12/01/0JNof_0.jpg",
+   "title": "Визуальная новелла от соло-разработчика Come to my Party! выйдет 28 января 2027 года",
+   "text": "Трейлер с анонсом даты релиза Come to my Party!… […]",
+   "url": "https://stopgame.ru/newsdata/73707/vizualnaya_novella_ot_solo_razrabotchika_come_to_my_party_vyydet_28_yanvarya_2027_goda",
+   "image": "https://images.stopgame.ru/news/2026/12/02/VJTZP1CIj.jpg",
    "price": null,
-   "expires": 1796334382,
+   "expires": 1796340733,
    "priority": 48,
-   "found": 1796161581
-  },
-  {
-   "key": "rss-https://stopgame.ru/newsdata/73693/trailer_gentleman_s_violence_gan_fu_shutera_a_lya_dzhon_uik",
-   "kind": "news",
-   "store": null,
-   "title": "Трейлер Gentleman’s Violence — ган-фу-шутера а-ля «Джон Уик»",
-   "text": "Разработчик-одиночка с ником shawnhua объявил, что боевик Gentleman’s Violence стартует в конце 2027 года на ПК (Steam). К анонсу прилагается геймплейный ролик.… […]",
-   "url": "https://stopgame.ru/newsdata/73693/trailer_gentleman_s_violence_gan_fu_shutera_a_lya_dzhon_uik",
-   "image": "https://images.stopgame.ru/news/2026/12/01/jbXiplB.jpg",
-   "price": null,
-   "expires": 1796334382,
-   "priority": 48,
-   "found": 1796161581
-  },
-  {
-   "key": "rss-https://stopgame.ru/newsdata/73691/miloe_priklyuchenie_kirby_and_the_world_beyond_vyydet_4_marta",
-   "kind": "news",
-   "store": null,
-   "title": "Милое приключение Kirby and the World Beyond выйдет 4 марта",
-   "text": "Приключения очаровательного Кирби продолжатся в следующем году с релизом Kirby and the World Beyond — совершенно новой части серии, которую анонсировали пару месяцев назад на Nintendo Direct. Сегодня компания Nintendo определилась с точной датой релиза и опубликовала […]",
-   "url": "https://stopgame.ru/newsdata/73691/miloe_priklyuchenie_kirby_and_the_world_beyond_vyydet_4_marta",
-   "image": "https://images.stopgame.ru/news/2026/12/01/embp_IJ.jpg",
-   "price": null,
-   "expires": 1796334382,
-   "priority": 48,
-   "found": 1796161581
+   "found": 1796167929
   }
  ],
  "posted": {
