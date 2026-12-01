@@ -96,6 +96,8 @@ def load_used():
 
 
 def save_used(news):
+    # GOG убран из источников: старые GOG-посты из истории в ролики не берём
+    pool = [p for p in pool if p.get("store") != "GOG" and not str(p.get("key", "")).startswith("gog-")]
     used = load_used()
     for p in news:
         used[used_key(p["title"])] = int(time.time())
