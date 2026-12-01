@@ -96,8 +96,6 @@ def load_used():
 
 
 def save_used(news):
-    # GOG убран из источников: старые GOG-посты из истории в ролики не берём
-    pool = [p for p in pool if p.get("store") != "GOG" and not str(p.get("key", "")).startswith("gog-")]
     used = load_used()
     for p in news:
         used[used_key(p["title"])] = int(time.time())
@@ -124,6 +122,8 @@ def gather_news():
               if now - v.get("at", 0) < HOURS * 3600 and v.get("title") and v.get("kind")]
     pool = posted + [q for q in state.get("queue", []) if q.get("title")]
     pool = [p for p in pool if not (p.get("expires") and p["expires"] < now)]
+    # GOG убран из источников: старые GOG-посты из истории в ролики не берём
+    pool = [p for p in pool if p.get("store") != "GOG" and not str(p.get("key", "")).startswith("gog-")]
     used = load_used()
     pool = [p for p in pool if used_key(p["title"]) not in used
             and (p["kind"] == "news" or series_key(p["title"]) not in used)]
