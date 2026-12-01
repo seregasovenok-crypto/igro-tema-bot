@@ -1,41 +1,41 @@
 [
  {
-  "at": 1796014908,
-  "t": "thesaboteur",
-  "title": "The Saboteur™",
+  "at": 1796064764,
+  "t": "lastroom",
+  "title": "Last Room",
+  "kind": "free",
+  "store": null,
+  "url": "https://www.gamerpower.com/open/last-room-pc-giveaway",
+  "price": "Бесплатно",
+  "expires": null,
+  "priority": 92,
+  "image": "https://www.gamerpower.com/offers/1b/68f91bd81c328.jpg",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $29.99."
+ },
+ {
+  "at": 1796050588,
+  "t": "themepark",
+  "title": "Theme Park",
   "kind": "discount",
   "store": "GOG",
-  "url": "https://www.gog.com/ru/game/saboteur",
-  "price": "178 ₽ вместо 1 783 ₽",
-  "expires": 1796179886,
-  "priority": 80,
-  "image": "https://images.gog-statics.com/9a75d59eaa74cc18c107944890a824fdac9decc652c126b1de6a0f427b311bb0.png",
-  "text": "Скидка −90%. GOG без DRM, игра навсегда ваша."
+  "url": "https://www.gog.com/ru/game/theme_park",
+  "price": "90 ₽ вместо 534 ₽",
+  "expires": 1796142867,
+  "priority": 76,
+  "image": "https://images.gog-statics.com/589e922d519d450f5fa876426dcc93a5727d23b92acd353ec63a52a89db233af.png",
+  "text": "Скидка −83%. GOG без DRM, игра навсегда ваша."
  },
  {
-  "at": 1796014969,
-  "t": "naishitaithepartsimmissing",
-  "title": "Naishitai: The parts I'm missing.",
-  "kind": "release",
-  "store": "Steam",
-  "url": "https://store.steampowered.com/app/4416070/",
-  "price": "165 ₽",
-  "expires": 1796274106,
-  "priority": 60,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4416070/e56fbb76084379caa4227e66387a395fa9357e74/header.jpg?t=1796007577",
-  "text": "Новинка уже доступна."
- },
- {
-  "at": 1796015029,
-  "t": "создателямarcheagechroniclesгрозятсокращенияпослепроблемного",
-  "title": "Создателям ArcheAge Chronicles грозят сокращения после проблемного релиза игры",
-  "kind": "news",
+  "at": 1796064885,
+  "t": "раннийгеймплейотменённойstarwarsorcaпоказаливсети",
+  "title": "Ранний геймплей отменённой Star Wars: Orca показали в сети",
+  "kind": "beta",
   "store": null,
-  "url": "https://www.igromania.ru/news/170294/sozdatelyam-archeage-chronicles-grozyat-sokrascheniya-posle-problemnogo-reliza-igryi/",
+  "url": "https://www.igromania.ru/news/170301/rannij-gejmplej-otmenyonnoj-star-wars-orca-pokazali-v-seti/",
   "price": null,
-  "expires": 1796132313,
-  "priority": 55,
-  "image": "https://newcdn.igromania.ru//r/26f75b252ee99eab543142319a573877/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/29/76d07a23-bbb4-4f38-be5a-973cbf9a2583.jpeg",
-  "text": "В создавшей ArcheAge Chronicles компании XL Games могут пройти сокращения. Такая информация появилась в южнокорейских СМИ."
+  "expires": 1796237559,
+  "priority": 70,
+  "image": "https://newcdn.igromania.ru//r/a98c79e384becd676c6c2d2376b22ad5/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/29/683dc54c-4c86-49af-9380-7a4e95477f20.jpeg",
+  "text": "Около трёх минут отменённой игры по «Звёздным войнам» Star Wars: Orca показали в сети."
  }
 ]
