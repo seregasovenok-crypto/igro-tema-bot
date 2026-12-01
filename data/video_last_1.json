@@ -1,41 +1,41 @@
 [
  {
-  "at": 1796064764,
-  "t": "lastroom",
-  "title": "Last Room",
+  "at": 1796104756,
+  "t": "mysterioushouse",
+  "title": "Mysterious House",
   "kind": "free",
   "store": null,
-  "url": "https://www.gamerpower.com/open/last-room-pc-giveaway",
+  "url": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway",
   "price": "Бесплатно",
   "expires": null,
   "priority": 92,
-  "image": "https://www.gamerpower.com/offers/1b/68f91bd81c328.jpg",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $29.99."
+  "image": "https://www.gamerpower.com/offers/1b/68fcca241e9d0.jpg",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $0.99."
  },
  {
-  "at": 1796050588,
-  "t": "themepark",
-  "title": "Theme Park",
+  "key": "steam-sale-1340886-1796148000",
   "kind": "discount",
-  "store": "GOG",
-  "url": "https://www.gog.com/ru/game/theme_park",
-  "price": "90 ₽ вместо 534 ₽",
-  "expires": 1796142867,
-  "priority": 76,
-  "image": "https://images.gog-statics.com/589e922d519d450f5fa876426dcc93a5727d23b92acd353ec63a52a89db233af.png",
-  "text": "Скидка −83%. GOG без DRM, игра навсегда ваша."
+  "store": "Steam",
+  "title": "Hunt: Showdown 1896 - Starter Edition",
+  "text": "Скидка −65%.",
+  "url": "https://store.steampowered.com/app/1340886/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1340886/0a8ac53d27da747a73e13e6b74e9bb420947b79c/header_ratio.jpg?t=1765189918",
+  "price": "566 ₽ вместо 1 619 ₽",
+  "expires": 1796148000,
+  "priority": 72,
+  "found": 1796133453
  },
  {
-  "at": 1796064885,
-  "t": "раннийгеймплейотменённойstarwarsorcaпоказаливсети",
-  "title": "Ранний геймплей отменённой Star Wars: Orca показали в сети",
+  "at": 1796104878,
+  "t": "открытыйплейтестскандинавскогоградострояthveitначнется3декаб",
+  "title": "Открытый плейтест скандинавского градостроя Thveit начнется 3 декабря",
   "kind": "beta",
   "store": null,
-  "url": "https://www.igromania.ru/news/170301/rannij-gejmplej-otmenyonnoj-star-wars-orca-pokazali-v-seti/",
+  "url": "https://www.playground.ru/thveit/news/otkrytyj_plejtest_skandinavskogo_gradostroya_thveit_nachnetsya_3_dekabrya-1895258#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "price": null,
-  "expires": 1796237559,
+  "expires": 1796277552,
   "priority": 70,
-  "image": "https://newcdn.igromania.ru//r/a98c79e384becd676c6c2d2376b22ad5/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/29/683dc54c-4c86-49af-9380-7a4e95477f20.jpeg",
-  "text": "Около трёх минут отменённой игры по «Звёздным войнам» Star Wars: Orca показали в сети."
+  "image": "https://i.playground.ru/e/mv951oiGYObKkqTbpXwwCQ.jpeg",
+  "text": "Рады сообщить всем ценителям градостроительных симуляторов, что 3 декабря с 21:00 МСК все желающие получат возможность поиграть в Thveit."
  }
 ]

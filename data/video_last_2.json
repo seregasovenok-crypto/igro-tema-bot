@@ -1,41 +1,41 @@
 [
  {
-  "at": 1796070986,
-  "t": "bestplumber",
-  "title": "Best Plumber",
+  "at": 1796113159,
+  "t": "ancientevil",
+  "title": "ANCIENT EVIL",
   "kind": "free",
   "store": null,
-  "url": "https://www.gamerpower.com/open/best-plumber-pc-giveaway",
+  "url": "https://www.gamerpower.com/open/ancient-evil-pc-giveaway",
   "price": "Бесплатно",
   "expires": null,
   "priority": 92,
-  "image": "https://www.gamerpower.com/offers/1b/68f40b259de93.jpg",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $29.99."
+  "image": "https://www.gamerpower.com/offers/1b/69024dade7c16.jpg",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $4.99."
  },
  {
-  "at": 1796071046,
-  "t": "kaneandlynchdeadmen",
-  "title": "Kane and Lynch: Dead Men™",
+  "key": "steam-sale-2904000-1796666400",
   "kind": "discount",
-  "store": "GOG",
-  "url": "https://www.gog.com/ru/game/kane_and_lynch_dead_men",
-  "price": "124 ₽ вместо 623 ₽",
-  "expires": 1796223264,
-  "priority": 75,
-  "image": "https://images.gog-statics.com/6b2fe11ee80352fcdcfbff89568c6886b447a6b34729426a8c7b0cc3d737b387.png",
-  "text": "Скидка −80%. GOG без DRM, игра навсегда ваша."
+  "store": "Steam",
+  "title": "The Spell Brigade",
+  "text": "Скидка −55%.",
+  "url": "https://store.steampowered.com/app/2904000/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904000/c0d486d416483141406331bd9831794693860115/header_alt_assets_5.jpg?t=1795623173",
+  "price": "220 ₽ вместо 490 ₽",
+  "expires": 1796666400,
+  "priority": 67,
+  "found": 1796079455
  },
  {
-  "at": 1796071107,
-  "t": "модrealityredemption2дляreddeadredemption2получилобновлениеb",
-  "title": "Мод Reality Redemption 2 для Red Dead Redemption 2 получил обновление Beta 2.2 с исправлениями трассировки лучей",
+  "at": 1796113280,
+  "t": "чтотонабогатомраннийрелизwarhammer40000dawnofwar4принеспервы",
+  "title": "Что-то на богатом: ранний релиз Warhammer 40,000: Dawn of War 4 принес первый патч, почти 43 000 пикового онлайна и 84% одобрения игроков",
   "kind": "beta",
   "store": null,
-  "url": "https://www.playground.ru/red_dead_redemption_2/news/mod_reality_redemption_2_dlya_red_dead_redemption_2_poluchil_obnovlenie_beta_2_2_s_ispravleniyami_trassirovki_luchej-1895080#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "url": "https://www.goha.ru/chto-to-na-bogatom-rannij-reliz-warhammer-40000-dawn-of-war-4-prines-pervyj-patch-pochti-43-000-pikovogo-onlajna-i-84-odobreniya-igrokov-lOmPLM",
   "price": null,
-  "expires": 1796237560,
+  "expires": 1796259849,
   "priority": 70,
-  "image": "https://i.playground.ru/e/OtPSiNI6Bh5bsWa_tn-E8g.png",
-  "text": "Моддер BadassBaboon выпустил обновление Beta 2.2 для Reality Redemption 2 - графической модификации, добавляющей в Red Dead Redemption 2 аппаратную трассировку лучей. Новая версия исправляет несколько проблем с RT-эффектами и повышает стабильность игры."
+  "image": "https://images.goha.ru/E:NG/Rp/Sm8lcjuknj.jpg",
+  "text": "30 ноября 2026 года в раннем доступе на Steam вышла стратегия в реальном времени Warhammer 40,000: Dawn of War 4 — для тех, кто приобрел Commander Edition. Читать дальше →"
  }
 ]
