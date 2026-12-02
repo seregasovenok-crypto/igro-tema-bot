@@ -1,19 +1,6 @@
 {
  "queue": [
   {
-   "key": "gp-3716",
-   "kind": "free",
-   "store": "Steam",
-   "title": "Dwarven Realms (Steam) Key",
-   "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $9.99.",
-   "url": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway",
-   "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg",
-   "price": "Бесплатно",
-   "expires": null,
-   "priority": 92,
-   "found": 1796064756
-  },
-  {
    "key": "gp-2204",
    "kind": "free",
    "store": "itch.io",
@@ -64,19 +51,6 @@
    "expires": null,
    "priority": 92,
    "found": 1796064756
-  },
-  {
-   "key": "rss-https://www.igromania.ru/news/170386/state-of-decay-3-vyijdet-2-marta-no-tolko-v-rannem-dostupe-na-pc/",
-   "kind": "beta",
-   "store": null,
-   "title": "State of Decay 3 выйдет 2 марта — но только в раннем доступе на PC",
-   "text": "Создатели State of Decay 3 объявили дату выхода зомби-экшена — правда, только в раннем доступе на PC. Игра станет доступна 2 марта.",
-   "url": "https://www.igromania.ru/news/170386/state-of-decay-3-vyijdet-2-marta-no-tolko-v-rannem-dostupe-na-pc/",
-   "image": "https://newcdn.igromania.ru//r/8a32c10b8ef71c94ec883142d3e31777/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/2/1be37e10-b047-4337-b43c-16cf3ec509c6.jpg",
-   "price": null,
-   "expires": 1796413432,
-   "priority": 70,
-   "found": 1796240628
   },
   {
    "key": "rss-https://www.playground.ru/blind_descent/news/startoval_rannij_dostup_igry_na_vyzhivanie_blind_descent-1895736#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -155,6 +129,45 @@
    "expires": 1796326954,
    "priority": 70,
    "found": 1796154148
+  },
+  {
+   "key": "steam-release-5606970",
+   "kind": "release",
+   "store": "Steam",
+   "title": "We Have a Robot Problem",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5606970/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606970/a869e144defd1b8fad55d3a370912a342bff7bfb/header.jpg?t=1796245051",
+   "price": "165 ₽",
+   "expires": 1796507303,
+   "priority": 60,
+   "found": 1796248102
+  },
+  {
+   "key": "steam-release-3491640",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Mindbound",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/3491640/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491640/header.jpg?t=1796242317",
+   "price": "156 ₽",
+   "expires": 1796507303,
+   "priority": 60,
+   "found": 1796248102
+  },
+  {
+   "key": "steam-release-5541730",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Night Lab",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5541730/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5541730/7ac814f088d83d63f00cd37312b128474720c582/header.jpg?t=1796239917",
+   "price": "378 ₽",
+   "expires": 1796507303,
+   "priority": 60,
+   "found": 1796248102
   },
   {
    "key": "steam-release-5244440",
@@ -2547,19 +2560,6 @@
    "expires": 1796289540,
    "priority": 60,
    "found": 1796030340
-  },
-  {
-   "key": "steam-release-3985280",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Song of Kings",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/3985280/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3985280/5a14543972dfe2a35a1e22a30cf6eb70b7234a6b/header.jpg?t=1796021356",
-   "price": "923 ₽",
-   "expires": 1796281643,
-   "priority": 60,
-   "found": 1796022442
   }
  ],
  "posted": {
@@ -3600,6 +3600,45 @@
    "expires": 1796499829,
    "priority": 60,
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589750/23d0910803dee9147cc8cc648b3268b9a0e1dec9/header.jpg?t=1796236599",
+   "text": "Новинка уже доступна."
+  },
+  "gp-3716": {
+   "at": 1796248111,
+   "t": "dwarvenrealmssteamkey",
+   "title": "Dwarven Realms (Steam) Key",
+   "kind": "free",
+   "store": "Steam",
+   "url": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway",
+   "price": "Бесплатно",
+   "expires": null,
+   "priority": 92,
+   "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg",
+   "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $9.99."
+  },
+  "rss-https://www.igromania.ru/news/170386/state-of-decay-3-vyijdet-2-marta-no-tolko-v-rannem-dostupe-na-pc/": {
+   "at": 1796248172,
+   "t": "stateofdecay3выйдет2мартанотольковраннемдоступенаpc",
+   "title": "State of Decay 3 выйдет 2 марта — но только в раннем доступе на PC",
+   "kind": "beta",
+   "store": null,
+   "url": "https://www.igromania.ru/news/170386/state-of-decay-3-vyijdet-2-marta-no-tolko-v-rannem-dostupe-na-pc/",
+   "price": null,
+   "expires": 1796413432,
+   "priority": 70,
+   "image": "https://newcdn.igromania.ru//r/8a32c10b8ef71c94ec883142d3e31777/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/2/1be37e10-b047-4337-b43c-16cf3ec509c6.jpg",
+   "text": "Создатели State of Decay 3 объявили дату выхода зомби-экшена — правда, только в раннем доступе на PC. Игра станет доступна 2 марта."
+  },
+  "steam-release-5580460": {
+   "at": 1796248232,
+   "t": "mmaworldsimulator",
+   "title": "MMA World Simulator",
+   "kind": "release",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/5580460/",
+   "price": "395 ₽",
+   "expires": 1796507303,
+   "priority": 60,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5580460/2bfe46c03d3ef96ce9daa97ab3e0f90f8249ace3/header.jpg?t=1796245684",
    "text": "Новинка уже доступна."
   }
  }
