@@ -1,19 +1,6 @@
 {
  "queue": [
   {
-   "key": "gp-3862",
-   "kind": "free",
-   "store": "itch.io",
-   "title": "Ba Bị",
-   "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $4.99.",
-   "url": "https://www.gamerpower.com/open/n-a",
-   "image": "https://www.gamerpower.com/offers/1b/6b0a1024d09c7.jpg",
-   "price": "Бесплатно",
-   "expires": 1796428740,
-   "priority": 92,
-   "found": 1796064756
-  },
-  {
    "key": "gp-3863",
    "kind": "free",
    "store": "itch.io",
@@ -131,19 +118,6 @@
    "found": 1796064756
   },
   {
-   "key": "rss-https://www.goha.ru/titan-quest-2-poluchila-poslednee-krupnoe-obnovlenie-pered-vyhodom-iz-rannego-dostupa-4VeP9n",
-   "kind": "beta",
-   "store": null,
-   "title": "Titan Quest 2 получила последнее крупное обновление перед выходом из раннего доступа",
-   "text": "Небольшой хотфикс распространил фильтр ненормативной лексики на браузер лобби, а в четвёртой главе появились новые реликвии. Читать дальше →",
-   "url": "https://www.goha.ru/titan-quest-2-poluchila-poslednee-krupnoe-obnovlenie-pered-vyhodom-iz-rannego-dostupa-4VeP9n",
-   "image": "https://images.goha.ru/E:Cc/oT/oUAD8dkFEq.jpg",
-   "price": null,
-   "expires": 1796334386,
-   "priority": 70,
-   "found": 1796161581
-  },
-  {
    "key": "rss-https://www.playground.ru/marathon/news/v_marathon_poyavitsya_deathmatch_beta_pvp_rezhim_bez_vmeshatelstva_protivnikov_pod_upravleniem_ii-1895425#utm_source=rss&utm_medium=referral&utm_campaign=news",
    "kind": "beta",
    "store": null,
@@ -209,18 +183,6 @@
    "found": 1796064756
   },
   {
-   "key": "steam-sale-1808500-1796317200",
-   "kind": "discount",
-   "title": "ARC Raiders",
-   "text": "Скидка −50%.",
-   "url": "https://store.steampowered.com/app/1808500/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/28261332e481ebd131af413063dbda81f145641b/header_alt_assets_10.jpg?t=1795511323",
-   "price": "1 610 ₽ вместо 3 220 ₽",
-   "expires": 1796317200,
-   "priority": 65,
-   "found": 1795959508
-  },
-  {
    "key": "steam-sale-1332010-1796493600",
    "kind": "discount",
    "title": "Stray",
@@ -243,6 +205,84 @@
    "expires": 1796234400,
    "priority": 65,
    "found": 1795959508
+  },
+  {
+   "key": "steam-release-4595980",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Ship or Burn! В топку!",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4595980/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4595980/b40fee804697845c0f7e4662f38a9b91eb6504f3/header.jpg?t=1796191166",
+   "price": "359 ₽",
+   "expires": 1796457599,
+   "priority": 60,
+   "found": 1796198397
+  },
+  {
+   "key": "steam-release-4726580",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Cielle is Not Happy",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4726580/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4726580/c58caf065e9e19d9bd28604ae228268c7b1149c1/header.jpg?t=1796189393",
+   "price": "325 ₽",
+   "expires": 1796457599,
+   "priority": 60,
+   "found": 1796198397
+  },
+  {
+   "key": "steam-release-5104790",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Augment Mahjong",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5104790/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5104790/bafe0589f45de324cf13e14bdba91c79bdec5d4b/header.jpg?t=1796189683",
+   "price": "306 ₽",
+   "expires": 1796457599,
+   "priority": 60,
+   "found": 1796198397
+  },
+  {
+   "key": "steam-release-5577450",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Yo soy Konrad Voss",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5577450/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577450/84be0986305e1445956f5f8245886e7a96c8f51d/header.jpg?t=1796187872",
+   "price": "400 ₽",
+   "expires": 1796457599,
+   "priority": 60,
+   "found": 1796198397
+  },
+  {
+   "key": "steam-release-5097110",
+   "kind": "release",
+   "store": "Steam",
+   "title": "SLICKWAVE",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5097110/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5097110/e1b8e6b445ddf51eeeacbbc763e00085c2ccfa0d/header.jpg?t=1796189085",
+   "price": "148 ₽",
+   "expires": 1796457599,
+   "priority": 60,
+   "found": 1796198397
+  },
+  {
+   "key": "steam-release-4919510",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Ember Camp Knight",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4919510/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4919510/90d6bbd72d845be1abc8957e7f92df88d458547d/header.jpg?t=1796182313",
+   "price": "378 ₽",
+   "expires": 1796457599,
+   "priority": 60,
+   "found": 1796198397
   },
   {
    "key": "steam-release-5207980",
@@ -2461,6 +2501,45 @@
    "found": 1795959508
   },
   {
+   "key": "rss-https://www.playground.ru/hela/news/hela_of_mice_magic_otpravilas_v_reliz_skazochnoe_priklyuchenie_o_malenkoj_myshi_i_bolshoj_magii-1895601#utm_source=rss&utm_medium=referral&utm_campaign=news",
+   "kind": "news",
+   "store": null,
+   "title": "Hela: of Mice & Magic отправилась в релиз - сказочное приключение о маленькой мыши и большой магии",
+   "text": "Студия Windup Games выпустила Hela: of Mice & Magic - приключенческую игру о маленькой мыши-фамильяре, которой предстоит помочь заболевшей ведьме и вернуть гармонию в волшебный лес. Разработчики предлагают отправиться в путешествие по живописному миру, вдохновлённому...",
+   "url": "https://www.playground.ru/hela/news/hela_of_mice_magic_otpravilas_v_reliz_skazochnoe_priklyuchenie_o_malenkoj_myshi_i_bolshoj_magii-1895601#utm_source=rss&utm_medium=referral&utm_campaign=news",
+   "image": "https://i.playground.ru/e/hcCkGyMcV9qJGi1XvQsDbA.jpeg",
+   "price": null,
+   "expires": 1796371225,
+   "priority": 55,
+   "found": 1796198397
+  },
+  {
+   "key": "rss-https://www.playground.ru/misc/news/raskryta_data_vyhoda_v_rossii_trillera_zhena_i_pyos_gaya_richi-1895565#utm_source=rss&utm_medium=referral&utm_campaign=news",
+   "kind": "news",
+   "store": null,
+   "title": "Раскрыта дата выхода в России триллера \"Жена и Пёс\" Гая Ричи",
+   "text": "Картину покажут на неделю раньше мировой премьеры",
+   "url": "https://www.playground.ru/misc/news/raskryta_data_vyhoda_v_rossii_trillera_zhena_i_pyos_gaya_richi-1895565#utm_source=rss&utm_medium=referral&utm_campaign=news",
+   "image": "https://i.playground.ru/e/HeqiJtgrFAJ_fDFDp3YyXA.jpeg",
+   "price": null,
+   "expires": 1796371225,
+   "priority": 55,
+   "found": 1796198397
+  },
+  {
+   "key": "rss-https://www.cybersport.ru/tags/anime/obyavlena-data-vykhoda-vtoroi-chasti-tretego-sezona-anime-vanpanchmen-avtory",
+   "kind": "news",
+   "store": null,
+   "title": "Объявлена дата выхода второй части третьего сезона аниме «Ванпанчмен» — авторы показали трейлер",
+   "text": "Премьера второй части третьего сезона фантастического аниме-сериала «Ванпанчмен» (One Punch Man) состоится 9 января 2027 года. Об этом авторы шо...",
+   "url": "https://www.cybersport.ru/tags/anime/obyavlena-data-vykhoda-vtoroi-chasti-tretego-sezona-anime-vanpanchmen-avtory",
+   "image": "https://images.cybersport.ru/images/as-is/plain/07/074da837-9584-44cb-ac92-edf79c71b1bc.jpg",
+   "price": null,
+   "expires": 1796371229,
+   "priority": 55,
+   "found": 1796198397
+  },
+  {
    "key": "rss-https://www.goha.ru/reliz-gacha-rpg-shinobi-nexus-senran-kagura-otlozhili-iz-za-proverki-v-magazinah-prilozhenij-doKj06",
    "kind": "news",
    "store": null,
@@ -2472,123 +2551,6 @@
    "expires": 1796357005,
    "priority": 55,
    "found": 1796184198
-  },
-  {
-   "key": "rss-https://www.playground.ru/bioshock_infinite/news/vsya_trilogiya_bioshock_poyavitsya_v_xbox_game_pass_v_dekabre_reliz_mozhet_sovpast_s_the_game_awards-1895547#utm_source=rss&utm_medium=referral&utm_campaign=news",
-   "kind": "news",
-   "store": null,
-   "title": "Вся трилогия BioShock появится в Xbox Game Pass в декабре, релиз может совпасть с The Game Awards",
-   "text": "Все три части культовой серии шутеров BioShock готовятся к выходу в подписке Xbox Game Pass в этом месяце, однако Microsoft по неизвестной причине не упомянула их в официальном списке декабрьских новинок. Обновлённую трилогию обнаружили сами...",
-   "url": "https://www.playground.ru/bioshock_infinite/news/vsya_trilogiya_bioshock_poyavitsya_v_xbox_game_pass_v_dekabre_reliz_mozhet_sovpast_s_the_game_awards-1895547#utm_source=rss&utm_medium=referral&utm_campaign=news",
-   "image": "https://i.playground.ru/e/Sv-BgqsZDNF2nQtx_4Yi4g.png",
-   "price": null,
-   "expires": 1796347839,
-   "priority": 55,
-   "found": 1796175034
-  },
-  {
-   "key": "rss-https://www.playground.ru/misc/news/svezhaya_statistika_steam_v_2026_godu_pometku_ii_poluchili_svyshe_12_tysyach_igr_a_83_noyabrskih_relizov_provalilis-1895546#utm_source=rss&utm_medium=referral&utm_campaign=news",
-   "kind": "news",
-   "store": null,
-   "title": "Свежая статистика Steam: в 2026 году пометку ИИ получили свыше 12 тысяч игр, а 83% ноябрьских релизов провалились",
-   "text": "Наплыв низкокачественных проектов, созданных с помощью нейросетей, становится всё более серьёзной проблемой для магазина Steam. Согласно свежим данным портала SteamDB и аналитиков Alinea Analytics, за последние два года количество релизов с обязательным уведомлением об использовании...",
-   "url": "https://www.playground.ru/misc/news/svezhaya_statistika_steam_v_2026_godu_pometku_ii_poluchili_svyshe_12_tysyach_igr_a_83_noyabrskih_relizov_provalilis-1895546#utm_source=rss&utm_medium=referral&utm_campaign=news",
-   "image": "https://i.playground.ru/e/9JVWZIUpNZotzP2NaBD2jg.webp",
-   "price": null,
-   "expires": 1796340736,
-   "priority": 55,
-   "found": 1796167929
-  },
-  {
-   "key": "rss-https://stopgame.ru/newsdata/73704/subnautica_2_obnovilas_do_versii_20_s_relizom_apdeyta_tar_trek",
-   "kind": "news",
-   "store": null,
-   "title": "Subnautica 2 обновилась до версии 2.0 с релизом апдейта Tar Trek",
-   "text": "Ранняя версия Subnautica 2 получила первое глобальное обновление контента под названием Tar Trek. С релизом версии 2.0 разработчики продолжили основной сюжет, добавили новый регион, различные приспособления и всевозможные улучшения на основе пожеланий игроков.… […]",
-   "url": "https://stopgame.ru/newsdata/73704/subnautica_2_obnovilas_do_versii_20_s_relizom_apdeyta_tar_trek",
-   "image": "https://images.stopgame.ru/news/2026/12/01/HKOA8qG.jpg",
-   "price": null,
-   "expires": 1796334382,
-   "priority": 55,
-   "found": 1796161581
-  },
-  {
-   "key": "rss-https://www.playground.ru/marvels_blade/news/smi_microsoft_nashla_pokupatelya_dlya_arkane_lyon_reliz_marvels_blade_perenesli_na_2028_god_no_igru_ne_otmenyat-1895443#utm_source=rss&utm_medium=referral&utm_campaign=news",
-   "kind": "news",
-   "store": null,
-   "title": "СМИ: Microsoft нашла покупателя для Arkane Lyon - релиз Marvel's Blade перенесли на 2028 год, но игру не отменят",
-   "text": "По данным журналиста The Verge Тома Уоррена, Microsoft близка к завершению сделки по продаже Arkane Lyon - студии, известной серией Dishonored и занимающейся разработкой Marvel's Blade.",
-   "url": "https://www.playground.ru/marvels_blade/news/smi_microsoft_nashla_pokupatelya_dlya_arkane_lyon_reliz_marvels_blade_perenesli_na_2028_god_no_igru_ne_otmenyat-1895443#utm_source=rss&utm_medium=referral&utm_campaign=news",
-   "image": "https://i.playground.ru/e/jqBj5B9fgvsL1V2738tXaw.webp",
-   "price": null,
-   "expires": 1796326954,
-   "priority": 55,
-   "found": 1796154148
-  },
-  {
-   "key": "rss-https://www.playground.ru/metro_4/news/metro_2039_ushla_na_zoloto_reliz_4_fevralya_2027_goda-1895432#utm_source=rss&utm_medium=referral&utm_campaign=news",
-   "kind": "news",
-   "store": null,
-   "title": "Metro 2039 ушла \"на золото\" - релиз 4 февраля 2027 года",
-   "text": "Студия 4A Games сообщила о завершении разработки Metro 2039. Игра получила золотой статус, а значит, её релизу больше не угрожают переносы.",
-   "url": "https://www.playground.ru/metro_4/news/metro_2039_ushla_na_zoloto_reliz_4_fevralya_2027_goda-1895432#utm_source=rss&utm_medium=referral&utm_campaign=news",
-   "image": "https://i.playground.ru/e/VEqIHDmmQ2hhdJm_yJN8IQ.jpeg",
-   "price": null,
-   "expires": 1796326954,
-   "priority": 55,
-   "found": 1796154148
-  },
-  {
-   "key": "rss-https://www.playground.ru/dark_queen_of_mortholme/news/stala_izvestna_data_vyhoda_pikselnogo_ekshena_the_dark_queen_of_mortholme-1895374#utm_source=rss&utm_medium=referral&utm_campaign=news",
-   "kind": "news",
-   "store": null,
-   "title": "Стала известна дата выхода пиксельного экшена The Dark Queen of Mortholme",
-   "text": "Monster Theater и разработчик Mosu объявили дату выхода пиксельного экшена The Dark Queen of Mortholme. В обновлённом издании появятся оптимизация, несколько языков, достижения и исправления ошибок.",
-   "url": "https://www.playground.ru/dark_queen_of_mortholme/news/stala_izvestna_data_vyhoda_pikselnogo_ekshena_the_dark_queen_of_mortholme-1895374#utm_source=rss&utm_medium=referral&utm_campaign=news",
-   "image": "https://i.playground.ru/e/UPlvqC_bxgGKasckC9PffQ.jpeg",
-   "price": null,
-   "expires": 1796326954,
-   "priority": 55,
-   "found": 1796154148
-  },
-  {
-   "key": "rss-https://stopgame.ru/newsdata/73690/iz_metala_v_metroidvaniyu_obyavlena_data_reliza_voivod_the_nuclear_warrior",
-   "kind": "news",
-   "store": null,
-   "title": "Из метала в метроидванию — объявлена дата релиза Voivod: The Nuclear Warrior",
-   "text": "Весной 2025-го независимая эстонская студия Chaosmonger объявила о партнёрстве с канадской метал-группой Voivod и анонсировала Voivod: The Nuclear Warrior — экшен-метроидванию на основе мрачной вселенной из песен Voivod. Полтора года спустя разработчики определил… […]",
-   "url": "https://stopgame.ru/newsdata/73690/iz_metala_v_metroidvaniyu_obyavlena_data_reliza_voivod_the_nuclear_warrior",
-   "image": "https://images.stopgame.ru/news/2026/12/01/DAXOUu9Cd.jpg",
-   "price": null,
-   "expires": 1796313714,
-   "priority": 55,
-   "found": 1796140912
-  },
-  {
-   "key": "rss-https://www.igromania.ru/news/170351/platformer-kirby-and-the-world-beyond-poluchil-gejmplejnyij-trejler-s-datoj-reliza-4-marta/",
-   "kind": "news",
-   "store": null,
-   "title": "Платформер Kirby and the World Beyond получил геймплейный трейлер с датой релиза 4 марта",
-   "text": "Nintendo выпустила новый трейлер Kirby and the World Beyond и объявила дату релиза платформера — игра выйдет 4 марта 2027 года на Nintendo Switch 2.",
-   "url": "https://www.igromania.ru/news/170351/platformer-kirby-and-the-world-beyond-poluchil-gejmplejnyij-trejler-s-datoj-reliza-4-marta/",
-   "image": "https://newcdn.igromania.ru//r/6a4c5ae44f94599d33ae29d8ef623d8b/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/1/1dc9d812-7b76-4ff4-803a-a0da7ab584d6.jpg",
-   "price": null,
-   "expires": 1796313715,
-   "priority": 55,
-   "found": 1796140912
-  },
-  {
-   "key": "rss-https://www.playground.ru/fallout_4/news/grafika_v_fallout_4_vyshla_na_novyj_uroven_stal_dostupen_masshtabnyj_mod_s_globalnym_osvescheniem_i_obyomnymi_oblakami-1895362#utm_source=rss&utm_medium=referral&utm_campaign=news",
-   "kind": "news",
-   "store": null,
-   "title": "Графика в Fallout 4 вышла на новый уровень - стал доступен масштабный мод с глобальным освещением и объёмными облаками",
-   "text": "Энтузиаст под ником EnvEnvEnv выпустил глобальную графическую модификацию Atmospheric Rendering Overhaul (ARO) для Fallout 4. Проект призван кардинально освежить визуальную составляющую пустошей, полностью перерабатывая систему освещения, теней, тумана и неба.",
-   "url": "https://www.playground.ru/fallout_4/news/grafika_v_fallout_4_vyshla_na_novyj_uroven_stal_dostupen_masshtabnyj_mod_s_globalnym_osvescheniem_i_obyomnymi_oblakami-1895362#utm_source=rss&utm_medium=referral&utm_campaign=news",
-   "image": "https://i.playground.ru/e/nKnWLBxqycA4h1cTzPPPOQ.jpeg",
-   "price": null,
-   "expires": 1796306259,
-   "priority": 55,
-   "found": 1796133453
   }
  ],
  "posted": {
@@ -3434,6 +3396,45 @@
    "expires": 1796666400,
    "priority": 65,
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/header.jpg?t=1778518110",
+   "text": "Скидка −50%."
+  },
+  "gp-3862": {
+   "at": 1796198430,
+   "t": "babị",
+   "title": "Ba Bị",
+   "kind": "free",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/n-a",
+   "price": "Бесплатно",
+   "expires": 1796428740,
+   "priority": 92,
+   "image": "https://www.gamerpower.com/offers/1b/6b0a1024d09c7.jpg",
+   "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $4.99."
+  },
+  "rss-https://www.goha.ru/titan-quest-2-poluchila-poslednee-krupnoe-obnovlenie-pered-vyhodom-iz-rannego-dostupa-4VeP9n": {
+   "at": 1796198490,
+   "t": "titanquest2получилапоследнеекрупноеобновлениепередвыходомизр",
+   "title": "Titan Quest 2 получила последнее крупное обновление перед выходом из раннего доступа",
+   "kind": "beta",
+   "store": null,
+   "url": "https://www.goha.ru/titan-quest-2-poluchila-poslednee-krupnoe-obnovlenie-pered-vyhodom-iz-rannego-dostupa-4VeP9n",
+   "price": null,
+   "expires": 1796334386,
+   "priority": 70,
+   "image": "https://images.goha.ru/E:Cc/oT/oUAD8dkFEq.jpg",
+   "text": "Небольшой хотфикс распространил фильтр ненормативной лексики на браузер лобби, а в четвёртой главе появились новые реликвии. Читать дальше →"
+  },
+  "steam-sale-1808500-1796317200": {
+   "at": 1796198551,
+   "t": "arcraiders",
+   "title": "ARC Raiders",
+   "kind": "discount",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/1808500/",
+   "price": "1 610 ₽ вместо 3 220 ₽",
+   "expires": 1796317200,
+   "priority": 65,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/28261332e481ebd131af413063dbda81f145641b/header_alt_assets_10.jpg?t=1795511323",
    "text": "Скидка −50%."
   }
  }
