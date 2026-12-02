@@ -5,7 +5,8 @@ import subprocess
 import sys
 import time
 
-sys.path.append("third_party/Matcha-TTS")
+sys.path.insert(0, os.getcwd())
+sys.path.append(os.path.join(os.getcwd(), "third_party/Matcha-TTS"))
 OUT = os.environ.get("OUT", "/tmp/cv_out")
 os.makedirs(OUT, exist_ok=True)
 
