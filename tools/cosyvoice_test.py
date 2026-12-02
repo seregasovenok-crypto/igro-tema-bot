@@ -41,7 +41,6 @@ def make_prompt():
 
 def main():
     import torch
-    import torchaudio
     from cosyvoice.cli.cosyvoice import AutoModel
     torch.set_num_threads(os.cpu_count() or 4)
     t0 = time.time()
@@ -56,7 +55,8 @@ def main():
             stream=False, text_frontend=fe)]
         audio = torch.cat(parts, dim=1)
         wav = os.path.join(OUT, name + ".wav")
-        torchaudio.save(wav, audio, model.sample_rate)
+        import soundfile as sf
+        sf.write(wav, audio.squeeze(0).cpu().numpy(), model.sample_rate)
         dur = audio.shape[1] / model.sample_rate
         took = time.time() - t
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", wav, "-af", "loudnorm=I=-16:TP=-1.5",
