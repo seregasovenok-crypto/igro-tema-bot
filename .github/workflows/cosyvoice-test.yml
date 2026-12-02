@@ -25,6 +25,9 @@ jobs:
           pip install torch==2.3.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cpu
           grep -viE "extra-index-url|onnxruntime-gpu|deepspeed|tensorrt|^torch==|^torchaudio==" requirements.txt > /tmp/req.txt
           echo "onnxruntime==1.18.0" >> /tmp/req.txt
+          pip install "setuptools<70" wheel
+          W=$(grep -i "openai-whisper" /tmp/req.txt | head -1); [ -n "$W" ] && pip install --no-build-isolation "$W"
+          grep -vi "openai-whisper" /tmp/req.txt > /tmp/req2.txt && mv /tmp/req2.txt /tmp/req.txt
           pip install -r /tmp/req.txt edge-tts==7.2.3 huggingface_hub
           python -c "from huggingface_hub import snapshot_download; snapshot_download('FunAudioLLM/Fun-CosyVoice3-0.5B-2512', local_dir='pretrained_models/Fun-CosyVoice3-0.5B')"
           df -h /
