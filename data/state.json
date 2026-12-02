@@ -1,19 +1,6 @@
 {
  "queue": [
   {
-   "key": "gp-3863",
-   "kind": "free",
-   "store": "itch.io",
-   "title": "Lonely in the Winter",
-   "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $2.99.",
-   "url": "https://www.gamerpower.com/open/lonely-in-the-winter-itch-io-giveaway",
-   "image": "https://www.gamerpower.com/offers/1b/6b0a113ba497d.jpg",
-   "price": "Бесплатно",
-   "expires": 1796601540,
-   "priority": 92,
-   "found": 1796064756
-  },
-  {
    "key": "gp-3865",
    "kind": "free",
    "store": "itch.io",
@@ -118,6 +105,45 @@
    "found": 1796064756
   },
   {
+   "key": "rss-https://www.goha.ru/trading-kingdom-otpravitsya-v-rannij-dostup-4-dekabrya-stroim-torgovuyu-imperiyu-v-srednevekovoj-italii-lWoPEk",
+   "kind": "beta",
+   "store": null,
+   "title": "Trading Kingdom отправится в ранний доступ 4 декабря — строим торговую империю в средневековой Италии",
+   "text": "Вместо завоевания земель силой — рынки, торговые маршруты и экономическое соперничество. 4 декабря в Steam стартует ранний доступ Trading Kingdom, где предстоит пройти путь от разорённого фермера до одного из самых влиятельных купцов Северной Италии. Читать дальше →",
+   "url": "https://www.goha.ru/trading-kingdom-otpravitsya-v-rannij-dostup-4-dekabrya-stroim-torgovuyu-imperiyu-v-srednevekovoj-italii-lWoPEk",
+   "image": "https://images.goha.ru/E:DK/AQ/KHPO9VlYRN.jpg",
+   "price": null,
+   "expires": 1796380033,
+   "priority": 70,
+   "found": 1796207226
+  },
+  {
+   "key": "rss-https://www.goha.ru/vyzhivalka-pro-poezd-railborn-vyjdet-v-rannem-dostupe-vesnoj-2027-goda-d2y5VO",
+   "kind": "beta",
+   "store": null,
+   "title": "Выживалка про поезд Railborn выйдет в раннем доступе весной 2027 года",
+   "text": "Игрокам предстоит собрать поезд с нуля, превратить его в подвижную базу для 1–4 человек и воссоздавать на борту погибающие биомы из редких растений. Читать дальше →",
+   "url": "https://www.goha.ru/vyzhivalka-pro-poezd-railborn-vyjdet-v-rannem-dostupe-vesnoj-2027-goda-d2y5VO",
+   "image": "https://images.goha.ru/E:N2/Ko/hN0lXnHfLy.jpg",
+   "price": null,
+   "expires": 1796380033,
+   "priority": 70,
+   "found": 1796207226
+  },
+  {
+   "key": "rss-https://www.goha.ru/sostoyalsya-reliz-v-rannem-dostupe-spaseniya-zhanra-mmorpg-ashram-online-430WjG",
+   "kind": "beta",
+   "store": null,
+   "title": "Состоялся релиз в раннем доступе спасения жанра MMORPG Ashram Online",
+   "text": "Независимая студия Brainsoft Games в лице одного человека провела финальный вайп и выпустила MMORPG-поделие Ashram Online в ранний доступ Steam по цене $10 (это за базовую версию). Читать дальше →",
+   "url": "https://www.goha.ru/sostoyalsya-reliz-v-rannem-dostupe-spaseniya-zhanra-mmorpg-ashram-online-430WjG",
+   "image": "https://images.goha.ru/E:Co/Ve/QnuUGn9TDG.jpg",
+   "price": null,
+   "expires": 1796380033,
+   "priority": 70,
+   "found": 1796207226
+  },
+  {
    "key": "rss-https://www.playground.ru/marathon/news/v_marathon_poyavitsya_deathmatch_beta_pvp_rezhim_bez_vmeshatelstva_protivnikov_pod_upravleniem_ii-1895425#utm_source=rss&utm_medium=referral&utm_campaign=news",
    "kind": "beta",
    "store": null,
@@ -183,18 +209,6 @@
    "found": 1796064756
   },
   {
-   "key": "steam-sale-1332010-1796493600",
-   "kind": "discount",
-   "title": "Stray",
-   "text": "Скидка −50%.",
-   "url": "https://store.steampowered.com/app/1332010/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/71daca1910d664d31240b9623a495e0c0828807f/header.jpg?t=1785424330",
-   "price": "634 ₽ вместо 1 269 ₽",
-   "expires": 1796493600,
-   "priority": 65,
-   "found": 1795959508
-  },
-  {
    "key": "steam-sale-4000-1796234400",
    "kind": "discount",
    "title": "Garry's Mod",
@@ -205,6 +219,97 @@
    "expires": 1796234400,
    "priority": 65,
    "found": 1795959508
+  },
+  {
+   "key": "steam-release-5106760",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Tip-Top Tortoise Truck",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5106760/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5106760/bfd5b85ee330cf039e81cd8387330f5d5b83494f/header.jpg?t=1796205968",
+   "price": "147 ₽",
+   "expires": 1796466428,
+   "priority": 60,
+   "found": 1796207226
+  },
+  {
+   "key": "steam-release-5429360",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Wickwoven",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5429360/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5429360/ccadd5e3020e751badc89bac52169e7d94f477d7/header.jpg?t=1796205111",
+   "price": "445 ₽",
+   "expires": 1796466428,
+   "priority": 60,
+   "found": 1796207226
+  },
+  {
+   "key": "steam-release-5372790",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Mini Grid",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5372790/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5372790/70beb445da83078561b32fc3cd9df92ea0dcd402/header.jpg?t=1796203558",
+   "price": "324 ₽",
+   "expires": 1796466428,
+   "priority": 60,
+   "found": 1796207226
+  },
+  {
+   "key": "steam-release-5566040",
+   "kind": "release",
+   "store": "Steam",
+   "title": "inZOI: В центре внимания",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5566040/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566040/d8d119d7f93eb92c2c84cae61baf8e5c437a3cef/header.jpg?t=1796200258",
+   "price": null,
+   "expires": 1796466428,
+   "priority": 60,
+   "found": 1796207226
+  },
+  {
+   "key": "steam-release-4734240",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Crisis Cabinet",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4734240/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4734240/665f5379bdca44a6abefe589c9e8967cad6655e5/header.jpg?t=1796201021",
+   "price": "625 ₽",
+   "expires": 1796466428,
+   "priority": 60,
+   "found": 1796207226
+  },
+  {
+   "key": "steam-release-3005720",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Ink Escape: Coven Conundrum",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/3005720/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3005720/44492e347730e53f4ac8d20552236696ffd45322/header.jpg?t=1796198477",
+   "price": "450 ₽",
+   "expires": 1796466428,
+   "priority": 60,
+   "found": 1796207226
+  },
+  {
+   "key": "steam-release-2801310",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Eight Legs, Seven Nights",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/2801310/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2801310/b015316f2c63e8538b48813665ef3bd932221c17/header.jpg?t=1796200443",
+   "price": "306 ₽",
+   "expires": 1796466428,
+   "priority": 60,
+   "found": 1796207226
   },
   {
    "key": "steam-release-4595980",
@@ -2451,106 +2556,6 @@
    "expires": 1796218709,
    "priority": 60,
    "found": 1795959508
-  },
-  {
-   "key": "steam-release-5095920",
-   "kind": "release",
-   "title": "Unedited Footage: The Abandoned Factory",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5095920/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095920/44c9540112d5d8b1bf15d08d3b70cfcde6287842/header.jpg?t=1795941046",
-   "price": "256 ₽",
-   "expires": 1796218709,
-   "priority": 60,
-   "found": 1795959508
-  },
-  {
-   "key": "steam-release-5389000",
-   "kind": "release",
-   "title": "Infinite Night 2",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5389000/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5389000/adb2f7b44a169f9417245300a3d67c7d0b8e1873/header.jpg?t=1795943149",
-   "price": "160 ₽",
-   "expires": 1796218709,
-   "priority": 60,
-   "found": 1795959508
-  },
-  {
-   "key": "steam-release-5086460",
-   "kind": "release",
-   "title": "PeeVPee",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5086460/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5086460/5cf13f8ef535f54851fa4ebfd4d5c9ac905e3ec6/header.jpg?t=1795931656",
-   "price": "268 ₽",
-   "expires": 1796218709,
-   "priority": 60,
-   "found": 1795959508
-  },
-  {
-   "key": "steam-release-4819280",
-   "kind": "release",
-   "title": "Prowlers Shift",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/4819280/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4819280/9f504a536db481f65ba41a65ff53075b22035891/header.jpg?t=1795927617",
-   "price": "325 ₽",
-   "expires": 1796218709,
-   "priority": 60,
-   "found": 1795959508
-  },
-  {
-   "key": "rss-https://www.playground.ru/hela/news/hela_of_mice_magic_otpravilas_v_reliz_skazochnoe_priklyuchenie_o_malenkoj_myshi_i_bolshoj_magii-1895601#utm_source=rss&utm_medium=referral&utm_campaign=news",
-   "kind": "news",
-   "store": null,
-   "title": "Hela: of Mice & Magic отправилась в релиз - сказочное приключение о маленькой мыши и большой магии",
-   "text": "Студия Windup Games выпустила Hela: of Mice & Magic - приключенческую игру о маленькой мыши-фамильяре, которой предстоит помочь заболевшей ведьме и вернуть гармонию в волшебный лес. Разработчики предлагают отправиться в путешествие по живописному миру, вдохновлённому...",
-   "url": "https://www.playground.ru/hela/news/hela_of_mice_magic_otpravilas_v_reliz_skazochnoe_priklyuchenie_o_malenkoj_myshi_i_bolshoj_magii-1895601#utm_source=rss&utm_medium=referral&utm_campaign=news",
-   "image": "https://i.playground.ru/e/hcCkGyMcV9qJGi1XvQsDbA.jpeg",
-   "price": null,
-   "expires": 1796371225,
-   "priority": 55,
-   "found": 1796198397
-  },
-  {
-   "key": "rss-https://www.playground.ru/misc/news/raskryta_data_vyhoda_v_rossii_trillera_zhena_i_pyos_gaya_richi-1895565#utm_source=rss&utm_medium=referral&utm_campaign=news",
-   "kind": "news",
-   "store": null,
-   "title": "Раскрыта дата выхода в России триллера \"Жена и Пёс\" Гая Ричи",
-   "text": "Картину покажут на неделю раньше мировой премьеры",
-   "url": "https://www.playground.ru/misc/news/raskryta_data_vyhoda_v_rossii_trillera_zhena_i_pyos_gaya_richi-1895565#utm_source=rss&utm_medium=referral&utm_campaign=news",
-   "image": "https://i.playground.ru/e/HeqiJtgrFAJ_fDFDp3YyXA.jpeg",
-   "price": null,
-   "expires": 1796371225,
-   "priority": 55,
-   "found": 1796198397
-  },
-  {
-   "key": "rss-https://www.cybersport.ru/tags/anime/obyavlena-data-vykhoda-vtoroi-chasti-tretego-sezona-anime-vanpanchmen-avtory",
-   "kind": "news",
-   "store": null,
-   "title": "Объявлена дата выхода второй части третьего сезона аниме «Ванпанчмен» — авторы показали трейлер",
-   "text": "Премьера второй части третьего сезона фантастического аниме-сериала «Ванпанчмен» (One Punch Man) состоится 9 января 2027 года. Об этом авторы шо...",
-   "url": "https://www.cybersport.ru/tags/anime/obyavlena-data-vykhoda-vtoroi-chasti-tretego-sezona-anime-vanpanchmen-avtory",
-   "image": "https://images.cybersport.ru/images/as-is/plain/07/074da837-9584-44cb-ac92-edf79c71b1bc.jpg",
-   "price": null,
-   "expires": 1796371229,
-   "priority": 55,
-   "found": 1796198397
-  },
-  {
-   "key": "rss-https://www.goha.ru/reliz-gacha-rpg-shinobi-nexus-senran-kagura-otlozhili-iz-za-proverki-v-magazinah-prilozhenij-doKj06",
-   "kind": "news",
-   "store": null,
-   "title": "Релиз гача-RPG Shinobi Nexus: Senran Kagura отложили из-за проверки в магазинах приложений",
-   "text": "Студия Honey Parade Games и издательство Marvelous отложили запуск ролевой гача-игры Shinovi Nexus: Senran Kagura, изначально запланированный на 29 ноября 2026 года для iOS, Android и ПК (через платформу DMM Games). Читать дальше →",
-   "url": "https://www.goha.ru/reliz-gacha-rpg-shinobi-nexus-senran-kagura-otlozhili-iz-za-proverki-v-magazinah-prilozhenij-doKj06",
-   "image": "https://images.goha.ru/E:Co/wt/njTtChBoJp.jpg",
-   "price": null,
-   "expires": 1796357005,
-   "priority": 55,
-   "found": 1796184198
   }
  ],
  "posted": {
@@ -3435,6 +3440,45 @@
    "expires": 1796317200,
    "priority": 65,
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/28261332e481ebd131af413063dbda81f145641b/header_alt_assets_10.jpg?t=1795511323",
+   "text": "Скидка −50%."
+  },
+  "gp-3863": {
+   "at": 1796207235,
+   "t": "lonelyinthewinter",
+   "title": "Lonely in the Winter",
+   "kind": "free",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/lonely-in-the-winter-itch-io-giveaway",
+   "price": "Бесплатно",
+   "expires": 1796601540,
+   "priority": 92,
+   "image": "https://www.gamerpower.com/offers/1b/6b0a113ba497d.jpg",
+   "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $2.99."
+  },
+  "rss-https://www.goha.ru/zagruzit-klient-embers-of-the-uncrowned-dlya-novogo-plejtesta-mozhno-budet-uzhe-zavtra-xLovEN": {
+   "at": 1796207296,
+   "t": "загрузитьклиентembersoftheuncrownedдляновогоплейтестаможнобу",
+   "title": "Загрузить клиент Embers of the Uncrowned для нового плейтеста можно будет уже завтра",
+   "kind": "beta",
+   "store": null,
+   "url": "https://www.goha.ru/zagruzit-klient-embers-of-the-uncrowned-dlya-novogo-plejtesta-mozhno-budet-uzhe-zavtra-xLovEN",
+   "price": null,
+   "expires": 1796380033,
+   "priority": 70,
+   "image": "https://images.goha.ru/E:C7/as/NSWpYj4kfU.jpg",
+   "text": "Разработчики Embers of the Uncrowned готовят очередное тестирование, в котором игроки смогут опробовать новый класс Nightstalker, переработанные деревья навыков и дополнительный боевой контент. Заранее скачать клиент разрешат уже 3 декабря. Читать дальше →"
+  },
+  "steam-sale-1332010-1796493600": {
+   "at": 1796207356,
+   "t": "stray",
+   "title": "Stray",
+   "kind": "discount",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/1332010/",
+   "price": "634 ₽ вместо 1 269 ₽",
+   "expires": 1796493600,
+   "priority": 65,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/71daca1910d664d31240b9623a495e0c0828807f/header.jpg?t=1785424330",
    "text": "Скидка −50%."
   }
  }
