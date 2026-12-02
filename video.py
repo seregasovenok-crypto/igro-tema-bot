@@ -40,6 +40,9 @@ USED_FILE = os.path.join(ROOT, "data", "video_used.json")
 USED_DAYS = 14  # игра не повторяется в роликах 2 недели
 VOICE = os.environ.get("VIDEO_VOICE", "ru-RU-DmitryNeural")
 VOICE_RATE = os.environ.get("VIDEO_VOICE_RATE", "+8%")
+TTS_ENGINE = os.environ.get("TTS_ENGINE", "edge")  # edge | cosyvoice
+COSYVOICE_DIR = os.environ.get("COSYVOICE_DIR", "/tmp/CosyVoice")
+COSY_PROMPT_TEXT = "Привет! Это короткий пример моего голоса для озвучки игровых новостей."
 HOURS = int(os.environ.get("VIDEO_HOURS", "26"))
 CHANNEL = os.environ.get("TELEGRAM_CHANNEL", "@IgRo_Tema")
 UA = "Mozilla/5.0 (compatible; GameNewsBot/1.0)"
@@ -317,9 +320,98 @@ def gtts_save(text, path):
         return False
 
 
+def _plural(n, one, few, many):
+    n = abs(n) % 100
+    if 11 <= n <= 19:
+        return many
+    return one if n % 10 == 1 else few if 2 <= n % 10 <= 4 else many
+
+
+def spoken_numbers(text):
+    """Числа словами для CosyVoice: 566 рублей → пятьсот шестьдесят шесть рублей."""
+    from num2words import num2words
+    text = re.sub(r"(\d),(\d{3})\b", r"\1\2", text)
+    unit = {"рубл": ("рубль", "рубля", "рублей"), "процент": ("процент", "процента", "процентов")}
+
+    def repl(m):
+        num, frac, word = m.group(1), m.group(2), m.group(3) or ""
+        if not frac and word.lower() in MONTHS and 1 <= int(num) <= 31:  # до 12 декабря → двенадцатого
+            return f"{num2words(int(num), lang='ru', to='ordinal', case='genitive')} {word}"
+        years = {"году": "prepositional", "года": "genitive", "год": "nominative"}
+        if not frac and word.lower() in years and 1900 <= int(num) <= 2100:  # в 2026 году
+            return f"{num2words(int(num), lang='ru', to='ordinal', case=years[word.lower()])} {word}"
+        if frac:
+            spoken = num2words(float(f"{num}.{frac}"), lang="ru")
+        else:
+            spoken = re.sub(r"^одна тысяча", "тысяча", num2words(int(num), lang="ru"))
+        for stem, forms in unit.items():
+            if word.lower().startswith(stem) and not frac:
+                return f"{spoken} {_plural(int(num), *forms)}"
+        return f"{spoken} {word}".rstrip()
+
+    return re.sub(r"(\d+)(?:[.,](\d+))?(?:\s+([А-Яа-яЁё]+))?", repl, text)
+
+
+_COSY = {}
+
+
+def cosy_model(work):
+    if "model" not in _COSY:
+        import torch
+        sys.path.insert(0, COSYVOICE_DIR)
+        sys.path.append(os.path.join(COSYVOICE_DIR, "third_party", "Matcha-TTS"))
+        from cosyvoice.cli.cosyvoice import AutoModel
+        torch.set_num_threads(os.cpu_count() or 4)
+        t0 = time.time()
+        _COSY["model"] = AutoModel(model_dir=os.path.join(COSYVOICE_DIR, "pretrained_models", "Fun-CosyVoice3-0.5B"))
+        print(f"CosyVoice загружен за {time.time() - t0:.0f} с")
+        own = os.environ.get("VOICE_PROMPT")
+        wav = os.path.join(work, "prompt.wav")
+        if own and os.path.exists(own):
+            src, txt = own, open(own.rsplit(".", 1)[0] + ".txt", encoding="utf-8").read().strip()
+        else:  # образец тембра: Дмитрий от Microsoft
+            src, txt = os.path.join(work, "prompt.mp3"), COSY_PROMPT_TEXT
+            asyncio.run(__import__("edge_tts").Communicate(txt, VOICE).save(src))
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-ac", "1", "-ar", "16000", wav], check=True)
+        _COSY["prompt"] = (wav, "You are a helpful assistant.<|endofprompt|>" + txt)
+    return _COSY["model"], _COSY["prompt"]
+
+
+def cosy_save(text, path, work):
+    import soundfile as sf
+    import torch
+    model, (wav, prompt) = cosy_model(work)
+    t = time.time()
+    parts = [j["tts_speech"] for j in model.inference_zero_shot(
+        spoken_numbers(text), prompt, wav, stream=False, text_frontend=False)]
+    audio = torch.cat(parts, dim=1).squeeze(0).cpu().numpy()
+    raw = path + ".wav"
+    sf.write(raw, audio, model.sample_rate)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-b:a", "192k", path], check=True)
+    os.remove(raw)
+    print(f"CosyVoice: {len(audio) / model.sample_rate:.1f} с звука за {time.time() - t:.0f} с")
+
+
+def synth_cosy(texts, work):
+    try:
+        result = []
+        for i, text in enumerate(texts):
+            path = os.path.join(work, f"c{i}.mp3")
+            cosy_save(text, path, work)
+            result.append((path, None))
+        return result
+    except Exception as e:  # noqa: BLE001
+        print("CosyVoice не сработал, беру голос Microsoft:", repr(e)[:300])
+        return None
+
+
 def synth_all(texts, work):
     if os.environ.get("VIDEO_NO_VOICE") == "1":
         return [(None, None)] * len(texts)
+    if TTS_ENGINE == "cosyvoice":
+        res = synth_cosy(texts, work)
+        if res:
+            return res
     result = []
     for i, text in enumerate(texts):
         path = os.path.join(work, f"a{i}.mp3")
