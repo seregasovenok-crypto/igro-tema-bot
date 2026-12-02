@@ -1,41 +1,41 @@
 [
  {
-  "at": 1796140943,
-  "t": "mydarkestwitch",
-  "title": "My Darkest Witch",
+  "at": 1796161588,
+  "t": "rulebound",
+  "title": "Rulebound",
   "kind": "free",
-  "store": null,
-  "url": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway",
+  "store": "itch.io",
+  "url": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
   "price": "Бесплатно",
-  "expires": null,
+  "expires": 1798761540,
   "priority": 92,
-  "image": "https://www.gamerpower.com/offers/1b/69061997da81d.jpg",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $4.99."
+  "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $6.99."
  },
  {
-  "at": 1796207356,
-  "t": "stray",
-  "title": "Stray",
+  "at": 1796227493,
+  "t": "barotrauma",
+  "title": "Barotrauma",
   "kind": "discount",
   "store": "Steam",
-  "url": "https://store.steampowered.com/app/1332010/",
-  "price": "634 ₽ вместо 1 269 ₽",
-  "expires": 1796493600,
+  "url": "https://store.steampowered.com/app/602960/",
+  "price": "750 ₽ вместо 1 499 ₽",
+  "expires": 1797429600,
   "priority": 65,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/71daca1910d664d31240b9623a495e0c0828807f/header.jpg?t=1785424330",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/0ca63d888fb17c76fdff740d4baa64744d51463b/header_alt_assets_23.jpg?t=1796221614",
   "text": "Скидка −50%."
  },
  {
-  "at": 1796141064,
-  "t": "выживаниенаживоммарсевкооперативедо4человекblinddescentвыйде",
-  "title": "Выживание на живом Марсе в кооперативе до 4 человек: Blind Descent выйдет в раннем доступе Steam 2 декабря 2026 года",
+  "at": 1796161648,
+  "t": "выживачпропостройкупоездаrailbornстартуетвраннемдоступевесно",
+  "title": "Выживач про постройку поезда Railborn стартует в раннем доступе весной 2027-го",
   "kind": "beta",
   "store": null,
-  "url": "https://www.goha.ru/vyzhivanie-na-zhivom-marse-v-kooperative-do-4-chelovek-blind-descent-vyjdet-v-rannem-dostupe-steam-2-dekabrya-2026-goda-430WVj",
+  "url": "https://stopgame.ru/newsdata/73706/vyzhivach_pro_postroyku_poezda_railborn_startuet_v_rannem_dostupe_vesnoy_2027_go",
   "price": null,
-  "expires": 1796299108,
+  "expires": 1796334382,
   "priority": 70,
-  "image": "https://images.goha.ru/E:D3/7O/3GJIX6zdCh.jpg",
-  "text": "2 декабря 2026 года в раннем доступе Steam выйдет симулятор выживания Blind Descent от студии Pokuch, предлагающий одиночное прохождение или кооператив до 4 игроков (вместе с 3 напарниками) на Марсе с собственной экосистемой. Читать дальше →"
+  "image": "https://images.stopgame.ru/news/2026/12/01/6PRA9wpEt.jpg",
+  "text": "Трейлер с анонсом релизного окна Railborn в раннем доступе.… […]"
  }
 ]

@@ -1,41 +1,41 @@
 [
  {
-  "at": 1796154159,
-  "t": "atinystickertalemobile",
-  "title": "A Tiny Sticker Tale (Mobile)",
+  "at": 1796198430,
+  "t": "babị",
+  "title": "Ba Bị",
   "kind": "free",
-  "store": null,
-  "url": "https://www.gamerpower.com/open/a-tiny-sticker-tale-mobile-giveaway",
+  "store": "itch.io",
+  "url": "https://www.gamerpower.com/open/n-a",
   "price": "Бесплатно",
-  "expires": 1796342340,
+  "expires": 1796428740,
   "priority": 92,
-  "image": "https://www.gamerpower.com/offers/1b/6b085c2f77be3.jpg",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $3.99."
+  "image": "https://www.gamerpower.com/offers/1b/6b0a1024d09c7.jpg",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $4.99."
  },
  {
-  "at": 1796219270,
-  "t": "garrysmod",
-  "title": "Garry's Mod",
-  "kind": "discount",
-  "store": "Steam",
-  "url": "https://store.steampowered.com/app/4000/",
-  "price": "375 ₽ вместо 750 ₽",
-  "expires": 1796234400,
-  "priority": 65,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4000/header.jpg?t=1776868682",
-  "text": "Скидка −50%."
- },
- {
-  "at": 1796154220,
-  "t": "авторывременраздоразапустилипоэтапныйплейтестремейкаthornyti",
-  "title": "Авторы \"Времен Раздора\" запустили поэтапный плейтест ремейка Thorny Times в Steam",
+  "at": 1796198490,
+  "t": "titanquest2получилапоследнеекрупноеобновлениепередвыходомизр",
+  "title": "Titan Quest 2 получила последнее крупное обновление перед выходом из раннего доступа",
   "kind": "beta",
   "store": null,
-  "url": "https://www.playground.ru/thorny_times/news/avtory_vremen_razdora_zapustili_poetapnyj_plejtest_remejka_thorny_times_v_steam-1895464#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "url": "https://www.goha.ru/titan-quest-2-poluchila-poslednee-krupnoe-obnovlenie-pered-vyhodom-iz-rannego-dostupa-4VeP9n",
   "price": null,
-  "expires": 1796326954,
+  "expires": 1796334386,
   "priority": 70,
-  "image": "https://i.playground.ru/e/qUsYASuO0iVQslWYf8xYUw.png",
-  "text": "Студия Aterdux Entertainment начала рассылку приглашений на закрытое тестирование тактической ролевой стратегии Thorny Times, представляющей собой современное воплощение классической игры \"Времена Раздора\" 2004 года. На старте плейтеста в Steam доступ к новой сборке получили только..."
+  "image": "https://images.goha.ru/E:Cc/oT/oUAD8dkFEq.jpg",
+  "text": "Небольшой хотфикс распространил фильтр ненормативной лексики на браузер лобби, а в четвёртой главе появились новые реликвии. Читать дальше →"
+ },
+ {
+  "at": 1796154341,
+  "t": "cardelis",
+  "title": "Cardelis",
+  "kind": "release",
+  "store": "Steam",
+  "url": "https://store.steampowered.com/app/4747680/",
+  "price": null,
+  "expires": 1796413349,
+  "priority": 60,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4747680/e19e9ffd25d592bcf525db3095e479c6dca8e074/header.jpg?t=1796152742",
+  "text": "Новинка уже доступна."
  }
 ]
