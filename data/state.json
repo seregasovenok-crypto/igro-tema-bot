@@ -1,19 +1,6 @@
 {
  "queue": [
   {
-   "key": "gp-3251",
-   "kind": "free",
-   "store": null,
-   "title": "Sharknado VR (Rift)",
-   "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $1.99.",
-   "url": "https://www.gamerpower.com/open/sharknado-vr-rift-giveaway",
-   "image": "https://www.gamerpower.com/offers/1b/689aece93310e.jpg",
-   "price": "Бесплатно",
-   "expires": null,
-   "priority": 92,
-   "found": 1796064756
-  },
-  {
    "key": "gp-3316",
    "kind": "free",
    "store": null,
@@ -142,6 +129,97 @@
    "expires": 1796326954,
    "priority": 70,
    "found": 1796154148
+  },
+  {
+   "key": "steam-release-4955120",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Hexa-Gone",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4955120/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4955120/57afbcceb13019bfffd64665824e5107287909cb/header.jpg?t=1796295610",
+   "price": "288 ₽",
+   "expires": 1796558785,
+   "priority": 60,
+   "found": 1796299584
+  },
+  {
+   "key": "steam-release-4218970",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Autobahn Police Simulator 4",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4218970/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218970/ef96239beeca0094d64ee73e23d4d7c7b75ddd2d/header.jpg?t=1796298459",
+   "price": "1 400 ₽",
+   "expires": 1796558785,
+   "priority": 60,
+   "found": 1796299584
+  },
+  {
+   "key": "steam-release-5450460",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Gate Rogue",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5450460/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5450460/f7bce69ec29e16b9da82889f17aa96dd6d0373ab/header.jpg?t=1796292020",
+   "price": "288 ₽",
+   "expires": 1796558785,
+   "priority": 60,
+   "found": 1796299584
+  },
+  {
+   "key": "steam-release-4004820",
+   "kind": "release",
+   "store": "Steam",
+   "title": "FreeStyle Football 2",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4004820/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4004820/0e131f5e9ca2918c342e8c8679341fee49b1b75e/header.jpg?t=1796295374",
+   "price": "2 050 ₽",
+   "expires": 1796558785,
+   "priority": 60,
+   "found": 1796299584
+  },
+  {
+   "key": "steam-release-5561360",
+   "kind": "release",
+   "store": "Steam",
+   "title": "THE FINALS - 3rd Anniversary Bundle",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5561360/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561360/4cd02cb56428c1ee1a4ef83518cd7347315d8753/header.jpg?t=1796291886",
+   "price": "900 ₽",
+   "expires": 1796558785,
+   "priority": 60,
+   "found": 1796299584
+  },
+  {
+   "key": "steam-release-4421420",
+   "kind": "release",
+   "store": "Steam",
+   "title": "HUNGER - Imperial Pack",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4421420/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4421420/4837e2d74347f8d67faf5c64d92d9b68f0bef54a/header.jpg?t=1796290579",
+   "price": "1 235 ₽",
+   "expires": 1796558785,
+   "priority": 60,
+   "found": 1796299584
+  },
+  {
+   "key": "steam-release-4868330",
+   "kind": "release",
+   "store": "Steam",
+   "title": "DD成王",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4868330/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868330/1825f6ba020f1821e52d31ab6a05903b7eef0caa/header.jpg?t=1796289395",
+   "price": "51 ₽",
+   "expires": 1796558785,
+   "priority": 60,
+   "found": 1796299584
   },
   {
    "key": "steam-release-4714070",
@@ -2482,84 +2560,6 @@
    "expires": 1796323957,
    "priority": 60,
    "found": 1796064756
-  },
-  {
-   "key": "steam-release-5595710",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Charmbound",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5595710/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595710/55446bce62c067c1d616e34144aa7cdc36c68330/header.jpg?t=1796061665",
-   "price": "192 ₽",
-   "expires": 1796323957,
-   "priority": 60,
-   "found": 1796064756
-  },
-  {
-   "key": "steam-release-4961310",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Terrahold",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/4961310/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4961310/db750ee921148ce5d493027729ab0db50edaa216/header.jpg?t=1796061664",
-   "price": "252 ₽",
-   "expires": 1796323957,
-   "priority": 60,
-   "found": 1796064756
-  },
-  {
-   "key": "steam-release-5387110",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Too. Many. Socks.",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5387110/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5387110/40db6458b15d252bb9d97bc4b5d2e58ada8260a6/header.jpg?t=1796061651",
-   "price": "246 ₽",
-   "expires": 1796323957,
-   "priority": 60,
-   "found": 1796064756
-  },
-  {
-   "key": "steam-release-3049240",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Spaceborn Awakening",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/3049240/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3049240/4626086d2754f6931d3f3be54f227cb2100e297c/header.jpg?t=1796061650",
-   "price": "454 ₽",
-   "expires": 1796323957,
-   "priority": 60,
-   "found": 1796064756
-  },
-  {
-   "key": "steam-release-4561890",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Pastry Pile Up",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/4561890/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4561890/01bc057d9aff59a489bb7384a72bac58a985fc3b/header.jpg?t=1796061651",
-   "price": "306 ₽",
-   "expires": 1796323957,
-   "priority": 60,
-   "found": 1796064756
-  },
-  {
-   "key": "steam-release-4618850",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Route 340",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/4618850/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4618850/c2238d5e088fa65e6f1f14d0d340db9d1b76ecae/header.jpg?t=1796061558",
-   "price": "378 ₽",
-   "expires": 1796323957,
-   "priority": 60,
-   "found": 1796064756
   }
  ],
  "posted": {
@@ -3678,6 +3678,45 @@
    "expires": 1796544192,
    "priority": 60,
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/c2104ff0ffa50786d50e03c4344db53fcff7bbd7/header.jpg?t=1796281250",
+   "text": "Новинка уже доступна."
+  },
+  "gp-3251": {
+   "at": 1796299614,
+   "t": "sharknadovrrift",
+   "title": "Sharknado VR (Rift)",
+   "kind": "free",
+   "store": null,
+   "url": "https://www.gamerpower.com/open/sharknado-vr-rift-giveaway",
+   "price": "Бесплатно",
+   "expires": null,
+   "priority": 92,
+   "image": "https://www.gamerpower.com/offers/1b/689aece93310e.jpg",
+   "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $1.99."
+  },
+  "rss-https://www.goha.ru/skazochnaya-kooperativnaya-rpg-hawthorn-vyjdet-v-rannij-dostup-v-yanvare-480DM3": {
+   "at": 1796299674,
+   "t": "сказочнаякооперативнаяrpghawthornвыйдетвраннийдоступвянваре",
+   "title": "Сказочная кооперативная RPG Hawthorn выйдет в ранний доступ в январе",
+   "kind": "beta",
+   "store": null,
+   "url": "https://www.goha.ru/skazochnaya-kooperativnaya-rpg-hawthorn-vyjdet-v-rannij-dostup-v-yanvare-480DM3",
+   "price": null,
+   "expires": 1796472413,
+   "priority": 70,
+   "image": "https://images.goha.ru/E:Cd/1j/MPRn70BbPD.jpg",
+   "text": "Разработчики Hawthorn объявили дату выхода игры в ранний доступ. Уже 21 января 2027 года игроки смогут отправиться в долину Виндермир, где лесные обитатели пытаются восстановить заброшенную деревню и наладить новую жизнь. Читать дальше →"
+  },
+  "steam-release-4254920": {
+   "at": 1796299735,
+   "t": "possessedkingdom",
+   "title": "Possessed Kingdom",
+   "kind": "release",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/4254920/",
+   "price": "460 ₽",
+   "expires": 1796558785,
+   "priority": 60,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4254920/247f90474f8bfbc2846721fe418d0caf14b57cda/header.jpg?t=1796295645",
    "text": "Новинка уже доступна."
   }
  }
