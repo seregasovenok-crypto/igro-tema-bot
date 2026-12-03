@@ -1,41 +1,41 @@
 [
  {
-  "at": 1796198430,
-  "t": "babị",
-  "title": "Ba Bị",
+  "at": 1796240638,
+  "t": "gigabashstove",
+  "title": "GigaBash (Stove)",
   "kind": "free",
-  "store": "itch.io",
-  "url": "https://www.gamerpower.com/open/n-a",
+  "store": null,
+  "url": "https://www.gamerpower.com/open/gigabash-pc-giveaway",
   "price": "Бесплатно",
-  "expires": 1796428740,
+  "expires": null,
   "priority": 92,
-  "image": "https://www.gamerpower.com/offers/1b/6b0a1024d09c7.jpg",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $4.99."
+  "image": "https://www.gamerpower.com/offers/1b/69567c4ee0fa3.jpg",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $24.99."
  },
  {
-  "at": 1796198490,
-  "t": "titanquest2получилапоследнеекрупноеобновлениепередвыходомизр",
-  "title": "Titan Quest 2 получила последнее крупное обновление перед выходом из раннего доступа",
+  "at": 1796240699,
+  "t": "вышларанняяверсиямарсианскоговыживачаblinddescent",
+  "title": "Вышла ранняя версия марсианского выживача Blind Descent",
   "kind": "beta",
   "store": null,
-  "url": "https://www.goha.ru/titan-quest-2-poluchila-poslednee-krupnoe-obnovlenie-pered-vyhodom-iz-rannego-dostupa-4VeP9n",
+  "url": "https://stopgame.ru/newsdata/73720/vyshla_rannyaya_versiya_marsianskogo_vyzhivacha_blind_descent",
   "price": null,
-  "expires": 1796334386,
+  "expires": 1796413431,
   "priority": 70,
-  "image": "https://images.goha.ru/E:Cc/oT/oUAD8dkFEq.jpg",
-  "text": "Небольшой хотфикс распространил фильтр ненормативной лексики на браузер лобби, а в четвёртой главе появились новые реликвии. Читать дальше →"
+  "image": "https://images.stopgame.ru/news/2026/12/02/niOm1xY1.jpg",
+  "text": "Молодая турецкая студия Pokuch объявила о запуске ранней версии своей дебютной игры Blind Descent. Игроков ждёт кооперативный выживач с видом от первого лица, события которого разворачиваются в глубинах Марса.… […]"
  },
  {
-  "at": 1796154341,
-  "t": "cardelis",
-  "title": "Cardelis",
+  "at": 1796240759,
+  "t": "tabletopclassics",
+  "title": "Tabletop Classics",
   "kind": "release",
   "store": "Steam",
-  "url": "https://store.steampowered.com/app/4747680/",
-  "price": null,
-  "expires": 1796413349,
+  "url": "https://store.steampowered.com/app/5589750/",
+  "price": "224 ₽",
+  "expires": 1796499829,
   "priority": 60,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4747680/e19e9ffd25d592bcf525db3095e479c6dca8e074/header.jpg?t=1796152742",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589750/23d0910803dee9147cc8cc648b3268b9a0e1dec9/header.jpg?t=1796236599",
   "text": "Новинка уже доступна."
  }
 ]
