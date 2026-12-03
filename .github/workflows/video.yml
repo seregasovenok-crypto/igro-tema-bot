@@ -15,6 +15,9 @@ on:
         description: "Пересобрать 2 последних ролика с теми же новостями"
         type: boolean
         default: false
+      style:
+        description: "Стиль: v2 (инфографика) или v1 (старый, обложки)"
+        default: "v2"
       engine:
         description: "Голос: cosyvoice (новый) или edge (Microsoft Дмитрий)"
         default: "cosyvoice"
@@ -53,7 +56,7 @@ jobs:
           python -c "from huggingface_hub import snapshot_download; snapshot_download('FunAudioLLM/Fun-CosyVoice3-0.5B-2512', local_dir='pretrained_models/Fun-CosyVoice3-0.5B')"
           echo "TTS_ENGINE=cosyvoice" >> $GITHUB_ENV
       - name: Ролик 1
-        run: python video.py
+        run: python ${{ (github.event.inputs.style || 'v2') == 'v1' && 'video.py' || 'video2.py' }}
         env:
           VIDEO_NEWS: ${{ github.event.inputs.news || '3' }}
           VIDEO_INDEX: "1"
@@ -63,7 +66,7 @@ jobs:
           TELEGRAM_VIDEO_CHAT: ${{ secrets.TELEGRAM_VIDEO_CHAT }}
       - name: Ролик 2 (другие новости)
         if: ${{ github.event.inputs.count != '1' }}
-        run: python video.py
+        run: python ${{ (github.event.inputs.style || 'v2') == 'v1' && 'video.py' || 'video2.py' }}
         env:
           VIDEO_NEWS: ${{ github.event.inputs.news || '3' }}
           VIDEO_INDEX: "2"
