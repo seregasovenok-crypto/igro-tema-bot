@@ -53,6 +53,19 @@
    "found": 1796064756
   },
   {
+   "key": "rss-https://www.playground.ru/operation_lovecraft_fallen_doll/news/avtory_eroticheskoj_pesochnitsy_operation_lovecraft_fallen_doll_nazvali_primernye_sroki_zapuska_otkrytoj_beta_versii-1895818#utm_source=rss&utm_medium=referral&utm_campaign=news",
+   "kind": "beta",
+   "store": null,
+   "title": "Авторы эротической песочницы Operation Lovecraft: Fallen Doll назвали примерные сроки запуска открытой бета-версии",
+   "text": "Ещё в январе 2026 года студия Project Helius, разрабатывающая Operation Lovecraft: Fallen Doll, заявила о намерении сосредоточиться на создании сюжетной кампании игры. Проект, заявленный как roguelike-тактика с откровенным контентом, находится в разработке много лет, и...",
+   "url": "https://www.playground.ru/operation_lovecraft_fallen_doll/news/avtory_eroticheskoj_pesochnitsy_operation_lovecraft_fallen_doll_nazvali_primernye_sroki_zapuska_otkrytoj_beta_versii-1895818#utm_source=rss&utm_medium=referral&utm_campaign=news",
+   "image": "https://i.playground.ru/e/BMTtIONB8AO6D4bFP362RQ.png",
+   "price": null,
+   "expires": 1796435455,
+   "priority": 70,
+   "found": 1796262650
+  },
+  {
    "key": "rss-https://www.cybersport.ru/tags/games/state-of-decay-3-poluchila-datu-reliza-v-rannem-dostupe",
    "kind": "beta",
    "store": null,
@@ -142,6 +155,58 @@
    "expires": 1796326954,
    "priority": 70,
    "found": 1796154148
+  },
+  {
+   "key": "steam-release-4906410",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Classroom 3B",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4906410/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4906410/3fb6c9e53e33a0925479608a88ba8ffda33d12ae/header.jpg?t=1796259538",
+   "price": "306 ₽",
+   "expires": 1796521851,
+   "priority": 60,
+   "found": 1796262650
+  },
+  {
+   "key": "steam-release-4093130",
+   "kind": "release",
+   "store": "Steam",
+   "title": "NT Hero - This MILF is My Main Quest",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4093130/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4093130/bd103da8c876eafc2e1d79cf2a605d1e8dc09a36/header.jpg?t=1796259424",
+   "price": "712 ₽",
+   "expires": 1796521851,
+   "priority": 60,
+   "found": 1796262650
+  },
+  {
+   "key": "steam-release-5394770",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Save Your Body!",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5394770/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394770/14156836be2854e064695d43697d6d2b5a7b6dca/header.jpg?t=1796258802",
+   "price": "130 ₽",
+   "expires": 1796521851,
+   "priority": 60,
+   "found": 1796262650
+  },
+  {
+   "key": "steam-release-4932010",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Chrome Circuit",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4932010/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4932010/47b8f251e097b827aeb8743cb41f8d05c38370d7/header.jpg?t=1796255989",
+   "price": "256 ₽",
+   "expires": 1796521851,
+   "priority": 60,
+   "found": 1796262650
   },
   {
    "key": "steam-release-4075630",
@@ -2534,71 +2599,6 @@
    "expires": 1796302429,
    "priority": 60,
    "found": 1796043229
-  },
-  {
-   "key": "steam-release-4325760",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Ночь на Лысой горе",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/4325760/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4325760/ed4ddd3a5d34c4478fe5d91f001d651ba1633619/header_russian.jpg?t=1796032510",
-   "price": "130 ₽",
-   "expires": 1796295553,
-   "priority": 60,
-   "found": 1796036352
-  },
-  {
-   "key": "steam-release-5596280",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Mall Chaos",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5596280/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5596280/44cd8ab017b323ed6401c32fbddf25a029df0140/header.jpg?t=1796032131",
-   "price": "136 ₽",
-   "expires": 1796295553,
-   "priority": 60,
-   "found": 1796036352
-  },
-  {
-   "key": "steam-release-3784840",
-   "kind": "release",
-   "store": "Steam",
-   "title": "H.A.M. – Hamster Automated Mining",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/3784840/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3784840/8d8f5c13d8c379c0b9dc2211a96046b2c2df232c/header.jpg?t=1796031188",
-   "price": null,
-   "expires": 1796295553,
-   "priority": 60,
-   "found": 1796036352
-  },
-  {
-   "key": "steam-release-5601690",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Tidy Spools",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5601690/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5601690/3527b69e841d03e420c2889ebebd4e155c653c26/header.jpg?t=1796029496",
-   "price": "320 ₽",
-   "expires": 1796295553,
-   "priority": 60,
-   "found": 1796036352
-  },
-  {
-   "key": "steam-release-5278970",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Sketchy Warfare",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5278970/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5278970/d255e1cf8b8113371bbf419095b1f45d7bd8bb71/header.jpg?t=1796028493",
-   "price": "144 ₽",
-   "expires": 1796289540,
-   "priority": 60,
-   "found": 1796030340
   }
  ],
  "posted": {
