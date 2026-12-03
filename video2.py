@@ -368,6 +368,8 @@ def is_hl(tok, hl):
 def sub_groups(phrase, hl):
     """Делит фразу на куски по 2 строки и считает доли времени каждого слова."""
     f = F("Manrope-ExtraBold", 58)
+    phrase = re.sub(r"(\d)\s(\d{3})", "\\1\u00a0\\2", phrase)  # «1 255 ₽» не рвём на два слова
+    phrase = re.sub(r"(\d)\s(₽|%)", "\\1\u00a0\\2", phrase)
     toks = phrase.replace("«", "").replace("»", "").split()
     groups, cur = [], []
     for tok in toks:
