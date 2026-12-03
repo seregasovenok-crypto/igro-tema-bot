@@ -1,32 +1,6 @@
 {
  "queue": [
   {
-   "key": "gp-3870",
-   "kind": "free",
-   "store": null,
-   "title": "Hidden around the World (Mobile)",
-   "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $2.99.",
-   "url": "https://www.gamerpower.com/open/hidden-around-the-world-mobile-giveaway",
-   "image": "https://www.gamerpower.com/offers/1b/6b119473de1d9.jpg",
-   "price": "Бесплатно",
-   "expires": 1796947140,
-   "priority": 92,
-   "found": 1796314733
-  },
-  {
-   "key": "gp-3825",
-   "kind": "free",
-   "store": "Epic Games",
-   "title": "MAFIA HOTEL",
-   "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $1.99.",
-   "url": "https://www.gamerpower.com/open/mafia-hotel-epic-games-giveaway",
-   "image": "https://www.gamerpower.com/offers/1b/6add376bc36a0.jpg",
-   "price": "Бесплатно",
-   "expires": 1796687940,
-   "priority": 92,
-   "found": 1796314733
-  },
-  {
    "key": "gp-3316",
    "kind": "free",
    "store": null,
@@ -51,19 +25,6 @@
    "expires": null,
    "priority": 92,
    "found": 1796064756
-  },
-  {
-   "key": "rss-https://www.playground.ru/wolcen_2/news/wolcen_studio_predstavila_dorozhnuyu_kartu_wolcen_2_i_podtverdila_rannij_dostup_vo_vtorom_kvartale_2027_goda-1896074#utm_source=rss&utm_medium=referral&utm_campaign=news",
-   "kind": "beta",
-   "store": null,
-   "title": "Wolcen Studio представила дорожную карту Wolcen 2 и подтвердила ранний доступ во втором квартале 2027 года",
-   "text": "Студия Wolcen Studio опубликовала план развития Wolcen 2 после завершения второго закрытого альфа-теста. Полноценный ранний доступ запланирован на второй квартал 2027 года, а до него пройдёт третий плейтест.",
-   "url": "https://www.playground.ru/wolcen_2/news/wolcen_studio_predstavila_dorozhnuyu_kartu_wolcen_2_i_podtverdila_rannij_dostup_vo_vtorom_kvartale_2027_goda-1896074#utm_source=rss&utm_medium=referral&utm_campaign=news",
-   "image": "https://i.playground.ru/e/Hcotjqou6GJVKYZ5p2kSuA.png",
-   "price": null,
-   "expires": 1796499443,
-   "priority": 70,
-   "found": 1796326639
   },
   {
    "key": "rss-https://www.playground.ru/fortnite/news/fortnite_nakonets_to_stala_dostupna_na_linux_v_beta_rezhime_no_nekotorye_ustrojstva_ostalis_za_bortom-1895901#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -168,6 +129,97 @@
    "expires": 1796380033,
    "priority": 70,
    "found": 1796207226
+  },
+  {
+   "key": "steam-release-5407730",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Thief: The Tarnished Mirror Soundtrack ",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5407730/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407730/7b39e5f6365e9db08500ad8e66c58943e646cadd/header.jpg?t=1796327998",
+   "price": "340 ₽",
+   "expires": 1796593383,
+   "priority": 60,
+   "found": 1796334182
+  },
+  {
+   "key": "steam-release-5373600",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Deckhound",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5373600/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373600/a467d8d7a62a9203e0e6173f3349801da491cf01/header.jpg?t=1796325319",
+   "price": "140 ₽",
+   "expires": 1796593383,
+   "priority": 60,
+   "found": 1796334182
+  },
+  {
+   "key": "steam-release-2712390",
+   "kind": "release",
+   "store": "Steam",
+   "title": "One More Tower",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/2712390/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2712390/d7a7fb6547d66eafd82a3eb52cb2d56211393706/header.jpg?t=1796325135",
+   "price": "140 ₽",
+   "expires": 1796593383,
+   "priority": 60,
+   "found": 1796334182
+  },
+  {
+   "key": "steam-release-4546740",
+   "kind": "release",
+   "store": "Steam",
+   "title": "INDOORS: Trespasser",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4546740/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4546740/cb5bb056a760d6c292d276ac17cf5253ead96ba1/header.jpg?t=1796324455",
+   "price": null,
+   "expires": 1796593383,
+   "priority": 60,
+   "found": 1796334182
+  },
+  {
+   "key": "steam-release-4703230",
+   "kind": "release",
+   "store": "Steam",
+   "title": "While 1",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4703230/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4703230/f1ead176695d74af9279641ed0761f2153e2f2ad/header.jpg?t=1796325594",
+   "price": "196 ₽",
+   "expires": 1796593383,
+   "priority": 60,
+   "found": 1796334182
+  },
+  {
+   "key": "steam-release-5127070",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Dread of the Deep",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5127070/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127070/063c28b8f19105d1dc7918e0400483d4a5b755a9/header.jpg?t=1796323583",
+   "price": "238 ₽",
+   "expires": 1796593383,
+   "priority": 60,
+   "found": 1796334182
+  },
+  {
+   "key": "steam-release-4806650",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Minesweeper 2007",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4806650/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4806650/4db5683bab163a86be021285fa8baf3c8034f7c0/header.jpg?t=1796322247",
+   "price": "161 ₽",
+   "expires": 1796593383,
+   "priority": 60,
+   "found": 1796334182
   },
   {
    "key": "steam-release-4978410",
@@ -2495,71 +2547,6 @@
    "expires": 1796355897,
    "priority": 60,
    "found": 1796096696
-  },
-  {
-   "key": "steam-release-5358720",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Bleep Wildlife",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5358720/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5358720/c1f28bad5eea2ebfcb2b77b86b78f4d8e23fcd44/header.jpg?t=1796089012",
-   "price": "288 ₽",
-   "expires": 1796355897,
-   "priority": 60,
-   "found": 1796096696
-  },
-  {
-   "key": "steam-release-4246560",
-   "kind": "release",
-   "store": "Steam",
-   "title": "PhotoLoop",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/4246560/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4246560/89a06db958afd97c325f843651b593f3d96cca1e/header.jpg?t=1796092804",
-   "price": "147 ₽",
-   "expires": 1796355897,
-   "priority": 60,
-   "found": 1796096696
-  },
-  {
-   "key": "steam-release-3932020",
-   "kind": "release",
-   "store": "Steam",
-   "title": "ころコロ 2",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/3932020/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932020/8a00a9680cd4f56de363312767af9e2d8cc1148f/header.jpg?t=1796087209",
-   "price": "245 ₽",
-   "expires": 1796355897,
-   "priority": 60,
-   "found": 1796096696
-  },
-  {
-   "key": "steam-release-4012970",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Messy Room Princess ~Reform or Ruin H-Simulation~",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/4012970/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4012970/209d1c03d999b635d5392637a5a7a95f36eceded/header.jpg?t=1796086836",
-   "price": "356 ₽",
-   "expires": 1796355897,
-   "priority": 60,
-   "found": 1796096696
-  },
-  {
-   "key": "steam-release-3558760",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Deathgasm",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/3558760/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558760/262f326512c3f07f504a190357859cca7ded2be8/header.jpg?t=1796084612",
-   "price": "855 ₽",
-   "expires": 1796346243,
-   "priority": 60,
-   "found": 1796087042
   }
  ],
  "posted": {
@@ -3809,6 +3796,58 @@
    "priority": 60,
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607210/9f30c8e80e70812fb377e2eaf8e34bbbc4cccb05/header.jpg?t=1796321525",
    "text": "Новинка уже доступна."
+  },
+  "gp-3870": {
+   "at": 1796334191,
+   "t": "hiddenaroundtheworldmobile",
+   "title": "Hidden around the World (Mobile)",
+   "kind": "free",
+   "store": null,
+   "url": "https://www.gamerpower.com/open/hidden-around-the-world-mobile-giveaway",
+   "price": "Бесплатно",
+   "expires": 1796947140,
+   "priority": 92,
+   "image": "https://www.gamerpower.com/offers/1b/6b119473de1d9.jpg",
+   "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $2.99."
+  },
+  "rss-https://www.playground.ru/wolcen_2/news/wolcen_studio_predstavila_dorozhnuyu_kartu_wolcen_2_i_podtverdila_rannij_dostup_vo_vtorom_kvartale_2027_goda-1896074#utm_source=rss&utm_medium=referral&utm_campaign=news": {
+   "at": 1796334252,
+   "t": "wolcenstudioпредставиладорожнуюкартуwolcen2иподтвердиларанни",
+   "title": "Wolcen Studio представила дорожную карту Wolcen 2 и подтвердила ранний доступ во втором квартале 2027 года",
+   "kind": "beta",
+   "store": null,
+   "url": "https://www.playground.ru/wolcen_2/news/wolcen_studio_predstavila_dorozhnuyu_kartu_wolcen_2_i_podtverdila_rannij_dostup_vo_vtorom_kvartale_2027_goda-1896074#utm_source=rss&utm_medium=referral&utm_campaign=news",
+   "price": null,
+   "expires": 1796499443,
+   "priority": 70,
+   "image": "https://i.playground.ru/e/Hcotjqou6GJVKYZ5p2kSuA.png",
+   "text": "Студия Wolcen Studio опубликовала план развития Wolcen 2 после завершения второго закрытого альфа-теста. Полноценный ранний доступ запланирован на второй квартал 2027 года, а до него пройдёт третий плейтест."
+  },
+  "steam-release-5354180": {
+   "at": 1796334313,
+   "t": "readyornotthefifthgate",
+   "title": "Ready or Not: The Fifth Gate",
+   "kind": "release",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/5354180/",
+   "price": "385 ₽",
+   "expires": 1796593383,
+   "priority": 60,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5354180/25cf09d7b1a9062ddf81711e4e03541082c76c3c/header.jpg?t=1796332173",
+   "text": "Новинка уже доступна."
+  },
+  "gp-3825": {
+   "at": 1796334374,
+   "t": "mafiahotel",
+   "title": "MAFIA HOTEL",
+   "kind": "free",
+   "store": "Epic Games",
+   "url": "https://www.gamerpower.com/open/mafia-hotel-epic-games-giveaway",
+   "price": "Бесплатно",
+   "expires": 1796687940,
+   "priority": 92,
+   "image": "https://www.gamerpower.com/offers/1b/6add376bc36a0.jpg",
+   "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $1.99."
   }
  }
 }
