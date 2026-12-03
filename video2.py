@@ -370,7 +370,7 @@ def sub_groups(phrase, hl):
     f = F("Manrope-ExtraBold", 58)
     phrase = re.sub(r"(\d)\s(\d{3})", "\\1\u00a0\\2", phrase)  # «1 255 ₽» не рвём на два слова
     phrase = re.sub(r"(\d)\s(₽|%)", "\\1\u00a0\\2", phrase)
-    toks = phrase.replace("«", "").replace("»", "").split()
+    toks = [t for t in phrase.replace("«", "").replace("»", "").split(" ") if t]
     groups, cur = [], []
     for tok in toks:
         test = cur + [tok]
