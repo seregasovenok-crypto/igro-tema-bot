@@ -55,6 +55,7 @@ jobs:
           pip install -r /tmp/req.txt huggingface_hub
           python -c "from huggingface_hub import snapshot_download; snapshot_download('FunAudioLLM/Fun-CosyVoice3-0.5B-2512', local_dir='pretrained_models/Fun-CosyVoice3-0.5B')"
           echo "TTS_ENGINE=cosyvoice" >> $GITHUB_ENV
+          echo "VOICE_PROMPT=$GITHUB_WORKSPACE/assets/voice_prompt.wav" >> $GITHUB_ENV
       - name: Ролик 1
         run: python ${{ (github.event.inputs.style || 'v2') == 'v1' && 'video.py' || 'video2.py' }}
         env:

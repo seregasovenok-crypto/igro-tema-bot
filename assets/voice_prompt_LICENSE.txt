@@ -1,0 +1,1 @@
+Образец голоса для CosyVoice: Mozilla Common Voice 17 (ru), лицензия CC0.
