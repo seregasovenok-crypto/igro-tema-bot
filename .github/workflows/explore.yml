@@ -1,0 +1,20 @@
+name: Разведка (служебное)
+
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Скрипт из tools/"
+        default: "explore_hf.py"
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - run: pip install -q huggingface_hub datasets soundfile numpy
+      - run: python tools/${{ inputs.script }}
