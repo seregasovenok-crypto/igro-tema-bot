@@ -27,6 +27,19 @@
    "found": 1796064756
   },
   {
+   "key": "rss-https://www.goha.ru/wolcen-2-vyjdet-v-rannij-dostup-vo-ii-kvartale-2027-goda-podrobnosti-dorozhnoj-karty-i-testov-dpPa2M",
+   "kind": "beta",
+   "store": null,
+   "title": "Wolcen 2 выйдет в ранний доступ во II квартале 2027 года: подробности дорожной карты и тестов",
+   "text": "Авторы Wolcen 2 представили дорожную карту развития игры с выходом в ранний доступ во II квартале 2027 года и полной версией 1-го акта с новыми боссами, фракциями Cult of the Blind Prince и Cult of the Sleeper, способностями Shadow Form, а также арсеналом из пистолетов, посохов, топоров, луков и мечей. Читать дальше →",
+   "url": "https://www.goha.ru/wolcen-2-vyjdet-v-rannij-dostup-vo-ii-kvartale-2027-goda-podrobnosti-dorozhnoj-karty-i-testov-dpPa2M",
+   "image": "https://images.goha.ru/E:MZ/35/1OZcy2Gx8g.jpg",
+   "price": null,
+   "expires": 1796513495,
+   "priority": 70,
+   "found": 1796340689
+  },
+  {
    "key": "rss-https://www.playground.ru/fortnite/news/fortnite_nakonets_to_stala_dostupna_na_linux_v_beta_rezhime_no_nekotorye_ustrojstva_ostalis_za_bortom-1895901#utm_source=rss&utm_medium=referral&utm_campaign=news",
    "kind": "beta",
    "store": null,
@@ -129,6 +142,58 @@
    "expires": 1796380033,
    "priority": 70,
    "found": 1796207226
+  },
+  {
+   "key": "steam-release-5115440",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Duck Duck Shoot!",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5115440/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5115440/7c67ac6d67e3c47ec0de2d91651dfae1d2762a4a/header.jpg?t=1796338812",
+   "price": "220 ₽",
+   "expires": 1796599890,
+   "priority": 60,
+   "found": 1796340689
+  },
+  {
+   "key": "steam-release-5550960",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Byeway",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5550960/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5550960/b5d9024d4ce96f9f460f17f0e12a246354070c91/header.jpg?t=1796338628",
+   "price": "245 ₽",
+   "expires": 1796599890,
+   "priority": 60,
+   "found": 1796340689
+  },
+  {
+   "key": "steam-release-5568840",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Station KHE-7",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5568840/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5568840/c9c54910bd1a3daa0b4f013405b1ee730fff53af/header.jpg?t=1796337843",
+   "price": "215 ₽",
+   "expires": 1796599890,
+   "priority": 60,
+   "found": 1796340689
+  },
+  {
+   "key": "steam-release-5486410",
+   "kind": "release",
+   "store": "Steam",
+   "title": "My City",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5486410/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5486410/4efa025e4011828bb050ba4b341ffc6c07076250/header.jpg?t=1796332756",
+   "price": "170 ₽",
+   "expires": 1796599890,
+   "priority": 60,
+   "found": 1796340689
   },
   {
    "key": "steam-release-5407730",
@@ -2531,19 +2596,6 @@
    "url": "https://store.steampowered.com/app/3856480/",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3856480/9abf0208aacc93734c0f69ba23fa769bdd86b178/header.jpg?t=1796090115",
    "price": "256 ₽",
-   "expires": 1796355897,
-   "priority": 60,
-   "found": 1796096696
-  },
-  {
-   "key": "steam-release-4860960",
-   "kind": "release",
-   "store": "Steam",
-   "title": "缚于邪神低语的少女 TheWhisperingGodBoundGirl",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/4860960/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4860960/1f43bc2003aa32e63677a35d35a16a98db6d77f1/header.jpg?t=1796089864",
-   "price": "306 ₽",
    "expires": 1796355897,
    "priority": 60,
    "found": 1796096696
