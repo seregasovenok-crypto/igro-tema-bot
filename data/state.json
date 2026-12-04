@@ -1,19 +1,6 @@
 {
  "queue": [
   {
-   "key": "gp-3316",
-   "kind": "free",
-   "store": null,
-   "title": "Leaper",
-   "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $4.99.",
-   "url": "https://www.gamerpower.com/open/leaper-pc-giveaway",
-   "image": "https://www.gamerpower.com/offers/1b/68e6513c31514.jpg",
-   "price": "Бесплатно",
-   "expires": null,
-   "priority": 92,
-   "found": 1796064756
-  },
-  {
    "key": "gp-3324",
    "kind": "free",
    "store": null,
@@ -25,6 +12,19 @@
    "expires": null,
    "priority": 92,
    "found": 1796064756
+  },
+  {
+   "key": "rss-https://www.goha.ru/reliz-ekstrakshen-horrora-nightholme-zaplanirovan-na-i-kvartal-2027-goda-a-zapis-na-zakrytuyu-betu-uzhe-otkryta-dZ1n77",
+   "kind": "beta",
+   "store": null,
+   "title": "Релиз экстракшен-хоррора Nightholme запланирован на I квартал 2027 года, а запись на закрытую бету уже открыта",
+   "text": "Студия Studio Ellipsis 3 декабря 2026 года представила новый трейлер экстракшен-хоррора от третьего лица Nightholme на PC Gaming Show: Most Wanted, назначив закрытый бета-тест на 17–20 декабря 2026 года и релиз на I квартал 2027 года в Steam. Читать дальше →",
+   "url": "https://www.goha.ru/reliz-ekstrakshen-horrora-nightholme-zaplanirovan-na-i-kvartal-2027-goda-a-zapis-na-zakrytuyu-betu-uzhe-otkryta-dZ1n77",
+   "image": "https://images.goha.ru/E:MZ/NP/bV4CCeSsA4.jpg",
+   "price": null,
+   "expires": 1796540224,
+   "priority": 70,
+   "found": 1796367394
   },
   {
    "key": "rss-https://www.playground.ru/god_save_birmingham/news/stala_izvestna_data_vyhoda_god_save_birmingham_v_rannem_dostupe-1896169#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -155,6 +155,58 @@
    "expires": 1796380033,
    "priority": 70,
    "found": 1796207226
+  },
+  {
+   "key": "steam-release-4559160",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Endless War: Defense",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4559160/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4559160/0bb546b3c17c9f2e3d682a4b873e703d16a70adb/header.jpg?t=1796363080",
+   "price": "306 ₽",
+   "expires": 1796626595,
+   "priority": 60,
+   "found": 1796367394
+  },
+  {
+   "key": "steam-release-3411800",
+   "kind": "release",
+   "store": "Steam",
+   "title": "GOC-GODS OF CRICKET",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/3411800/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3411800/1b02fdb8fda3d9b09684c6b32dbfd96fcbdcc3dd/header.jpg?t=1796360814",
+   "price": null,
+   "expires": 1796626595,
+   "priority": 60,
+   "found": 1796367394
+  },
+  {
+   "key": "steam-release-5584830",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Case Unknown: The Complete Files",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5584830/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584830/43160ea0d10b2bb1fea0f73f9e2546c7b2301645/header.jpg?t=1796360620",
+   "price": "500 ₽",
+   "expires": 1796626595,
+   "priority": 60,
+   "found": 1796367394
+  },
+  {
+   "key": "steam-release-4149030",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Ad Iterum",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4149030/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4149030/7bd6582afccca1983ebcd585f50fb3aa4ee4201f/header.jpg?t=1796353188",
+   "price": "517 ₽",
+   "expires": 1796626595,
+   "priority": 60,
+   "found": 1796367394
   },
   {
    "key": "steam-release-5601800",
@@ -2508,97 +2560,6 @@
    "expires": 1796385502,
    "priority": 60,
    "found": 1796126301
-  },
-  {
-   "key": "steam-release-4878590",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Cidle Online",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/4878590/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4878590/e28621270c18a7d64ed0ee6a1ca700bc832d84ec/header.jpg?t=1796123290",
-   "price": null,
-   "expires": 1796385502,
-   "priority": 60,
-   "found": 1796126301
-  },
-  {
-   "key": "steam-release-5185030",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Boba Escape",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5185030/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185030/a2faa9570c05bc341b967d084ba7c58f388875d1/header.jpg?t=1796122980",
-   "price": "252 ₽",
-   "expires": 1796385502,
-   "priority": 60,
-   "found": 1796126301
-  },
-  {
-   "key": "steam-release-3473440",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Sparrow Warfare",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/3473440/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3473440/4b5f7aaac39551106d388caa75a1128fd4468d1d/header.jpg?t=1796123055",
-   "price": "531 ₽",
-   "expires": 1796385502,
-   "priority": 60,
-   "found": 1796126301
-  },
-  {
-   "key": "steam-release-4529730",
-   "kind": "release",
-   "store": "Steam",
-   "title": "XX GAME: The Evolution Merge Puzzle",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/4529730/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4529730/44a2da19241137a6b01fbc2758532cd57b5250ba/header.jpg?t=1796122652",
-   "price": "120 ₽",
-   "expires": 1796385502,
-   "priority": 60,
-   "found": 1796126301
-  },
-  {
-   "key": "steam-release-4172880",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Hacker The Dark Shadow",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/4172880/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4172880/bf3f0f4d21e0c27fbb5fe2702a961259f618af6b/header.jpg?t=1796124308",
-   "price": "725 ₽",
-   "expires": 1796385502,
-   "priority": 60,
-   "found": 1796126301
-  },
-  {
-   "key": "steam-release-2761360",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Hi Sudoku",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/2761360/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2761360/d45608c70662e07f4794c2eea839e71cb5e9824c/header.jpg?t=1796121496",
-   "price": "146 ₽",
-   "expires": 1796385502,
-   "priority": 60,
-   "found": 1796126301
-  },
-  {
-   "key": "steam-release-5163180",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Cee One Vee",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5163180/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5163180/dafda9232058d6567faf591dfb8e90b52fb4c9d9/header.jpg?t=1796120920",
-   "price": "346 ₽",
-   "expires": 1796385502,
-   "priority": 60,
-   "found": 1796126301
   }
  ],
  "posted": {
@@ -3900,6 +3861,45 @@
    "priority": 92,
    "image": "https://www.gamerpower.com/offers/1b/6add376bc36a0.jpg",
    "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $1.99."
+  },
+  "gp-3316": {
+   "at": 1796367426,
+   "t": "leaper",
+   "title": "Leaper",
+   "kind": "free",
+   "store": null,
+   "url": "https://www.gamerpower.com/open/leaper-pc-giveaway",
+   "price": "Бесплатно",
+   "expires": null,
+   "priority": 92,
+   "image": "https://www.gamerpower.com/offers/1b/68e6513c31514.jpg",
+   "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $4.99."
+  },
+  "steam-sale-546560-1796839200": {
+   "at": 1796367486,
+   "t": "halflifealyx",
+   "title": "Half-Life: Alyx",
+   "kind": "discount",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/546560/",
+   "price": "662 ₽ вместо 2 650 ₽",
+   "expires": 1796839200,
+   "priority": 77,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg?t=1790202165",
+   "text": "Скидка −75%."
+  },
+  "rss-https://www.goha.ru/god-save-birmingham-vyjdet-v-rannem-dostupe-steam-v-marte-2027-goda-430WeW": {
+   "at": 1796367547,
+   "t": "godsavebirminghamвыйдетвраннемдоступеsteamвмарте2027года",
+   "title": "God Save Birmingham выйдет в раннем доступе Steam в марте 2027 года",
+   "kind": "beta",
+   "store": null,
+   "url": "https://www.goha.ru/god-save-birmingham-vyjdet-v-rannem-dostupe-steam-v-marte-2027-goda-430WeW",
+   "price": null,
+   "expires": 1796540224,
+   "priority": 70,
+   "image": "https://images.goha.ru/E:Bh/Dl/WwOlNH9cPf.jpg",
+   "text": "В новом трейлере показали занятия, необходимые для выживания в Бирмингеме 1359 года. Студия продолжит учитывать отзывы игроков до выхода версии 1.0. Читать дальше →"
   }
  }
 }
