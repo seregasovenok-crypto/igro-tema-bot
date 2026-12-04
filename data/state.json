@@ -1,6 +1,58 @@
 {
  "queue": [
   {
+   "key": "steam-release-5001210",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Shadow Sovereign",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5001210/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001210/04eb7f1105be811e1c1859df43f4aef7fed5fddf/header.jpg?t=1796410837",
+   "price": "465 ₽",
+   "expires": 1796676028,
+   "priority": 60,
+   "found": 1796416827
+  },
+  {
+   "key": "steam-release-5620620",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Snoozin' Santa: Gift Heist",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5620620/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5620620/46ae65890b2cd099af66d814309188623e8b0ae3/header.jpg?t=1796410827",
+   "price": null,
+   "expires": 1796676028,
+   "priority": 60,
+   "found": 1796416827
+  },
+  {
+   "key": "steam-release-3431530",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Cyber Arena",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/3431530/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3431530/5534e74c08f4d17e7d83453b468f06fdad4e1267/header.jpg?t=1796411435",
+   "price": "594 ₽",
+   "expires": 1796676028,
+   "priority": 60,
+   "found": 1796416827
+  },
+  {
+   "key": "steam-release-4701930",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Caracol - Wars of Religion in the 17th Century",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4701930/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4701930/e083a16068b1d1db2fb14c3baf3220adbf955a5e/header.jpg?t=1796409614",
+   "price": "667 ₽",
+   "expires": 1796676028,
+   "priority": 60,
+   "found": 1796416827
+  },
+  {
    "key": "steam-release-5595650",
    "kind": "release",
    "store": "Steam",
@@ -2508,45 +2560,6 @@
    "expires": 1796420781,
    "priority": 60,
    "found": 1796161581
-  },
-  {
-   "key": "steam-release-4960910",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Pinebrook Ski Resort",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/4960910/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4960910/54aa663437199e147bbb880fce7e1ca44efa5604/header.jpg?t=1796156071",
-   "price": "400 ₽",
-   "expires": 1796420781,
-   "priority": 60,
-   "found": 1796161581
-  },
-  {
-   "key": "steam-release-5380920",
-   "kind": "release",
-   "store": "Steam",
-   "title": "ICE TO MEET YOU",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5380920/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5380920/aa35a8ad52cebc0fabaff23d78a0cf13205e9e25/header.jpg?t=1796155844",
-   "price": "306 ₽",
-   "expires": 1796420781,
-   "priority": 60,
-   "found": 1796161581
-  },
-  {
-   "key": "steam-release-5132810",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Sector Zero: Freedom",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5132810/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132810/5090436bf99dbe1d92f7929f01707c040bdc028f/header.jpg?t=1796155062",
-   "price": "160 ₽",
-   "expires": 1796420781,
-   "priority": 60,
-   "found": 1796161581
   }
  ],
  "posted": {
@@ -4211,6 +4224,45 @@
    "expires": 1796669470,
    "priority": 60,
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3935200/876de6a87c59ee7619d7e5b090be795a5228fd93/header.jpg?t=1796407259",
+   "text": "Новинка уже доступна."
+  },
+  "steam-release-4868530": {
+   "at": 1796416860,
+   "t": "slimydude",
+   "title": "Slimy Dude",
+   "kind": "release",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/4868530/",
+   "price": "65 ₽",
+   "expires": 1796676028,
+   "priority": 60,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868530/4acaa2051466d53769ed39c56e5dddb07dd44cd3/header.jpg?t=1796413641",
+   "text": "Новинка уже доступна."
+  },
+  "steam-release-4664320": {
+   "at": 1796416920,
+   "t": "vbebunny",
+   "title": "V!be Bunny",
+   "kind": "release",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/4664320/",
+   "price": "660 ₽",
+   "expires": 1796676028,
+   "priority": 60,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4664320/d4825696ac0fd952ae75ef6b246761f984e9588a/header.jpg?t=1796412796",
+   "text": "Новинка уже доступна."
+  },
+  "steam-release-5564870": {
+   "at": 1796416981,
+   "t": "creampiegirls",
+   "title": "CREAMPIE GIRLS",
+   "kind": "release",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/5564870/",
+   "price": "117 ₽",
+   "expires": 1796676028,
+   "priority": 60,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5564870/3901e38d6f88e3e84a46ef008b9c02f9d3db7672/header.jpg?t=1796411326",
    "text": "Новинка уже доступна."
   }
  }
