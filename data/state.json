@@ -1,32 +1,6 @@
 {
  "queue": [
   {
-   "key": "rss-https://www.playground.ru/god_save_birmingham/news/stala_izvestna_data_vyhoda_god_save_birmingham_v_rannem_dostupe-1896169#utm_source=rss&utm_medium=referral&utm_campaign=news",
-   "kind": "beta",
-   "store": null,
-   "title": "Стала известна дата выхода God Save Birmingham в раннем доступе",
-   "text": "Ocean Drive Studio представила средневековую игру о выживании среди зомби God Save Birmingham и назвала срок запуска раннего доступа. Ролик показывает охваченный мертвецами город, схватки голыми руками, поиск оружия и взаимодействие с предметами окружения.",
-   "url": "https://www.playground.ru/god_save_birmingham/news/stala_izvestna_data_vyhoda_god_save_birmingham_v_rannem_dostupe-1896169#utm_source=rss&utm_medium=referral&utm_campaign=news",
-   "image": "https://i.playground.ru/e/5bAXOBj0LeIleLyXVzzhyQ.jpeg",
-   "price": null,
-   "expires": 1796521969,
-   "priority": 70,
-   "found": 1796349163
-  },
-  {
-   "key": "rss-https://www.goha.ru/wolcen-2-vyjdet-v-rannij-dostup-vo-ii-kvartale-2027-goda-podrobnosti-dorozhnoj-karty-i-testov-dpPa2M",
-   "kind": "beta",
-   "store": null,
-   "title": "Wolcen 2 выйдет в ранний доступ во II квартале 2027 года: подробности дорожной карты и тестов",
-   "text": "Авторы Wolcen 2 представили дорожную карту развития игры с выходом в ранний доступ во II квартале 2027 года и полной версией 1-го акта с новыми боссами, фракциями Cult of the Blind Prince и Cult of the Sleeper, способностями Shadow Form, а также арсеналом из пистолетов, посохов, топоров, луков и мечей. Читать дальше →",
-   "url": "https://www.goha.ru/wolcen-2-vyjdet-v-rannij-dostup-vo-ii-kvartale-2027-goda-podrobnosti-dorozhnoj-karty-i-testov-dpPa2M",
-   "image": "https://images.goha.ru/E:MZ/35/1OZcy2Gx8g.jpg",
-   "price": null,
-   "expires": 1796513495,
-   "priority": 70,
-   "found": 1796340689
-  },
-  {
    "key": "rss-https://www.playground.ru/fortnite/news/fortnite_nakonets_to_stala_dostupna_na_linux_v_beta_rezhime_no_nekotorye_ustrojstva_ostalis_za_bortom-1895901#utm_source=rss&utm_medium=referral&utm_campaign=news",
    "kind": "beta",
    "store": null,
@@ -105,30 +79,82 @@
    "found": 1796240628
   },
   {
-   "key": "rss-https://www.goha.ru/vyzhivalka-pro-poezd-railborn-vyjdet-v-rannem-dostupe-vesnoj-2027-goda-d2y5VO",
-   "kind": "beta",
-   "store": null,
-   "title": "Выживалка про поезд Railborn выйдет в раннем доступе весной 2027 года",
-   "text": "Игрокам предстоит собрать поезд с нуля, превратить его в подвижную базу для 1–4 человек и воссоздавать на борту погибающие биомы из редких растений. Читать дальше →",
-   "url": "https://www.goha.ru/vyzhivalka-pro-poezd-railborn-vyjdet-v-rannem-dostupe-vesnoj-2027-goda-d2y5VO",
-   "image": "https://images.goha.ru/E:N2/Ko/hN0lXnHfLy.jpg",
-   "price": null,
-   "expires": 1796380033,
-   "priority": 70,
-   "found": 1796207226
+   "key": "steam-release-5471250",
+   "kind": "release",
+   "store": "Steam",
+   "title": "ODD HAUL",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5471250/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5471250/cbde489ebe836622d756ab3280877edfd5632847/header_russian.jpg?t=1796374810",
+   "price": "117 ₽",
+   "expires": 1796640498,
+   "priority": 60,
+   "found": 1796381297
   },
   {
-   "key": "rss-https://www.goha.ru/sostoyalsya-reliz-v-rannem-dostupe-spaseniya-zhanra-mmorpg-ashram-online-430WjG",
-   "kind": "beta",
-   "store": null,
-   "title": "Состоялся релиз в раннем доступе спасения жанра MMORPG Ashram Online",
-   "text": "Независимая студия Brainsoft Games в лице одного человека провела финальный вайп и выпустила MMORPG-поделие Ashram Online в ранний доступ Steam по цене $10 (это за базовую версию). Читать дальше →",
-   "url": "https://www.goha.ru/sostoyalsya-reliz-v-rannem-dostupe-spaseniya-zhanra-mmorpg-ashram-online-430WjG",
-   "image": "https://images.goha.ru/E:Co/Ve/QnuUGn9TDG.jpg",
-   "price": null,
-   "expires": 1796380033,
-   "priority": 70,
-   "found": 1796207226
+   "key": "steam-release-5120830",
+   "kind": "release",
+   "store": "Steam",
+   "title": "XBPlayer",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5120830/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120830/48de82defd631ba7c40b4f89e590ff6429f6a539/header.jpg?t=1796374651",
+   "price": "488 ₽",
+   "expires": 1796640498,
+   "priority": 60,
+   "found": 1796381297
+  },
+  {
+   "key": "steam-release-5616470",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Camping Tycoon Simulator",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5616470/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5616470/79077114bd244ddd3dd14f9b482d4f26f5d11444/header.jpg?t=1796374601",
+   "price": "190 ₽",
+   "expires": 1796640498,
+   "priority": 60,
+   "found": 1796381297
+  },
+  {
+   "key": "steam-release-5554860",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Seoul Zombie City",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5554860/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5554860/7a4a14a1d9242d13a692b16c451abfe3797ac556/header.jpg?t=1796374575",
+   "price": "220 ₽",
+   "expires": 1796640498,
+   "priority": 60,
+   "found": 1796381297
+  },
+  {
+   "key": "steam-release-2921670",
+   "kind": "release",
+   "store": "Steam",
+   "title": "卡牌修真：九宫幻境录 Cultivation Realm: Card Survival",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/2921670/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2921670/6b35c952b2bf58e27e12675eae31ca8223f9d944/header.jpg?t=1796381033",
+   "price": "481 ₽",
+   "expires": 1796640498,
+   "priority": 60,
+   "found": 1796381297
+  },
+  {
+   "key": "steam-release-4821940",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Mikael The Apprentice Merchant",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4821940/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4821940/9a08d3b4c3c59b120c97523d62f04c38d8454c04/header.jpg?t=1796371222",
+   "price": "562 ₽",
+   "expires": 1796640498,
+   "priority": 60,
+   "found": 1796381297
   },
   {
    "key": "steam-release-4533230",
@@ -2521,19 +2547,6 @@
    "expires": 1796392654,
    "priority": 60,
    "found": 1796133453
-  },
-  {
-   "key": "steam-release-4601470",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Going my way?",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/4601470/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4601470/3674c06016c386df1988525d86978b849d34e15b/header.jpg?t=1796130124",
-   "price": "378 ₽",
-   "expires": 1796392654,
-   "priority": 60,
-   "found": 1796133453
   }
  ],
  "posted": {
@@ -3939,6 +3952,58 @@
    "priority": 70,
    "image": "https://images.goha.ru/E:MZ/NP/bV4CCeSsA4.jpg",
    "text": "Студия Studio Ellipsis 3 декабря 2026 года представила новый трейлер экстракшен-хоррора от третьего лица Nightholme на PC Gaming Show: Most Wanted, назначив закрытый бета-тест на 17–20 декабря 2026 года и релиз на I квартал 2027 года в Steam. Читать дальше →"
+  },
+  "rss-https://www.goha.ru/inari-the-seven-daughters-teper-pod-krylom-devolver-digital-i-dostupen-plejtest-lb2X5E": {
+   "at": 1796381306,
+   "t": "inarithesevendaughtersтеперьподкрыломdevolverdigitalидоступе",
+   "title": "INARI: The Seven Daughters теперь под крылом Devolver Digital и доступен плейтест",
+   "kind": "beta",
+   "store": null,
+   "url": "https://www.goha.ru/inari-the-seven-daughters-teper-pod-krylom-devolver-digital-i-dostupen-plejtest-lb2X5E",
+   "price": null,
+   "expires": 1796554104,
+   "priority": 70,
+   "image": "https://images.goha.ru/E:N4/hs/cG1GHIQqIH.jpg",
+   "text": "Компания Devolver Digital объявила о том, что она займется выпуском экшен-платформера INARI: The Seven Daughters, вдохновленного эстетикой стимпанка Читать дальше →"
+  },
+  "steam-release-4143130": {
+   "at": 1796381367,
+   "t": "fishybusiness",
+   "title": "Fishy Business",
+   "kind": "release",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/4143130/",
+   "price": "356 ₽",
+   "expires": 1796640498,
+   "priority": 60,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4143130/2d799c76383b2ac44b3c5be51bc45fda582140fd/header.jpg?t=1796378471",
+   "text": "Новинка уже доступна."
+  },
+  "rss-https://www.playground.ru/god_save_birmingham/news/stala_izvestna_data_vyhoda_god_save_birmingham_v_rannem_dostupe-1896169#utm_source=rss&utm_medium=referral&utm_campaign=news": {
+   "at": 1796381427,
+   "t": "сталаизвестнадатавыходаgodsavebirminghamвраннемдоступе",
+   "title": "Стала известна дата выхода God Save Birmingham в раннем доступе",
+   "kind": "beta",
+   "store": null,
+   "url": "https://www.playground.ru/god_save_birmingham/news/stala_izvestna_data_vyhoda_god_save_birmingham_v_rannem_dostupe-1896169#utm_source=rss&utm_medium=referral&utm_campaign=news",
+   "price": null,
+   "expires": 1796521969,
+   "priority": 70,
+   "image": "https://i.playground.ru/e/5bAXOBj0LeIleLyXVzzhyQ.jpeg",
+   "text": "Ocean Drive Studio представила средневековую игру о выживании среди зомби God Save Birmingham и назвала срок запуска раннего доступа. Ролик показывает охваченный мертвецами город, схватки голыми руками, поиск оружия и взаимодействие с предметами окружения."
+  },
+  "rss-https://www.goha.ru/wolcen-2-vyjdet-v-rannij-dostup-vo-ii-kvartale-2027-goda-podrobnosti-dorozhnoj-karty-i-testov-dpPa2M": {
+   "at": 1796381487,
+   "t": "wolcen2выйдетвраннийдоступвоiiквартале2027годаподробностидор",
+   "title": "Wolcen 2 выйдет в ранний доступ во II квартале 2027 года: подробности дорожной карты и тестов",
+   "kind": "beta",
+   "store": null,
+   "url": "https://www.goha.ru/wolcen-2-vyjdet-v-rannij-dostup-vo-ii-kvartale-2027-goda-podrobnosti-dorozhnoj-karty-i-testov-dpPa2M",
+   "price": null,
+   "expires": 1796513495,
+   "priority": 70,
+   "image": "https://images.goha.ru/E:MZ/35/1OZcy2Gx8g.jpg",
+   "text": "Авторы Wolcen 2 представили дорожную карту развития игры с выходом в ранний доступ во II квартале 2027 года и полной версией 1-го акта с новыми боссами, фракциями Cult of the Blind Prince и Cult of the Sleeper, способностями Shadow Form, а также арсеналом из пистолетов, посохов, топоров, луков и мечей. Читать дальше →"
   }
  }
 }
