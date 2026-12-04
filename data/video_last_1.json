@@ -1,41 +1,41 @@
 [
  {
-  "at": 1796314745,
-  "t": "strangeantiquities",
-  "title": "Strange Antiquities",
+  "at": 1796326647,
+  "t": "dieyoung",
+  "title": "Die Young",
   "kind": "free",
-  "store": "Epic Games",
-  "url": "https://store.epicgames.com/ru/p/strange-antiquities-e37660",
+  "store": null,
+  "url": "https://www.gamerpower.com/open/die-young",
   "price": "Бесплатно",
-  "expires": 1796918400,
-  "priority": 100,
-  "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
-  "text": "Забираем бесплатно, игра остаётся в библиотеке навсегда."
+  "expires": null,
+  "priority": 92,
+  "image": "https://www.gamerpower.com/offers/1b/61aa6ac241369.jpg",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $19.99."
  },
  {
-  "at": 1796314866,
-  "t": "dayz",
-  "title": "DayZ",
+  "at": 1796367486,
+  "t": "halflifealyx",
+  "title": "Half-Life: Alyx",
   "kind": "discount",
   "store": "Steam",
-  "url": "https://store.steampowered.com/app/221100/",
-  "price": "1 255 ₽ вместо 2 790 ₽",
-  "expires": 1796911200,
-  "priority": 67,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/header.jpg?t=1792059745",
-  "text": "Скидка −55%."
+  "url": "https://store.steampowered.com/app/546560/",
+  "price": "662 ₽ вместо 2 650 ₽",
+  "expires": 1796839200,
+  "priority": 77,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg?t=1790202165",
+  "text": "Скидка −75%."
  },
  {
-  "at": 1796227433,
-  "t": "stateofdecay3стартуетвраннемдоступе2марта2027го",
-  "title": "State of Decay 3 стартует в раннем доступе 2 марта 2027-го",
+  "at": 1796314806,
+  "t": "дляprototypeвышлаперваябетаверсиямодаrtxremixстрассировкойпу",
+  "title": "Для Prototype вышла первая бета-версия мода RTX Remix с трассировкой пути, динамическим освещением и объёмным туманом",
   "kind": "beta",
   "store": null,
-  "url": "https://stopgame.ru/newsdata/73718/state_of_decay_3_startuet_v_rannem_dostupe_2_marta_2027_go",
+  "url": "https://www.playground.ru/prototype/news/dlya_prototype_vyshla_pervaya_beta_versiya_moda_rtx_remix_s_trassirovkoj_puti_dinamicheskim_osvescheniem_i_obyomnym_tumanom-1895939#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "price": null,
-  "expires": 1796400167,
+  "expires": 1796487541,
   "priority": 70,
-  "image": "https://images.stopgame.ru/news/2026/12/02/GJ9S9MbI-.jpg",
-  "text": "Студия Undead Labs определилась с датой запуска State of Decay 3. Перед полноценным релизом игра пройдёт через стадию раннего доступа, которая стартует на ПК следующей весной — 2 марта 2027-го.… […]"
+  "image": "https://i.playground.ru/e/TdixnaxTozlTbLc3LjMaZQ.webp",
+  "text": "Моддер под ником bolven08 выпустил первую бета-версию модификации RTX Remix для Prototype, добавляющую в экшен 2009 года трассировку пути в реальном времени."
  }
 ]

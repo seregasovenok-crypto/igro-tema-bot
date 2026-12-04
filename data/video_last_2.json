@@ -1,41 +1,41 @@
 [
  {
-  "at": 1796240638,
-  "t": "gigabashstove",
-  "title": "GigaBash (Stove)",
+  "at": 1796334191,
+  "t": "hiddenaroundtheworldmobile",
+  "title": "Hidden around the World (Mobile)",
   "kind": "free",
   "store": null,
-  "url": "https://www.gamerpower.com/open/gigabash-pc-giveaway",
+  "url": "https://www.gamerpower.com/open/hidden-around-the-world-mobile-giveaway",
   "price": "Бесплатно",
-  "expires": null,
+  "expires": 1796947140,
   "priority": 92,
-  "image": "https://www.gamerpower.com/offers/1b/69567c4ee0fa3.jpg",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $24.99."
+  "image": "https://www.gamerpower.com/offers/1b/6b119473de1d9.jpg",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $2.99."
  },
  {
-  "at": 1796240699,
-  "t": "вышларанняяверсиямарсианскоговыживачаblinddescent",
-  "title": "Вышла ранняя версия марсианского выживача Blind Descent",
+  "at": 1796326708,
+  "t": "строительныйсимуляторconstructionsimulatorevolutionстартуетв",
+  "title": "Строительный симулятор Construction Simulator: Evolution стартует в раннем доступе 19 января 2027-го",
   "kind": "beta",
   "store": null,
-  "url": "https://stopgame.ru/newsdata/73720/vyshla_rannyaya_versiya_marsianskogo_vyzhivacha_blind_descent",
+  "url": "https://stopgame.ru/newsdata/73741/stroitelnyy_simulyator_construction_simulator_evolution_startuet_v_rannem_dostupe_19_yanvarya_2027_go",
   "price": null,
-  "expires": 1796413431,
+  "expires": 1796499441,
   "priority": 70,
-  "image": "https://images.stopgame.ru/news/2026/12/02/niOm1xY1.jpg",
-  "text": "Молодая турецкая студия Pokuch объявила о запуске ранней версии своей дебютной игры Blind Descent. Игроков ждёт кооперативный выживач с видом от первого лица, события которого разворачиваются в глубинах Марса.… […]"
+  "image": "https://images.stopgame.ru/news/2026/12/03/Iy97tsEk.jpg",
+  "text": "Трейлер с анонсом даты запуска Construction Simulator: Evolution в раннем доступе.… […]"
  },
  {
-  "at": 1796240759,
-  "t": "tabletopclassics",
-  "title": "Tabletop Classics",
+  "at": 1796314927,
+  "t": "truecurling",
+  "title": "True Curling",
   "kind": "release",
   "store": "Steam",
-  "url": "https://store.steampowered.com/app/5589750/",
-  "price": "224 ₽",
-  "expires": 1796499829,
+  "url": "https://store.steampowered.com/app/5459210/",
+  "price": "360 ₽",
+  "expires": 1796573934,
   "priority": 60,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589750/23d0910803dee9147cc8cc648b3268b9a0e1dec9/header.jpg?t=1796236599",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5459210/d4446284ecf2bc8debd2ef0fa4e151c26a80458b/header.jpg?t=1796313941",
   "text": "Новинка уже доступна."
  }
 ]
