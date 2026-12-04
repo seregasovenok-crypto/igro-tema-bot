@@ -157,6 +157,32 @@
    "found": 1796207226
   },
   {
+   "key": "steam-release-5601800",
+   "kind": "release",
+   "store": "Steam",
+   "title": "WASTE STAR: RECLAMATION",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5601800/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5601800/cdf06089f033cb4b91e036339c289fc8121d0999/header.jpg?t=1796357714",
+   "price": "110 ₽",
+   "expires": 1796619551,
+   "priority": 60,
+   "found": 1796360350
+  },
+  {
+   "key": "steam-release-5119780",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Evil Among Shadows: Hollow Creek",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5119780/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119780/8b78fed376ac260b7b5560d347dae3148f9c0abf/header.jpg?t=1796355494",
+   "price": "374 ₽",
+   "expires": 1796619551,
+   "priority": 60,
+   "found": 1796360350
+  },
+  {
    "key": "steam-release-4565900",
    "kind": "release",
    "store": "Steam",
@@ -2573,32 +2599,6 @@
    "expires": 1796385502,
    "priority": 60,
    "found": 1796126301
-  },
-  {
-   "key": "steam-release-5540640",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Blast Front: AZUL SOL FORCE",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5540640/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540640/7633af5371e71c1030a79c9f67a5a060b2331590/header.jpg?t=1796120854",
-   "price": "168 ₽",
-   "expires": 1796385502,
-   "priority": 60,
-   "found": 1796126301
-  },
-  {
-   "key": "steam-release-5352990",
-   "kind": "release",
-   "store": "Steam",
-   "title": "My Octopus Friend",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5352990/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352990/1b9d361d7162c8e823cfab303282b43a46ae6b38/header.jpg?t=1796108845",
-   "price": "180 ₽",
-   "expires": 1796372350,
-   "priority": 60,
-   "found": 1796113149
   }
  ],
  "posted": {
