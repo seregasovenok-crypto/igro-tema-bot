@@ -1,6 +1,84 @@
 {
  "queue": [
   {
+   "key": "steam-release-4833220",
+   "kind": "release",
+   "store": "Steam",
+   "title": "My Own Hero Party",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4833220/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4833220/1958712ffd524c5ff760857475b1ddc0ed569b4d/header.jpg?t=1796401066",
+   "price": "224 ₽",
+   "expires": 1796662101,
+   "priority": 60,
+   "found": 1796402900
+  },
+  {
+   "key": "steam-release-5385210",
+   "kind": "release",
+   "store": "Steam",
+   "title": "DeskDash: Desktop Widgets",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5385210/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5385210/930a6c74ebdc2f79cedca628598769f0280a7b50/header.jpg?t=1796399959",
+   "price": "448 ₽",
+   "expires": 1796662101,
+   "priority": 60,
+   "found": 1796402900
+  },
+  {
+   "key": "steam-release-5550610",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Murder Sudoku: The Brinkhaven Cases",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5550610/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5550610/cc55cfd6a4f9e0a3df5986e529b52ff30e1336ef/header_russian.jpg?t=1796398850",
+   "price": "81 ₽",
+   "expires": 1796662101,
+   "priority": 60,
+   "found": 1796402900
+  },
+  {
+   "key": "steam-release-4914230",
+   "kind": "release",
+   "store": "Steam",
+   "title": "A Tidy Konbini",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4914230/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4914230/9bf51c96f888d8e1994d3477a33e83996a899a5c/header.jpg?t=1796397697",
+   "price": "73 ₽",
+   "expires": 1796662101,
+   "priority": 60,
+   "found": 1796402900
+  },
+  {
+   "key": "steam-release-5488190",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Grave Wire",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5488190/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5488190/bf1534bc3b6acf427a20521cfab2ac242e86e17a/header.jpg?t=1796398442",
+   "price": "378 ₽",
+   "expires": 1796662101,
+   "priority": 60,
+   "found": 1796402900
+  },
+  {
+   "key": "steam-release-5537150",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Spire Song",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5537150/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5537150/c5d7f08c0d0ab576d7d82c5e83cfc7623fac7058/header.jpg?t=1796397237",
+   "price": "252 ₽",
+   "expires": 1796662101,
+   "priority": 60,
+   "found": 1796402900
+  },
+  {
    "key": "steam-release-4018610",
    "kind": "release",
    "store": "Steam",
@@ -2482,58 +2560,6 @@
    "expires": 1796413349,
    "priority": 60,
    "found": 1796154148
-  },
-  {
-   "key": "steam-release-4188380",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Refract",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/4188380/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4188380/231b7fec507985243dd9a9685cb61fae3ad4699b/header.jpg?t=1796149776",
-   "price": "319 ₽",
-   "expires": 1796413349,
-   "priority": 60,
-   "found": 1796154148
-  },
-  {
-   "key": "steam-release-5536960",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Dinky Derby",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5536960/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536960/94a7cc9a11d75638617db823256f879c37b62ef3/header.jpg?t=1796149616",
-   "price": "224 ₽",
-   "expires": 1796413349,
-   "priority": 60,
-   "found": 1796154148
-  },
-  {
-   "key": "steam-release-5396650",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Climbing Gym Manager",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5396650/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5396650/52da758637bd820aa290c0e7dc898971963a3008/header.jpg?t=1796148895",
-   "price": "840 ₽",
-   "expires": 1796413349,
-   "priority": 60,
-   "found": 1796154148
-  },
-  {
-   "key": "steam-release-5540350",
-   "kind": "release",
-   "store": "Steam",
-   "title": "VPuppet",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5540350/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540350/bfc28ed1c47f06c32bf7520fd01222171e8af7ff/header.jpg?t=1796138509",
-   "price": "712 ₽",
-   "expires": 1796400113,
-   "priority": 60,
-   "found": 1796140912
   }
  ],
  "posted": {
@@ -4108,6 +4134,45 @@
    "priority": 70,
    "image": "https://images.goha.ru/E:Mn/fX/MyMetvRHaR.jpg",
    "text": "После затяжного производственного ада и расставания с Microsoft студия Undead Labs наконец объявила дату выхода зомби-выживача State of Decay 3 в раннем доступе. Читать дальше →"
+  },
+  "steam-release-4560830": {
+   "at": 1796402931,
+   "t": "terminaldrift",
+   "title": "Terminal Drift",
+   "kind": "release",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/4560830/",
+   "price": "455 ₽",
+   "expires": 1796662101,
+   "priority": 60,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560830/da7db4a12efaed7c85531989edc92b9634b9f0db/header.jpg?t=1796400422",
+   "text": "Новинка уже доступна."
+  },
+  "steam-release-4832370": {
+   "at": 1796402991,
+   "t": "rogozfishing",
+   "title": "Rogoz Fishing",
+   "kind": "release",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/4832370/",
+   "price": "288 ₽",
+   "expires": 1796662101,
+   "priority": 60,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4832370/a172da6b968a7df0f990333e8f054482b8fd71f4/header.jpg?t=1796400224",
+   "text": "Новинка уже доступна."
+  },
+  "steam-release-5606190": {
+   "at": 1796403052,
+   "t": "101catshamburg",
+   "title": "101 Cats: Hamburg",
+   "kind": "release",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/5606190/",
+   "price": "38 ₽",
+   "expires": 1796662101,
+   "priority": 60,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606190/9993120685fceded64901f7ea188e6b430c2b1fc/header.jpg?t=1796400313",
+   "text": "Новинка уже доступна."
   }
  }
 }
