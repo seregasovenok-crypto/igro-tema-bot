@@ -27,6 +27,32 @@
    "found": 1796432096
   },
   {
+   "key": "steam-release-5094290",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Haunted House Hellshift",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5094290/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5094290/0a9f29b8120bb18241089edccbf572ebd5e714f8/header.jpg?t=1796438250",
+   "price": "462 ₽",
+   "expires": 1796698164,
+   "priority": 60,
+   "found": 1796438963
+  },
+  {
+   "key": "steam-release-2932600",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Float Your Goat",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/2932600/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932600/04524041f3124f9646b08fe61d1af7a69b75f50e/header.jpg?t=1796436695",
+   "price": "435 ₽",
+   "expires": 1796698164,
+   "priority": 60,
+   "found": 1796438963
+  },
+  {
    "key": "steam-release-4357130",
    "kind": "release",
    "store": "Steam",
@@ -2471,6 +2497,32 @@
    "found": 1796184198
   },
   {
+   "key": "rss-https://www.playground.ru/voivod_the_nuclear_warrior/news/voivod_the_nuclear_warrior_vyjdet_26_yanvarya_2027_goda_opublikovan_trejler_s_datoj_reliza-1896411#utm_source=rss&utm_medium=referral&utm_campaign=news",
+   "kind": "news",
+   "store": null,
+   "title": "Voivod: The Nuclear Warrior выйдет 26 января 2027 года - опубликован трейлер с датой релиза",
+   "text": "Chaosmonger Studio представила трейлер с датой релиза Voivod: The Nuclear Warrior. Игра выйдет 26 января 2027 года на платформах, список которых можно уточнить на официальном сайте студии.",
+   "url": "https://www.playground.ru/voivod_the_nuclear_warrior/news/voivod_the_nuclear_warrior_vyjdet_26_yanvarya_2027_goda_opublikovan_trejler_s_datoj_reliza-1896411#utm_source=rss&utm_medium=referral&utm_campaign=news",
+   "image": "https://i.playground.ru/e/ifk7O7Kt9fVyUVMgk5m1-g.jpeg",
+   "price": null,
+   "expires": 1796611768,
+   "priority": 55,
+   "found": 1796438963
+  },
+  {
+   "key": "rss-https://www.goha.ru/vy-ne-poverite-no-prison-architect-2-snova-poluchila-okno-reliza-vesna-2027-goda-dJ0P7a",
+   "kind": "news",
+   "store": null,
+   "title": "Вы не поверите, но Prison Architect 2 снова получила окно релиза — весна 2027 года",
+   "text": "Издательство Paradox Interactive и команды Double Eleven с MATABOO на PC Gaming Show представили новый ролик Prison Architect 2 и наконец-то объявили релиз весной 2027 года на ПК в Steam, PlayStation 5 и Xbox Series X|S. Читать дальше →",
+   "url": "https://www.goha.ru/vy-ne-poverite-no-prison-architect-2-snova-poluchila-okno-reliza-vesna-2027-goda-dJ0P7a",
+   "image": "https://images.goha.ru/E:NG/Kr/rgiq4dYyWT.jpg",
+   "price": null,
+   "expires": 1796611769,
+   "priority": 55,
+   "found": 1796438963
+  },
+  {
    "key": "rss-https://www.goha.ru/misticheskie-ruki-20-vidov-oruzhiya-i-taktika-barabana-reliznyj-trejler-misticheskogo-vesterna-guns-of-eschaton-4VeP3R",
    "kind": "news",
    "store": null,
@@ -2545,58 +2597,6 @@
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059",
    "price": "910 ₽ вместо 1 300 ₽",
    "expires": 1797530400,
-   "priority": 55,
-   "found": 1796424305
-  },
-  {
-   "key": "rss-https://stopgame.ru/newsdata/73748/dlc_dlya_mouse_pi_for_hire_data_vyhoda_the_talos_principle_3_i_ne_tolko_glavnoe_s_pc_gaming_show_most_wanted_2026",
-   "kind": "news",
-   "store": null,
-   "title": "DLC для MOUSE: P.I. for Hire, дата выхода The Talos Principle 3 и не только — главное с PC Gaming Show: Most Wanted 2026",
-   "text": "Накануне вечером прошла презентация PC Gaming Show: Most Wanted, во время которой показали новые игры, дополнения и демоверсии. Среди главных анонсов DLC для MOUSE: P.I. for Hire, ремастер Alien Trilogy и новости по […]",
-   "url": "https://stopgame.ru/newsdata/73748/dlc_dlya_mouse_pi_for_hire_data_vyhoda_the_talos_principle_3_i_ne_tolko_glavnoe_s_pc_gaming_show_most_wanted_2026",
-   "image": "https://images.stopgame.ru/news/2026/12/04/5fe6KjPTV.jpg",
-   "price": null,
-   "expires": 1796597107,
-   "priority": 55,
-   "found": 1796424305
-  },
-  {
-   "key": "rss-https://stopgame.ru/newsdata/73740/sostoyalsya_reliz_dopolneniya_lazarus_dlya_cronos_the_new_dawn",
-   "kind": "news",
-   "store": null,
-   "title": "Состоялся релиз дополнения Lazarus для Cronos: The New Dawn",
-   "text": "Польская команда Bloober Team завершила контентную поддержку Cronos: The New Dawn релизом сюжетного дополнения Lazarus и сопутствующего полного издания игры.… […]",
-   "url": "https://stopgame.ru/newsdata/73740/sostoyalsya_reliz_dopolneniya_lazarus_dlya_cronos_the_new_dawn",
-   "image": "https://images.stopgame.ru/news/2026/12/03/XInSMefRo.jpg",
-   "price": null,
-   "expires": 1796597107,
-   "priority": 55,
-   "found": 1796424305
-  },
-  {
-   "key": "rss-https://www.igromania.ru/news/170441/pikovyij-onlajn-warhammer-40000-dawn-of-war-4-v-steam-vskore-posle-reliza-dostig-pochti-70-tyisyach-igrokov/",
-   "kind": "news",
-   "store": null,
-   "title": "Пиковый онлайн Warhammer 40,000: Dawn of War 4 в Steam вскоре после релиза достиг почти 70 тысяч игроков",
-   "text": "Благодаря полноценному релизу стратегия Warhammer 40,000: Dawn of War 4 смогла значительно увеличить показатель пикового онлайна в Steam.",
-   "url": "https://www.igromania.ru/news/170441/pikovyij-onlajn-warhammer-40000-dawn-of-war-4-v-steam-vskore-posle-reliza-dostig-pochti-70-tyisyach-igrokov/",
-   "image": "https://newcdn.igromania.ru//r/c394ef97367450dbf20b41a93702086e/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/4/0a0feee0-3fc4-4680-9224-355a4c1bcfeb.jpg",
-   "price": null,
-   "expires": 1796597108,
-   "priority": 55,
-   "found": 1796424305
-  },
-  {
-   "key": "rss-https://www.igromania.ru/news/170429/izdatel-gta-6-gotovit-ofitsialnyij-kommercheskij-reliz-igryi-na-pc-esli-kto-to-somnevalsya/",
-   "kind": "news",
-   "store": null,
-   "title": "Издатель GTA 6 готовит официальный «коммерческий релиз» игры на PC — если кто-то сомневался",
-   "text": "Take-Two Interactive косвенно подтвердила планы по выпуску Grand Theft Auto VI на PC. Этим, конечно, уже никого не удивишь, но всё равно приятно.",
-   "url": "https://www.igromania.ru/news/170429/izdatel-gta-6-gotovit-ofitsialnyij-kommercheskij-reliz-igryi-na-pc-esli-kto-to-somnevalsya/",
-   "image": "https://newcdn.igromania.ru//r/24a55b6e4c7b879527719b13300027df/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/4/dba2dc0e-f4f1-4520-8872-dad07b1adf4e.jpg",
-   "price": null,
-   "expires": 1796597108,
    "priority": 55,
    "found": 1796424305
   }
