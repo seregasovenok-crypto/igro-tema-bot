@@ -1,41 +1,41 @@
 [
  {
-  "at": 1796326647,
-  "t": "dieyoung",
-  "title": "Die Young",
-  "kind": "free",
-  "store": null,
-  "url": "https://www.gamerpower.com/open/die-young",
-  "price": "Бесплатно",
-  "expires": null,
-  "priority": 92,
-  "image": "https://www.gamerpower.com/offers/1b/61aa6ac241369.jpg",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $19.99."
- },
- {
-  "at": 1796367486,
-  "t": "halflifealyx",
-  "title": "Half-Life: Alyx",
+  "at": 1796453566,
+  "t": "taintedgrailthefallofavalon",
+  "title": "Tainted Grail: The Fall of Avalon",
   "kind": "discount",
   "store": "Steam",
-  "url": "https://store.steampowered.com/app/546560/",
-  "price": "662 ₽ вместо 2 650 ₽",
-  "expires": 1796839200,
-  "priority": 77,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg?t=1790202165",
-  "text": "Скидка −75%."
+  "url": "https://store.steampowered.com/app/1466060/",
+  "price": "750 ₽ вместо 1 500 ₽",
+  "expires": 1797530400,
+  "priority": 65,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466060/5660590ed7a97a0e2dddf20fd7a83379e23b7231/header.jpg?t=1793295003",
+  "text": "Скидка −50%."
  },
  {
-  "at": 1796314806,
-  "t": "дляprototypeвышлаперваябетаверсиямодаrtxremixстрассировкойпу",
-  "title": "Для Prototype вышла первая бета-версия мода RTX Remix с трассировкой пути, динамическим освещением и объёмным туманом",
+  "at": 1796410277,
+  "t": "бетатестанимешутераfatetriggerстартует11декабряпокажутрежимв",
+  "title": "Бета-тест аниме-шутера Fate Trigger стартует 11 декабря: покажут режим выселения и новую карту",
   "kind": "beta",
   "store": null,
-  "url": "https://www.playground.ru/prototype/news/dlya_prototype_vyshla_pervaya_beta_versiya_moda_rtx_remix_s_trassirovkoj_puti_dinamicheskim_osvescheniem_i_obyomnym_tumanom-1895939#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "url": "https://www.playground.ru/fate_trigger/news/beta_test_anime_shutera_fate_trigger_startuet_11_dekabrya_pokazhut_rezhim_vyseleniya_i_novuyu_kartu-1896427#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "price": null,
-  "expires": 1796487541,
+  "expires": 1796583073,
   "priority": 70,
-  "image": "https://i.playground.ru/e/TdixnaxTozlTbLc3LjMaZQ.webp",
-  "text": "Моддер под ником bolven08 выпустил первую бета-версию модификации RTX Remix для Prototype, добавляющую в экшен 2009 года трассировку пути в реальном времени."
+  "image": "https://i.playground.ru/e/KUqxILxnLf-Sc1H7x1Y9GA.jpeg",
+  "text": "Аниме hero-шутер Fate Trigger от китайской студии Saroasis, работающей под крылом Tencent, готовится к новой стадии бета-тестирования с говорящим названием \"Двойной тест\". Серверы откроют 11 декабря, набор участников уже идёт на всех площадках, а счётчик..."
+ },
+ {
+  "at": 1796396176,
+  "t": "lostbitcoin",
+  "title": "Lost Bitcoin",
+  "kind": "release",
+  "store": "Steam",
+  "url": "https://store.steampowered.com/app/5427110/",
+  "price": "288 ₽",
+  "expires": 1796655344,
+  "priority": 60,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427110/6ae17d67a62ca84579558904b4feda3d26ae5c49/header.jpg?t=1796396118",
+  "text": "Новинка уже доступна."
  }
 ]
