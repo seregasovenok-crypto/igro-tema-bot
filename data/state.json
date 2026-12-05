@@ -1,6 +1,32 @@
 {
  "queue": [
   {
+   "key": "steam-release-5170690",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Techfront",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5170690/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5170690/052322c229ac4894187ed9931558b2b510633380/header_russian.jpg?t=1796462432",
+   "price": "555 ₽",
+   "expires": 1796726734,
+   "priority": 60,
+   "found": 1796467533
+  },
+  {
+   "key": "steam-release-5002300",
+   "kind": "release",
+   "store": "Steam",
+   "title": "My Otaku Girlfriend",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5002300/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5002300/fb3a14c1b3bc7f6d855c37c68c17b45f1b23832e/header.jpg?t=1796465217",
+   "price": "196 ₽",
+   "expires": 1796726734,
+   "priority": 60,
+   "found": 1796467533
+  },
+  {
    "key": "steam-release-4676660",
    "kind": "release",
    "store": "Steam",
@@ -2289,95 +2315,17 @@
    "found": 1796219142
   },
   {
-   "key": "steam-release-5106760",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Tip-Top Tortoise Truck",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5106760/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5106760/bfd5b85ee330cf039e81cd8387330f5d5b83494f/header.jpg?t=1796205968",
-   "price": "147 ₽",
-   "expires": 1796466428,
-   "priority": 60,
-   "found": 1796207226
-  },
-  {
-   "key": "steam-release-5429360",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Wickwoven",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5429360/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5429360/ccadd5e3020e751badc89bac52169e7d94f477d7/header.jpg?t=1796205111",
-   "price": "445 ₽",
-   "expires": 1796466428,
-   "priority": 60,
-   "found": 1796207226
-  },
-  {
-   "key": "steam-release-5372790",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Mini Grid",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5372790/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5372790/70beb445da83078561b32fc3cd9df92ea0dcd402/header.jpg?t=1796203558",
-   "price": "324 ₽",
-   "expires": 1796466428,
-   "priority": 60,
-   "found": 1796207226
-  },
-  {
-   "key": "steam-release-5566040",
-   "kind": "release",
-   "store": "Steam",
-   "title": "inZOI: В центре внимания",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5566040/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566040/d8d119d7f93eb92c2c84cae61baf8e5c437a3cef/header.jpg?t=1796200258",
+   "key": "rss-https://stopgame.ru/newsdata/73740/sostoyalsya_reliz_dopolneniya_lazarus_dlya_cronos_the_new_dawn",
+   "kind": "news",
+   "store": null,
+   "title": "Состоялся релиз дополнения Lazarus для Cronos: The New Dawn",
+   "text": "Польская команда Bloober Team завершила контентную поддержку Cronos: The New Dawn релизом сюжетного дополнения Lazarus и сопутствующего полного издания игры.… […]",
+   "url": "https://stopgame.ru/newsdata/73740/sostoyalsya_reliz_dopolneniya_lazarus_dlya_cronos_the_new_dawn",
+   "image": "https://images.stopgame.ru/news/2026/12/03/XInSMefRo.jpg",
    "price": null,
-   "expires": 1796466428,
-   "priority": 60,
-   "found": 1796207226
-  },
-  {
-   "key": "steam-release-4734240",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Crisis Cabinet",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/4734240/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4734240/665f5379bdca44a6abefe589c9e8967cad6655e5/header.jpg?t=1796201021",
-   "price": "625 ₽",
-   "expires": 1796466428,
-   "priority": 60,
-   "found": 1796207226
-  },
-  {
-   "key": "steam-release-3005720",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Ink Escape: Coven Conundrum",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/3005720/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3005720/44492e347730e53f4ac8d20552236696ffd45322/header.jpg?t=1796198477",
-   "price": "450 ₽",
-   "expires": 1796466428,
-   "priority": 60,
-   "found": 1796207226
-  },
-  {
-   "key": "steam-release-2801310",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Eight Legs, Seven Nights",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/2801310/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2801310/b015316f2c63e8538b48813665ef3bd932221c17/header.jpg?t=1796200443",
-   "price": "306 ₽",
-   "expires": 1796466428,
-   "priority": 60,
-   "found": 1796207226
+   "expires": 1796640345,
+   "priority": 55,
+   "found": 1796467533
   },
   {
    "key": "rss-https://www.playground.ru/voivod_the_nuclear_warrior/news/voivod_the_nuclear_warrior_vyjdet_26_yanvarya_2027_goda_opublikovan_trejler_s_datoj_reliza-1896411#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -2471,19 +2419,6 @@
    "found": 1796460119
   },
   {
-   "key": "steam-sale-1623730-1797526800",
-   "kind": "discount",
-   "store": "Steam",
-   "title": "Palworld",
-   "text": "Скидка −30%.",
-   "url": "https://store.steampowered.com/app/1623730/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796374668",
-   "price": "770 ₽ вместо 1 100 ₽",
-   "expires": 1797526800,
-   "priority": 55,
-   "found": 1796453497
-  },
-  {
    "key": "rss-https://www.igromania.ru/news/170452/vtoroe-dlc-dlya-reanimal-sozdatelej-little-nightmares-poluchilo-trevozhnyij-tizer-reliz-15-dekabrya/",
    "kind": "news",
    "store": null,
@@ -2534,6 +2469,97 @@
    "expires": 1796626304,
    "priority": 55,
    "found": 1796453497
+  },
+  {
+   "key": "rss-https://stopgame.ru/newsdata/73759/shrayer_trailer_marvels_iron_man_snyali_s_pokaza_na_tga_iz_za_utechki",
+   "kind": "news",
+   "store": null,
+   "title": "Шрайер: трейлер Marvel&#039;s Iron Man сняли с показа на TGA из-за утечки",
+   "text": "В четверг, 3 декабря, Electronic Arts и студия Motive выложили дебютный трейлер экшен-адвенчуры Marvel’s Iron Man. Зачем публиковать видео сейчас, если можно было дождаться церемонии The Game Awards? Отвечает журналист […]",
+   "url": "https://stopgame.ru/newsdata/73759/shrayer_trailer_marvels_iron_man_snyali_s_pokaza_na_tga_iz_za_utechki",
+   "image": "https://images.stopgame.ru/news/2026/12/04/4krTXrhe.jpg",
+   "price": null,
+   "expires": 1796640345,
+   "priority": 48,
+   "found": 1796467533
+  },
+  {
+   "key": "rss-https://stopgame.ru/newsdata/73753/sony_vypustila_chetvertoe_obnovlenie_proshivki_ps5_za_poltora_mesyaca_na_fone_popytok_vzlomat_konsol",
+   "kind": "news",
+   "store": null,
+   "title": "Sony выпустила четвёртое обновление прошивки PS5 за полтора месяца на фоне попыток взломать консоль",
+   "text": "Sony выпустила очередное обновление системного ПО для PlayStation 5. Прошивка версии 26.08-14.40.00 стала уже четвёртым патчем за последние шесть недель. Компания продолжает укреплять защиту консоли на фоне успехов хакеров, которые пытаются получить возможность запускать на ней нелицензионные программы и пиратские игры.… […]",
+   "url": "https://stopgame.ru/newsdata/73753/sony_vypustila_chetvertoe_obnovlenie_proshivki_ps5_za_poltora_mesyaca_na_fone_popytok_vzlomat_konsol",
+   "image": "https://images.stopgame.ru/news/2026/12/04/im4_-zaM.jpg",
+   "price": null,
+   "expires": 1796640345,
+   "priority": 48,
+   "found": 1796467533
+  },
+  {
+   "key": "rss-https://stopgame.ru/newsdata/73752/sanitarium_enhanced_vyydet_15_dekabrya",
+   "kind": "news",
+   "store": null,
+   "title": "Sanitarium Enhanced выйдет 15 декабря",
+   "text": "Издатель Ziggurat Interactive объявил дату выхода Sanitarium Enhanced — обновлённой версии культового хоррор-квеста 1998 года от студии DreamForge Intertainment. Игра появится на ПК и консолях уже 15 декабря. Версия для Nintendo Switch выйдет немного позже.… […]",
+   "url": "https://stopgame.ru/newsdata/73752/sanitarium_enhanced_vyydet_15_dekabrya",
+   "image": "https://images.stopgame.ru/news/2026/12/04/AfUiKLytI.jpg",
+   "price": null,
+   "expires": 1796640345,
+   "priority": 48,
+   "found": 1796467533
+  },
+  {
+   "key": "rss-https://stopgame.ru/newsdata/73749/exodus_poluchit_novyy_trailer_na_tga_2026_smotrite_svezhie_postery",
+   "kind": "news",
+   "store": null,
+   "title": "Exodus получит новый трейлер на TGA 2026 — смотрите свежие постеры",
+   "text": "Уже следующей весной коллектив Archetype Entertainment выпустит свой дебютный проект в лице научно-фантастической экшен-RPG Exodus, а&nbsp… […]",
+   "url": "https://stopgame.ru/newsdata/73749/exodus_poluchit_novyy_trailer_na_tga_2026_smotrite_svezhie_postery",
+   "image": "https://images.stopgame.ru/news/2026/12/04/u8KbM3xc.jpg",
+   "price": null,
+   "expires": 1796640345,
+   "priority": 48,
+   "found": 1796467533
+  },
+  {
+   "key": "rss-https://stopgame.ru/newsdata/73747/adhoc_anonsirovala_vtoroy_sezon_dispatch",
+   "kind": "news",
+   "store": null,
+   "title": "AdHoc анонсировала второй сезон Dispatch",
+   "text": "Супергеройская Dispatch собрала множество хороших отзывов и продалась приличным для проекта от новой студии тиражом. Поэтому анонс продолжения был лишь вопросом времени. И момент наконец настал — долгожданная новость прозвучала на концерте Dispatch: Night Shift в Лос-Анджелесе.… […]",
+   "url": "https://stopgame.ru/newsdata/73747/adhoc_anonsirovala_vtoroy_sezon_dispatch",
+   "image": "https://images.stopgame.ru/news/2026/12/04/nuf2S_jT.jpg",
+   "price": null,
+   "expires": 1796640345,
+   "priority": 48,
+   "found": 1796467533
+  },
+  {
+   "key": "rss-https://stopgame.ru/newsdata/73743/remaster_broken_sword_ii_the_smoking_mirror_vyydet_21_yanvarya",
+   "kind": "news",
+   "store": null,
+   "title": "Ремастер Broken Sword II: The Smoking Mirror выйдет 21 января",
+   "text": "Студия Revolution Software запланировала релиз переиздания Broken Sword II: The Smoking Mirror на 21 января. Похорошевшая версия с припиской Reforged посетит ПК ( […]",
+   "url": "https://stopgame.ru/newsdata/73743/remaster_broken_sword_ii_the_smoking_mirror_vyydet_21_yanvarya",
+   "image": "https://images.stopgame.ru/news/2026/12/03/2k4RyI8.jpg",
+   "price": null,
+   "expires": 1796640345,
+   "priority": 48,
+   "found": 1796467533
+  },
+  {
+   "key": "rss-https://stopgame.ru/newsdata/73742/marvel_s_iron_man_vyydet_v_2027_godu_smotrite_debyutnyy_trailer",
+   "kind": "news",
+   "store": null,
+   "title": "Marvel’s Iron Man выйдет в 2027 году — смотрите дебютный трейлер",
+   "text": "Как и было обещано, сегодня разработчики из EA Motive официально анонсировали свой супергеройский экшен про Железного человека. В дебютном трейлере Marvel’s Iron Man зрители могут оценить быстрые полёты по Чикаго и за его пределами, зрелищные сражения в воздухе и фирменную харизму Тони Старка.… […]",
+   "url": "https://stopgame.ru/newsdata/73742/marvel_s_iron_man_vyydet_v_2027_godu_smotrite_debyutnyy_trailer",
+   "image": "https://images.stopgame.ru/news/2026/12/03/62N8zl5.jpg",
+   "price": null,
+   "expires": 1796640345,
+   "priority": 48,
+   "found": 1796467533
   }
  ],
  "posted": {
@@ -4342,6 +4368,45 @@
    "priority": 60,
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5429470/a003cd23f3fca5af6d50b0689cf54c9b1db7d9fb/header.jpg?t=1796456789",
    "text": "Новинка уже доступна."
+  },
+  "steam-release-5558520": {
+   "at": 1796467552,
+   "t": "wakelocked",
+   "title": "Wakelocked",
+   "kind": "release",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/5558520/",
+   "price": "356 ₽",
+   "expires": 1796726734,
+   "priority": 60,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5558520/9415b265b91efeef8cebb2f0d9fc6e770d233b16/header.jpg?t=1796465898",
+   "text": "Новинка уже доступна."
+  },
+  "rss-https://stopgame.ru/newsdata/73748/dlc_dlya_mouse_pi_for_hire_data_vyhoda_the_talos_principle_3_i_ne_tolko_glavnoe_s_pc_gaming_show_most_wanted_2026": {
+   "at": 1796467612,
+   "t": "dlcдляmousepiforhireдатавыходаthetalosprinciple3инетолькогла",
+   "title": "DLC для MOUSE: P.I. for Hire, дата выхода The Talos Principle 3 и не только — главное с PC Gaming Show: Most Wanted 2026",
+   "kind": "news",
+   "store": null,
+   "url": "https://stopgame.ru/newsdata/73748/dlc_dlya_mouse_pi_for_hire_data_vyhoda_the_talos_principle_3_i_ne_tolko_glavnoe_s_pc_gaming_show_most_wanted_2026",
+   "price": null,
+   "expires": 1796640345,
+   "priority": 55,
+   "image": "https://images.stopgame.ru/news/2026/12/04/5fe6KjPTV.jpg",
+   "text": "Накануне вечером прошла презентация PC Gaming Show: Most Wanted, во время которой показали новые игры, дополнения и демоверсии. Среди главных анонсов DLC для MOUSE: P.I. for Hire, ремастер Alien Trilogy и новости по […]"
+  },
+  "steam-sale-1623730-1797526800": {
+   "at": 1796467672,
+   "t": "palworld",
+   "title": "Palworld",
+   "kind": "discount",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/1623730/",
+   "price": "770 ₽ вместо 1 100 ₽",
+   "expires": 1797526800,
+   "priority": 55,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796374668",
+   "text": "Скидка −30%."
   }
  }
 }
