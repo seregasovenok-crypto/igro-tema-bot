@@ -1,41 +1,41 @@
 [
  {
-  "at": 1796539967,
-  "t": "mewgenics",
-  "title": "Mewgenics",
-  "kind": "discount",
-  "store": "Steam",
-  "url": "https://store.steampowered.com/app/686060/",
-  "price": "770 ₽ вместо 1 100 ₽",
-  "expires": 1797530400,
-  "priority": 55,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/aa8075d11165fef4d4d0d09c156f0da0623b5da1/header.jpg?t=1788661023",
-  "text": "Скидка −30%."
- },
- {
-  "at": 1796553835,
-  "t": "переносоригинальнойdiabloнадвижокdiabloiiresurrectedвышелвра",
-  "title": "Перенос оригинальной Diablo на движок Diablo II: Resurrected вышел в ранней версии",
+  "at": 1796627540,
+  "t": "strategosвыйдетизраннегодоступа19январяантичнаяrtsс120фракци",
+  "title": "Strategos выйдет из раннего доступа 19 января - античная RTS с 120 фракциями выполнит обещание разработчиков",
   "kind": "beta",
   "store": null,
-  "url": "https://www.goha.ru/perenos-originalnoj-diablo-na-dvizhok-diablo-ii-resurrected-vyshel-v-rannej-versii-4VePwZ",
+  "url": "https://www.playground.ru/strategos/news/strategos_vyjdet_iz_rannego_dostupa_19_yanvarya_antichnaya_rts_s_120_fraktsiyami_vypolnit_obeschanie_razrabotchikov-1897154#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "price": null,
-  "expires": 1796726632,
+  "expires": 1796800215,
   "priority": 70,
-  "image": "https://images.goha.ru/E:D3/3u/aPLZCAKjRz.jpg",
-  "text": "Для запуска модификации Diablo-Resurrected от моддера WordhordHearth потребуются актуальная версия Diablo II: Resurrected, установленная оригинальная ролевая игра Diablo и видеокарта с поддержкой Vulkan. Читать дальше →"
+  "image": "https://i.playground.ru/e/g-vXMX3SVkzpocvrdyETdg.jpeg",
+  "text": "Издатель MicroProse и студия Strategos Games объявили дату полноценного релиза Strategos. Масштабная стратегия в реальном времени покинет ранний доступ Steam 19 января 2027 года - почти ровно через год после первоначального запуска, состоявшегося 20 января..."
  },
  {
-  "at": 1796488889,
-  "t": "voidsirens",
-  "title": "Void Sirens",
+  "at": 1796582048,
+  "t": "jigseumassemblejigsawswithmagic",
+  "title": "JIGSEUM: Assemble Jigsaws with Magic",
   "kind": "release",
   "store": "Steam",
-  "url": "https://store.steampowered.com/app/4207470/",
-  "price": null,
-  "expires": 1796747959,
+  "url": "https://store.steampowered.com/app/5137230/",
+  "price": "238 ₽",
+  "expires": 1796841235,
   "priority": 60,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207470/a843a5abc5f085469775f29a82985d85402eb61a/header_alt_assets_2.jpg?t=1796481911",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5137230/eecc6456851e5c1c4e79d05aeb8ebc2d0d3dcc4a/header.jpg?t=1796581813",
   "text": "Новинка уже доступна."
+ },
+ {
+  "at": 1796582109,
+  "t": "датавыходаsololevelingkarmaвцифровоммагазинеappleсдвинуласьн",
+  "title": "Дата выхода Solo Leveling: Karma в цифровом магазине Apple сдвинулась на 31 марта 2027 года",
+  "kind": "news",
+  "store": null,
+  "url": "https://www.goha.ru/data-vyhoda-solo-leveling-karma-v-cifrovom-magazine-apple-sdvinulas-na-31-marta-2027-goda-lED5r7",
+  "price": null,
+  "expires": 1796754845,
+  "priority": 55,
+  "image": "https://images.goha.ru/E:Bt/62/q6SUCkC9RO.jpg",
+  "text": "Компания Netmarble обновила ориентировочную дату выхода ролевого экшена Solo Leveling: Karma в цифровом магазине App Store, перенеся релиз с 31 декабря 2026 года на 31 марта 2027 года. Читать дальше →"
  }
 ]

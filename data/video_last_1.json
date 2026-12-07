@@ -1,41 +1,41 @@
 [
  {
-  "at": 1796495986,
-  "t": "phasmophobia",
-  "title": "Phasmophobia",
-  "kind": "discount",
-  "store": "Steam",
-  "url": "https://store.steampowered.com/app/739630/",
-  "price": "594 ₽ вместо 849 ₽",
-  "expires": 1797444000,
-  "priority": 55,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/8fc6642a091321343695b2273f8f7137c5d26483/header_alt_assets_14.jpg?t=1795522435",
-  "text": "Скидка −30%."
- },
- {
-  "at": 1796495866,
-  "t": "плейтествойнымировсибирьстартует14декабрясмотритеновыйтрейле",
-  "title": "Плейтест «Войны Миров: Сибирь» стартует 14 декабря. Смотрите новый трейлер",
+  "at": 1796589490,
+  "t": "фанатскийпроектbetaiiiвозвращаетраннеевидениеgrandtheftautoi",
+  "title": "Фанатский проект Beta III возвращает раннее видение Grand Theft Auto III",
   "kind": "beta",
   "store": null,
-  "url": "https://stopgame.ru/newsdata/73763/pleytest_voyny_mirov_sibir_startuet_14_dekabrya_smotrite_novyy_trailer",
+  "url": "https://www.playground.ru/gta_3/news/fanatskij_proekt_beta_iii_vozvraschaet_rannee_videnie_grand_theft_auto_iii-1897073#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "price": null,
-  "expires": 1796668660,
+  "expires": 1796762287,
   "priority": 70,
-  "image": "https://images.stopgame.ru/news/2026/12/05/IKPM1FEYu.jpg",
-  "text": "В рамках фестиваля «Comic Con Игромир» авторы «Войны Миров: Сибирь» показали свежий трейлер, а также анонсировали открытое тестирование своего сюжетного экшена.… […]"
+  "image": "https://i.playground.ru/e/PmJUc2dNT63-IIwQfAS4ew.jpeg",
+  "text": "Энтузиасты представили Beta III, масштабную модификацию для Grand Theft Auto III, которая воссоздает атмосферу ранних сборок игры. Проект базируется на открытом движке re3 и объединяет множество архивных наработок, исправлений и контента, который был вырезан или..."
  },
  {
-  "at": 1796488768,
-  "t": "pubbrawl",
-  "title": "Pub Brawl",
+  "at": 1796575019,
+  "t": "consolemouse",
+  "title": "ConsoleMouse",
   "kind": "release",
   "store": "Steam",
-  "url": "https://store.steampowered.com/app/5598600/",
-  "price": "360 ₽",
-  "expires": 1796747959,
+  "url": "https://store.steampowered.com/app/5417970/",
+  "price": "552 ₽",
+  "expires": 1796834148,
   "priority": 60,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5598600/1788cfa1ab67d89adaf99b144ae0603837a46f5d/header.jpg?t=1796486352",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5417970/2e7cd4425b501e47313825fac12d22919d254eed/header.jpg?t=1796571028",
   "text": "Новинка уже доступна."
+ },
+ {
+  "at": 1796575080,
+  "t": "боевикдомудороги2отильинайшуллераполучилдатурелиза",
+  "title": "Боевик «Дом у дороги 2» от Ильи Найшуллера получил дату релиза",
+  "kind": "news",
+  "store": null,
+  "url": "https://www.cybersport.ru/tags/movies/boyevik-dom-u-dorogi-2-ot-ili-naishullera-poluchil-datu-reliza",
+  "price": null,
+  "expires": 1796740664,
+  "priority": 55,
+  "image": "https://images.cybersport.ru/images/as-is/plain/c5/c5ceeb66-c321-4d10-a30a-1495eb902f76.jpg",
+  "text": "Компания Amazon раскрыла дату релиза фильма «Дом у дороги 2» (Road House 2). Премьера картины запланирована на 31 марта 2027 года. Постер ленты ..."
  }
 ]
