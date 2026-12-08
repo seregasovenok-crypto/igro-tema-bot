@@ -1,41 +1,41 @@
 [
  {
-  "at": 1796589490,
-  "t": "фанатскийпроектbetaiiiвозвращаетраннеевидениеgrandtheftautoi",
-  "title": "Фанатский проект Beta III возвращает раннее видение Grand Theft Auto III",
+  "at": 1796662378,
+  "t": "julai",
+  "title": "Julai",
+  "kind": "free",
+  "store": "Epic Games",
+  "url": "https://www.gamerpower.com/open/julai-epic-games-giveaway",
+  "price": "Бесплатно",
+  "expires": 1797292740,
+  "priority": 92,
+  "image": "https://www.gamerpower.com/offers/1b/6b16dd6860538.jpg",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $8.99."
+ },
+ {
+  "at": 1796713005,
+  "t": "thewalkingdeadthetelltaledefinitiveseries",
+  "title": "The Walking Dead: The Telltale Definitive Series",
+  "kind": "discount",
+  "store": "Steam",
+  "url": "https://store.steampowered.com/app/1449690/",
+  "price": "160 ₽ вместо 1 600 ₽",
+  "expires": 1797271200,
+  "priority": 85,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/header.jpg?t=1760651835",
+  "text": "Скидка −90%."
+ },
+ {
+  "at": 1796662438,
+  "t": "новыйроликmarathonпосвятилиpveрежимуиpvpбете",
+  "title": "Новый ролик Marathon посвятили PvE-режиму и PvP-бете",
   "kind": "beta",
   "store": null,
-  "url": "https://www.playground.ru/gta_3/news/fanatskij_proekt_beta_iii_vozvraschaet_rannee_videnie_grand_theft_auto_iii-1897073#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "url": "https://www.playground.ru/marathon/news/novyj_rolik_marathon_posvyatili_pve_rezhimu_i_pvp_bete-1897291#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "price": null,
-  "expires": 1796762287,
+  "expires": 1796835173,
   "priority": 70,
-  "image": "https://i.playground.ru/e/PmJUc2dNT63-IIwQfAS4ew.jpeg",
-  "text": "Энтузиасты представили Beta III, масштабную модификацию для Grand Theft Auto III, которая воссоздает атмосферу ранних сборок игры. Проект базируется на открытом движке re3 и объединяет множество архивных наработок, исправлений и контента, который был вырезан или..."
- },
- {
-  "at": 1796575019,
-  "t": "consolemouse",
-  "title": "ConsoleMouse",
-  "kind": "release",
-  "store": "Steam",
-  "url": "https://store.steampowered.com/app/5417970/",
-  "price": "552 ₽",
-  "expires": 1796834148,
-  "priority": 60,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5417970/2e7cd4425b501e47313825fac12d22919d254eed/header.jpg?t=1796571028",
-  "text": "Новинка уже доступна."
- },
- {
-  "at": 1796575080,
-  "t": "боевикдомудороги2отильинайшуллераполучилдатурелиза",
-  "title": "Боевик «Дом у дороги 2» от Ильи Найшуллера получил дату релиза",
-  "kind": "news",
-  "store": null,
-  "url": "https://www.cybersport.ru/tags/movies/boyevik-dom-u-dorogi-2-ot-ili-naishullera-poluchil-datu-reliza",
-  "price": null,
-  "expires": 1796740664,
-  "priority": 55,
-  "image": "https://images.cybersport.ru/images/as-is/plain/c5/c5ceeb66-c321-4d10-a30a-1495eb902f76.jpg",
-  "text": "Компания Amazon раскрыла дату релиза фильма «Дом у дороги 2» (Road House 2). Премьера картины запланирована на 31 марта 2027 года. Постер ленты ..."
+  "image": "https://i.playground.ru/e/B_4V-vb-tyj0Yrmkupgx3Q.jpeg",
+  "text": "Авторы Marathon представили Open Play Week для шутера с элементами выживания. Ролик показывает PvE-режим, PvP-бету, обновлённую локацию Perimeter, оболочку бегуна Bishop и новое оружие."
  }
 ]
