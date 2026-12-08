@@ -1,6 +1,19 @@
 {
  "queue": [
   {
+   "key": "steam-sale-1449690-1797271200",
+   "kind": "discount",
+   "store": "Steam",
+   "title": "The Walking Dead: The Telltale Definitive Series",
+   "text": "Скидка −90%.",
+   "url": "https://store.steampowered.com/app/1449690/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/header.jpg?t=1760651835",
+   "price": "160 ₽ вместо 1 600 ₽",
+   "expires": 1797271200,
+   "priority": 85,
+   "found": 1796690893
+  },
+  {
    "key": "steam-sale-367520-1797271200",
    "kind": "discount",
    "store": "Steam",
@@ -12,6 +25,71 @@
    "expires": 1797271200,
    "priority": 65,
    "found": 1796683878
+  },
+  {
+   "key": "steam-release-5298270",
+   "kind": "release",
+   "store": "Steam",
+   "title": "The Crash",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5298270/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5298270/634d6898bcab241dc56d316862e388e5194b594a/header.jpg?t=1796689607",
+   "price": "150 ₽",
+   "expires": 1796950093,
+   "priority": 60,
+   "found": 1796690893
+  },
+  {
+   "key": "steam-release-3042270",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Alex's Sketchbook World",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/3042270/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3042270/6c12c50240f3fe7dc9fdcc4a9d6083cb96c4a08c/header.jpg?t=1796688058",
+   "price": "550 ₽",
+   "expires": 1796950093,
+   "priority": 60,
+   "found": 1796690893
+  },
+  {
+   "key": "steam-release-3734220",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Guns of Eschaton",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/3734220/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d1506ed1c83ae8b6df13c5ea86f68f6a5ec04b2f/header.jpg?t=1796687988",
+   "price": "2 205 ₽",
+   "expires": 1796950093,
+   "priority": 60,
+   "found": 1796690893
+  },
+  {
+   "key": "steam-release-5514200",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Newborn",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/5514200/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5514200/82fdaa93a6304ece1c5135d05ce19a7617ef4502/header.jpg?t=1796684607",
+   "price": null,
+   "expires": 1796950093,
+   "priority": 60,
+   "found": 1796690893
+  },
+  {
+   "key": "steam-release-4080200",
+   "kind": "release",
+   "store": "Steam",
+   "title": "Once Upon a Swagman",
+   "text": "Новинка уже доступна.",
+   "url": "https://store.steampowered.com/app/4080200/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080200/de3ffc2a2bdf0a258a574945bfc579c20dace865/header.jpg?t=1796684471",
+   "price": "552 ₽",
+   "expires": 1796950093,
+   "priority": 60,
+   "found": 1796690893
   },
   {
    "key": "steam-release-5071950",
@@ -1182,71 +1260,6 @@
    "expires": 1796698164,
    "priority": 60,
    "found": 1796438963
-  },
-  {
-   "key": "steam-release-4357130",
-   "kind": "release",
-   "store": "Steam",
-   "title": "SnatchDeck",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/4357130/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4357130/0aa191fadf7ac4d6deaf81c6576de3a84359d23c/header.jpg?t=1796428830",
-   "price": "93 ₽",
-   "expires": 1796691297,
-   "priority": 60,
-   "found": 1796432096
-  },
-  {
-   "key": "steam-release-5577470",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Nova 2",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5577470/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577470/15c66bd81bc9e204479219124587707d10345381/header.jpg?t=1796428489",
-   "price": null,
-   "expires": 1796691297,
-   "priority": 60,
-   "found": 1796432096
-  },
-  {
-   "key": "steam-release-5513230",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Puzzle Duel: Animal Gem Battle",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5513230/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5513230/495c391258ee533c65eb0ab453f59d01501dc868/header_russian.jpg?t=1796427310",
-   "price": "171 ₽",
-   "expires": 1796691297,
-   "priority": 60,
-   "found": 1796432096
-  },
-  {
-   "key": "steam-release-2889940",
-   "kind": "release",
-   "store": "Steam",
-   "title": "Enforcers Revolt",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/2889940/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2889940/390e5a4091d3acc1ed5e9f92feefc2ca4ad4029b/header.jpg?t=1796426874",
-   "price": "245 ₽",
-   "expires": 1796691297,
-   "priority": 60,
-   "found": 1796432096
-  },
-  {
-   "key": "steam-release-5469630",
-   "kind": "release",
-   "store": "Steam",
-   "title": "ASCII Realms",
-   "text": "Новинка уже доступна.",
-   "url": "https://store.steampowered.com/app/5469630/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469630/405e598466bdb87cd6e98c781681b8d9d442f04f/header.jpg?t=1796423309",
-   "price": null,
-   "expires": 1796691297,
-   "priority": 60,
-   "found": 1796432096
   },
   {
    "key": "rss-https://www.playground.ru/stalker_2/news/sostoyalsya_reliz_polnoj_russkoj_ozvuchki_dlya_s_t_a_l_k_e_r_2_heart_of_chornobyl_ot_studii_voice_of_folk-1897328#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -2586,19 +2599,6 @@
    "expires": 1796807888,
    "priority": 48,
    "found": 1796635080
-  },
-  {
-   "key": "rss-https://www.igromania.ru/news/170476/razrabotchiki-fortnite-pokazali-trejler-rezhima-s-vidom-ot-pervogo-litsa/",
-   "kind": "news",
-   "store": null,
-   "title": "Разработчики Fortnite показали трейлер режима с видом от первого лица",
-   "text": "Разработчики Fortnite показали новый короткий трейлер, который посвящён режиму с видом от первого лица. Он стал одним из основных нововведений Fortnite «Бесконечность».",
-   "url": "https://www.igromania.ru/news/170476/razrabotchiki-fortnite-pokazali-trejler-rezhima-s-vidom-ot-pervogo-litsa/",
-   "image": "https://newcdn.igromania.ru//r/74e0fc15103bccd624ed699aee87de7d/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/7/d27832fe-0412-44b0-af26-3786601994d0.jpeg",
-   "price": null,
-   "expires": 1796800214,
-   "priority": 48,
-   "found": 1796627412
   }
  ],
  "posted": {
