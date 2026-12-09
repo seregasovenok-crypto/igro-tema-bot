@@ -1,41 +1,41 @@
 [
  {
-  "at": 1796669649,
-  "t": "zi",
-  "title": "Zi",
-  "kind": "free",
-  "store": "Epic Games",
-  "url": "https://www.gamerpower.com/open/zi-epic-games-giveaway",
-  "price": "Бесплатно",
-  "expires": 1797292740,
-  "priority": 92,
-  "image": "https://www.gamerpower.com/offers/1b/6b16def33d391.jpg",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $8.99."
- },
- {
-  "at": 1796720050,
-  "t": "hollowknight",
-  "title": "Hollow Knight",
+  "at": 1796762578,
+  "t": "teardown",
+  "title": "Teardown",
   "kind": "discount",
   "store": "Steam",
-  "url": "https://store.steampowered.com/app/367520/",
-  "price": "275 ₽ вместо 550 ₽",
-  "expires": 1797271200,
+  "url": "https://store.steampowered.com/app/1167630/",
+  "price": "699 ₽ вместо 1 399 ₽",
+  "expires": 1797512400,
   "priority": 65,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/c96bb0c8ede0afc0c350f61c5dacf45720cf438a/header_alt_assets_8.jpg?t=1796734511",
   "text": "Скидка −50%."
  },
  {
-  "at": 1796669709,
-  "t": "ролеваяиграstarfinderafterlightвыйдетвраннемдоступе21январяв",
-  "title": "Ролевая игра Starfinder: Afterlight выйдет в раннем доступе 21 января — вышел новый трейлер",
+  "at": 1796805769,
+  "t": "анонсировалираннийдоступстелсэкшенаorbitalcode2044",
+  "title": "Анонсировали ранний доступ стелс-экшена Orbital Code: 2044",
   "kind": "beta",
   "store": null,
-  "url": "https://www.igromania.ru/news/170496/rolevaya-igra-starfinder-afterlight-vyijdet-v-rannem-dostupe-21-yanvarya-vyishel-novyij-trejler/",
+  "url": "https://www.playground.ru/orbital_code_2044/news/anonsirovali_rannij_dostup_stels_ekshena_orbital_code_2044-1897796#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "price": null,
-  "expires": 1796842443,
+  "expires": 1796978504,
   "priority": 70,
-  "image": "https://newcdn.igromania.ru//r/4d07c2ee0f346170799664426352c462/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/7/b6cd8f9e-1e75-48a6-b074-3700e4c456cd.jpg",
-  "text": "Создатели Starfinder: Afterlight представили новый стильный трейлер с фрагментами геймплея и объявили, что ролевая игра выйдет в раннем доступе 21 января 2027 года."
+  "image": "https://i.playground.ru/e/v93DVhgKCTVnrxiEU8U1Aw.jpeg",
+  "text": "Студия Megatrip Games представила окно выхода в ранний доступ научно-фантастического VR-стелс-экшена Orbital Code: 2044. Игрокам предстоит стать секретным агентом и сорвать планы корпорации, стремящейся захватить контроль над Нью-Йорком."
+ },
+ {
+  "at": 1796762638,
+  "t": "squeegeewindowcleaningsimulator",
+  "title": "SqueeGee: Window Cleaning Simulator",
+  "kind": "release",
+  "store": "Steam",
+  "url": "https://store.steampowered.com/app/5424560/",
+  "price": "170 ₽",
+  "expires": 1797021771,
+  "priority": 60,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/a74d5a3b993ada45038903c7d0dc2b4e85802819/header.jpg?t=1796758996",
+  "text": "Новинка уже доступна."
  }
 ]
