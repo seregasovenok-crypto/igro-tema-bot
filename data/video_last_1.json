@@ -1,41 +1,41 @@
 [
  {
-  "at": 1796805708,
-  "t": "theoutlasttrials",
-  "title": "The Outlast Trials",
+  "at": 1796919043,
+  "t": "wonderingheart",
+  "title": "Wondering Heart",
+  "kind": "free",
+  "store": "Epic Games",
+  "url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway",
+  "price": "Бесплатно",
+  "expires": 1799539140,
+  "priority": 92,
+  "image": "https://www.gamerpower.com/offers/1b/6b1a056d75138.jpg",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $4.99."
+ },
+ {
+  "at": 1796919165,
+  "t": "nomanssky",
+  "title": "No Man's Sky",
   "kind": "discount",
   "store": "Steam",
-  "url": "https://store.steampowered.com/app/1304930/",
-  "price": "390 ₽ вместо 1 300 ₽",
-  "expires": 1797530400,
-  "priority": 75,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/5db73c4b8d5c7095b112804e20ed08bfb070adfd/header_alt_assets_5.jpg?t=1796657607",
-  "text": "Скидка −70%."
+  "url": "https://store.steampowered.com/app/275850/",
+  "price": "760 ₽ вместо 1 900 ₽",
+  "expires": 1797444000,
+  "priority": 70,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/84d0df065c36eb8ded7bdf0d8fccd19d43b6c005/header.jpg?t=1795617043",
+  "text": "Скидка −60%."
  },
  {
-  "at": 1796749100,
-  "t": "starfinderafterlightобреладатузапускавраннемдоступе21января",
-  "title": "Starfinder: Afterlight обрела дату запуска в раннем доступе — 21 января",
+  "at": 1796919104,
+  "t": "midnighthordeперевернётформулуbulletheavenспомощьюготическог",
+  "title": "Midnight Horde перевернёт формулу bullet heaven с помощью готического паркура - ранний доступ стартует 15 февраля",
   "kind": "beta",
   "store": null,
-  "url": "https://stopgame.ru/newsdata/73800/starfinder_afterlight_obrela_datu_zapuska_v_rannem_dostupe_21_yanvarya",
+  "url": "https://www.playground.ru/midnight_horde/news/midnight_horde_perevernyot_formulu_bullet_heaven_s_pomoschyu_goticheskogo_parkura_rannij_dostup_startuet_15_fevralya-1898218#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "price": null,
-  "expires": 1796921830,
+  "expires": 1797091837,
   "priority": 70,
-  "image": "https://images.stopgame.ru/news/2026/12/08/7S2BaI2F.jpg",
-  "text": "Независимая испанская студия Epictellers Entertainment определилась с датой запуска ранней версии Starfinder: Afterlight. Как следует из свежего трейлера, первая в истории CRPG по франшизе Starfinder стартует уже 21 января.… […]"
- },
- {
-  "at": 1796749161,
-  "t": "mochicats",
-  "title": "Mochi Cats",
-  "kind": "release",
-  "store": "Steam",
-  "url": "https://store.steampowered.com/app/5445180/",
-  "price": "165 ₽",
-  "expires": 1797008228,
-  "priority": 60,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445180/7b1d5fb868dbbdcaaff74769ae3fc3417eb45e70/header.jpg?t=1796747356",
-  "text": "Новинка уже доступна."
+  "image": "https://i.playground.ru/e/8BF_89w21uay17kFUmd18Q.jpeg",
+  "text": "Разработчик-одиночка Пер Форнандер и студия Carry Castle объявили дату выхода Midnight Horde в раннем доступе. Готический roguelite-экшен появится в Steam 15 февраля 2027 года и предложит необычный взгляд на жанр bullet heaven, сделав свободное перемещение..."
  }
 ]
