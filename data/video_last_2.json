@@ -1,41 +1,41 @@
 [
  {
-  "key": "gp-3877",
+  "key": "gp-1482",
   "kind": "free",
-  "store": "Epic Games",
-  "title": "PInlody Midnight Gold",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $4.99.",
-  "url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway",
-  "image": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg",
+  "store": "itch.io",
+  "title": "Will Glow the Wisp (itchio)",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $2.99.",
+  "url": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio",
+  "image": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
   "price": "Бесплатно",
-  "expires": 1799539140,
+  "expires": 1799193599,
   "priority": 92,
-  "found": 1796919031
+  "found": 1797044305
  },
  {
-  "key": "rss-https://www.playground.ru/cat_cafe_manager_2_big_city_bliss/news/startoval_rannij_dostup_cat_cafe_manager_2_big_city_bliss-1898161#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "key": "steam-sale-261550-1797526800",
+  "kind": "discount",
+  "store": "Steam",
+  "title": "Mount & Blade II: Bannerlord",
+  "text": "Скидка −60%.",
+  "url": "https://store.steampowered.com/app/261550/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg?t=1764252300",
+  "price": "1 119 ₽ вместо 2 799 ₽",
+  "expires": 1797526800,
+  "priority": 70,
+  "found": 1796978786
+ },
+ {
+  "key": "rss-https://www.goha.ru/otkryta-zapis-na-zakrytoe-beta-testirovanie-kooperativnogo-shutera-back-4-blood-2-lMo3ow",
   "kind": "beta",
   "store": null,
-  "title": "Стартовал ранний доступ Cat Cafe Manager 2: Big City Bliss",
-  "text": "Студия Roost Games представила запуск раннего доступа приключенческой игры об управлении кафе Cat Cafe Manager 2: Big City Bliss. Ролик показывает строительство кошачьего кафе, спасение бездомных животных, исследование города и помощь его жителям.",
-  "url": "https://www.playground.ru/cat_cafe_manager_2_big_city_bliss/news/startoval_rannij_dostup_cat_cafe_manager_2_big_city_bliss-1898161#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "image": "https://i.playground.ru/e/ZoRv8pu0DjhRSSfZbaEDzA.webp",
+  "title": "Открыта запись на закрытое бета-тестирование кооперативного шутера Back 4 Blood 2",
+  "text": "Студия Turtle Rock Studios открыла регистрацию на закрытое бета-тестирование кооперативного шутера Back 4 Blood 2, анонсированного на церемонии The Game Awards 2026 перед мировым релизом 27 мая 2027 года. Читать дальше →",
+  "url": "https://www.goha.ru/otkryta-zapis-na-zakrytoe-beta-testirovanie-kooperativnogo-shutera-back-4-blood-2-lMo3ow",
+  "image": "https://images.goha.ru/E:Bh/ES/bAOpBcjX04.jpg",
   "price": null,
-  "expires": 1797091837,
+  "expires": 1797217133,
   "priority": 70,
-  "found": 1796919031
- },
- {
-  "at": 1796919228,
-  "t": "sgsvietnamwar",
-  "title": "SGS Vietnam War",
-  "kind": "release",
-  "store": "Steam",
-  "url": "https://store.steampowered.com/app/4277960/",
-  "price": "960 ₽",
-  "expires": 1797178232,
-  "priority": 60,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4277960/b03eb027d538c2ec0c1159b2062a7d7a31c87707/header.jpg?t=1796916726",
-  "text": "Новинка уже доступна."
+  "found": 1797044305
  }
 ]
