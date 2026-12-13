@@ -1,41 +1,41 @@
 [
  {
-  "at": 1796978793,
-  "t": "hornmobile",
-  "title": "Horn (Mobile)",
+  "key": "gp-3878",
   "kind": "free",
   "store": null,
-  "url": "https://www.gamerpower.com/open/horn-mobile-giveaway",
+  "title": "TTPK (Stove)",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $2.99.",
+  "url": "https://www.gamerpower.com/open/ttpk-stove-giveaway",
+  "image": "https://www.gamerpower.com/offers/1b/6b1a0b99b867e.jpg",
   "price": "Бесплатно",
-  "expires": 1797551940,
+  "expires": 1797983940,
   "priority": 92,
-  "image": "https://www.gamerpower.com/offers/1b/6b1ad107b29d4.jpg",
-  "text": "Раздают бесплатно, игра остаётся навсегда."
+  "found": 1796919031
  },
  {
-  "at": 1796978854,
-  "t": "astroneer",
-  "title": "ASTRONEER",
+  "key": "steam-sale-252490-1797530400",
   "kind": "discount",
   "store": "Steam",
-  "url": "https://store.steampowered.com/app/361420/",
-  "price": "110 ₽ вместо 1 100 ₽",
+  "title": "Rust",
+  "text": "Скидка −50%.",
+  "url": "https://store.steampowered.com/app/252490/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
+  "price": "849 ₽ вместо 1 699 ₽",
   "expires": 1797530400,
-  "priority": 85,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
-  "text": "Скидка −90%."
+  "priority": 65,
+  "found": 1796978786
  },
  {
-  "at": 1796978914,
-  "t": "зомбивыживачnakwonlastparadiseполучилновыйтрейлербетастартуе",
-  "title": "Зомби-выживач Nakwon: Last Paradise получил новый трейлер — бета стартует 10 марта",
+  "at": 1797102546,
+  "t": "создателиatomicheartthecubeприглашаютнаплейтестзаписьужеоткр",
+  "title": "Создатели Atomic Heart: The Cube﻿ приглашают на плейтест — запись уже открыта, но попадут не все",
   "kind": "beta",
   "store": null,
-  "url": "https://www.igromania.ru/news/170633/zombi-vyizhivach-nakwon-last-paradise-poluchil-novyij-trejler-beta-startuet-10-marta/",
+  "url": "https://www.igromania.ru/news/170655/sozdateli-atomic-heart-the-cube-priglashayut-na-plejtest-zapis-uzhe-otkryita-no-popadut-ne-vse/",
   "price": null,
-  "expires": 1797151588,
+  "expires": 1797275255,
   "priority": 70,
-  "image": "https://newcdn.igromania.ru//r/6a406b682ac62ad0e5c5fa047d576e2c/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/11/be882b11-9856-48f9-9f64-2a468560b333.jpeg",
-  "text": "Разработчики зомби-выживалки с элементами экшен-шутера Nakwon: Last Paradise показали новый трейлер на The Game Awards 2026. Бета-тест игры стартует 10 марта."
+  "image": "https://newcdn.igromania.ru//r/dc1ea99993b65705a5618aecfe59d42b/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/12/00e6aea5-350a-42af-9f56-88a6ecab0004.jpg",
+  "text": "Mundfish открыла запись на предстоящее игровое тестирование Atomic Heart: The Cube. Подать заявку можно по ссылке, но количество мест ограничено."
  }
 ]
