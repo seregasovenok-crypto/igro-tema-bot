@@ -1,41 +1,41 @@
 [
  {
-  "key": "gp-3878",
-  "kind": "free",
-  "store": null,
-  "title": "TTPK (Stove)",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $2.99.",
-  "url": "https://www.gamerpower.com/open/ttpk-stove-giveaway",
-  "image": "https://www.gamerpower.com/offers/1b/6b1a0b99b867e.jpg",
-  "price": "Бесплатно",
-  "expires": 1797983940,
-  "priority": 92,
-  "found": 1796919031
- },
- {
-  "key": "steam-sale-252490-1797530400",
+  "key": "steam-sale-1297900-1797530400",
   "kind": "discount",
   "store": "Steam",
-  "title": "Rust",
-  "text": "Скидка −50%.",
-  "url": "https://store.steampowered.com/app/252490/",
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
-  "price": "849 ₽ вместо 1 699 ₽",
+  "title": "Gothic 1 Remake",
+  "text": "Скидка −40%.",
+  "url": "https://store.steampowered.com/app/1297900/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1297900/6bc8c205a107e552f14631524f25cdf88743515a/header.jpg?t=1787564876",
+  "price": "1 619 ₽ вместо 2 699 ₽",
   "expires": 1797530400,
-  "priority": 65,
+  "priority": 60,
   "found": 1796978786
  },
  {
-  "at": 1797102546,
-  "t": "создателиatomicheartthecubeприглашаютнаплейтестзаписьужеоткр",
-  "title": "Создатели Atomic Heart: The Cube﻿ приглашают на плейтест — запись уже открыта, но попадут не все",
+  "key": "rss-https://www.igromania.ru/news/170649/path-of-exile-2-pokinula-rannij-dostup-i-stala-besplatnoj-pokazav-vtoroj-luchshij-pik-onlajna-v-steam/",
   "kind": "beta",
   "store": null,
-  "url": "https://www.igromania.ru/news/170655/sozdateli-atomic-heart-the-cube-priglashayut-na-plejtest-zapis-uzhe-otkryita-no-popadut-ne-vse/",
+  "title": "Path of Exile 2 покинула ранний доступ и стала бесплатной, показав второй лучший пик онлайна в Steam",
+  "text": "Студия Grinding Gear Games выпустила Path of Exile 2 из раннего доступа и сделала бесплатной для игры на PC, PlayStation 5 и Xbox Series. Версия 1.",
+  "url": "https://www.igromania.ru/news/170649/path-of-exile-2-pokinula-rannij-dostup-i-stala-besplatnoj-pokazav-vtoroj-luchshij-pik-onlajna-v-steam/",
+  "image": "https://newcdn.igromania.ru//r/22d624f65e4ad60efa33f2f5165fc732/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/12/812655aa-edf3-43ac-bcfd-394bd4b04020.jpg",
   "price": null,
   "expires": 1797275255,
   "priority": 70,
-  "image": "https://newcdn.igromania.ru//r/dc1ea99993b65705a5618aecfe59d42b/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/12/00e6aea5-350a-42af-9f56-88a6ecab0004.jpg",
-  "text": "Mundfish открыла запись на предстоящее игровое тестирование Atomic Heart: The Cube. Подать заявку можно по ссылке, но количество мест ограничено."
+  "found": 1797102453
+ },
+ {
+  "key": "steam-release-5607470",
+  "kind": "release",
+  "store": "Steam",
+  "title": "My Summer, Your Silence",
+  "text": "Новинка уже доступна.",
+  "url": "https://store.steampowered.com/app/5607470/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607470/6d45f307e1139846665578fa5632cfa123a7f8d8/header.jpg?t=1797206841",
+  "price": "195 ₽",
+  "expires": 1797470987,
+  "priority": 60,
+  "found": 1797211786
  }
 ]

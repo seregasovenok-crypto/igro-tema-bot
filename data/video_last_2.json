@@ -1,41 +1,41 @@
 [
  {
-  "key": "gp-3879",
-  "kind": "free",
-  "store": "Epic Games",
-  "title": "Skull and Bones Deluxe Edition",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $39.99.",
-  "url": "https://www.gamerpower.com/open/skull-and-bones-deluxe-edition-epic-games-giveaway",
-  "image": "https://www.gamerpower.com/offers/1b/6b1acda17369a.jpg",
-  "price": "Бесплатно",
-  "expires": 1797551940,
-  "priority": 92,
-  "found": 1796919031
- },
- {
-  "key": "steam-sale-1888160-1797530400",
+  "key": "steam-sale-3241660-1797530400",
   "kind": "discount",
   "store": "Steam",
-  "title": "ARMORED CORE™ VI FIRES OF RUBICON™",
-  "text": "Скидка −50%.",
-  "url": "https://store.steampowered.com/app/1888160/",
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
-  "price": "1 799 ₽ вместо 3 599 ₽",
+  "title": "R.E.P.O.",
+  "text": "Скидка −35%.",
+  "url": "https://store.steampowered.com/app/3241660/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897",
+  "price": "275 ₽ вместо 424 ₽",
   "expires": 1797530400,
-  "priority": 65,
-  "found": 1796978786
+  "priority": 57,
+  "found": 1797044305
  },
  {
-  "key": "rss-https://www.igromania.ru/news/170653/pokazali-rasshirennyij-gejmplej-until-dawn-2-so-zvyozdami-baldurs-gate-3-i-ochen-strannyie-dela/",
+  "key": "rss-https://www.goha.ru/simulyator-kolonializma-salt-and-soil-vyjdet-v-rannem-dostupe-steam-14-dekabrya-dJ0pz7",
   "kind": "beta",
   "store": null,
-  "title": "Показали расширенный геймплей Until Dawn 2 со звёздами Baldurʼs Gate 3 и «Очень странные дела»",
-  "text": "Создатели хоррора Until Dawn 2 провели презентацию, где показали сам игровой процесс и пообщались с актёрами.",
-  "url": "https://www.igromania.ru/news/170653/pokazali-rasshirennyij-gejmplej-until-dawn-2-so-zvyozdami-baldurs-gate-3-i-ochen-strannyie-dela/",
-  "image": "https://newcdn.igromania.ru//r/83c2d4b0d353e0ef6b34e9adf86be1c2/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/12/3ceebf94-b605-42d4-8143-8d5b30e26036.jpg",
+  "title": "Симулятор колониализма Salt and Soil выйдет в раннем доступе Steam 14 декабря",
+  "text": "14 декабря 2026 года состоится выход в ранний доступ Steam игры Salt and Soil — ее создатель сообщил, что проверка сборки на площадке Valve, тянувшаяся с 9 ноября 2026 года, наконец успешно завершилась. Читать дальше →",
+  "url": "https://www.goha.ru/simulyator-kolonializma-salt-and-soil-vyjdet-v-rannem-dostupe-steam-14-dekabrya-dJ0pz7",
+  "image": "https://images.goha.ru/E:C7/QU/IMzIyeshh6.jpg",
   "price": null,
-  "expires": 1797275255,
+  "expires": 1797275283,
   "priority": 70,
   "found": 1797102453
+ },
+ {
+  "key": "steam-release-3633500",
+  "kind": "release",
+  "store": "Steam",
+  "title": "Mystic Cleaver",
+  "text": "Новинка уже доступна.",
+  "url": "https://store.steampowered.com/app/3633500/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3633500/58e91929d739eb2830d65b7701c8c94b1a7d22af/header.jpg?t=1797206412",
+  "price": "84 ₽",
+  "expires": 1797470987,
+  "priority": 60,
+  "found": 1797211786
  }
 ]
