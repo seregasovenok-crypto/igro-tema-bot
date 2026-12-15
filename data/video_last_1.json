@@ -1,41 +1,41 @@
 [
  {
-  "key": "steam-sale-1297900-1797530400",
+  "at": 1797266310,
+  "t": "letterquestgrimmsjourneyremasteredsteamkey",
+  "title": "Letter Quest: Grimm's Journey Remastered Steam Key",
+  "kind": "free",
+  "store": "Steam",
+  "url": "https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway",
+  "price": "Бесплатно",
+  "expires": 1797379140,
+  "priority": 92,
+  "image": "https://www.gamerpower.com/offers/1b/6aeb27dbc0e38.jpg",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $6.99."
+ },
+ {
+  "key": "steam-sale-2288340-1797530400",
   "kind": "discount",
   "store": "Steam",
-  "title": "Gothic 1 Remake",
-  "text": "Скидка −40%.",
-  "url": "https://store.steampowered.com/app/1297900/",
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1297900/6bc8c205a107e552f14631524f25cdf88743515a/header.jpg?t=1787564876",
-  "price": "1 619 ₽ вместо 2 699 ₽",
+  "title": "ACE COMBAT 8: WINGS OF THEVE",
+  "text": "Скидка −30%.",
+  "url": "https://store.steampowered.com/app/2288340/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg?t=1796699261",
+  "price": "3 499 ₽ вместо 4 999 ₽",
   "expires": 1797530400,
-  "priority": 60,
+  "priority": 55,
   "found": 1796978786
  },
  {
-  "key": "rss-https://www.igromania.ru/news/170649/path-of-exile-2-pokinula-rannij-dostup-i-stala-besplatnoj-pokazav-vtoroj-luchshij-pik-onlajna-v-steam/",
+  "at": 1797266370,
+  "t": "ввойнумировсибирьможнобесплатнопоигратьвsteamстартовалплейте",
+  "title": "В «Войну Миров: Сибирь» можно бесплатно поиграть в Steam — стартовал плейтест",
   "kind": "beta",
   "store": null,
-  "title": "Path of Exile 2 покинула ранний доступ и стала бесплатной, показав второй лучший пик онлайна в Steam",
-  "text": "Студия Grinding Gear Games выпустила Path of Exile 2 из раннего доступа и сделала бесплатной для игры на PC, PlayStation 5 и Xbox Series. Версия 1.",
-  "url": "https://www.igromania.ru/news/170649/path-of-exile-2-pokinula-rannij-dostup-i-stala-besplatnoj-pokazav-vtoroj-luchshij-pik-onlajna-v-steam/",
-  "image": "https://newcdn.igromania.ru//r/22d624f65e4ad60efa33f2f5165fc732/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/12/812655aa-edf3-43ac-bcfd-394bd4b04020.jpg",
+  "url": "https://www.cybersport.ru/tags/games/v-voinu-mirov-sibir-mozhno-besplatno-poigrat-v-steam-startoval-pleitest",
   "price": null,
-  "expires": 1797275255,
+  "expires": 1797439109,
   "priority": 70,
-  "found": 1797102453
- },
- {
-  "key": "steam-release-5607470",
-  "kind": "release",
-  "store": "Steam",
-  "title": "My Summer, Your Silence",
-  "text": "Новинка уже доступна.",
-  "url": "https://store.steampowered.com/app/5607470/",
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607470/6d45f307e1139846665578fa5632cfa123a7f8d8/header.jpg?t=1797206841",
-  "price": "195 ₽",
-  "expires": 1797470987,
-  "priority": 60,
-  "found": 1797211786
+  "image": "https://images.cybersport.ru/images/as-is/plain/a4/a47a43ff-86f1-4791-808f-e27f70a786a5.jpg",
+  "text": "Студия «МГЛА» запустила в Steam открытый плейтест экшена «Война Миров: Сибирь». До 31 января геймеры могут опробовать непродолжительный экшен-эп..."
  }
 ]
