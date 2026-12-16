@@ -1,41 +1,41 @@
 [
  {
-  "key": "steam-sale-3156770-1797469200",
+  "key": "gp-3886",
+  "kind": "free",
+  "store": "Epic Games",
+  "title": "Bunnyhop",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $4.99.",
+  "url": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
+  "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
+  "price": "Бесплатно",
+  "expires": 1798761540,
+  "priority": 92,
+  "found": 1797341758
+ },
+ {
+  "at": 1797403981,
+  "t": "remnantii",
+  "title": "REMNANT II®",
   "kind": "discount",
   "store": "Steam",
-  "title": "Witchfire",
-  "text": "Скидка −30%.",
-  "url": "https://store.steampowered.com/app/3156770/",
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg?t=1796952743",
-  "price": "1 189 ₽ вместо 1 699 ₽",
-  "expires": 1797469200,
-  "priority": 55,
-  "found": 1796978786
+  "url": "https://store.steampowered.com/app/1282100/",
+  "price": "286 ₽ вместо 2 869 ₽",
+  "expires": 1797530400,
+  "priority": 85,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/header.jpg?t=1764659459",
+  "text": "Скидка −90%."
  },
  {
-  "key": "steam-release-4965110",
-  "kind": "release",
-  "store": "Steam",
-  "title": "plynth",
-  "text": "Новинка уже доступна.",
-  "url": "https://store.steampowered.com/app/4965110/",
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4965110/50279b78bb18647a80a03e0443c704f29e561dad/header.jpg?t=1797265547",
-  "price": "945 ₽",
-  "expires": 1797525479,
-  "priority": 60,
-  "found": 1797266279
- },
- {
-  "key": "rss-https://stopgame.ru/newsdata/73825/sostoyalsya_reliz_detektivnoy_rpg_silver_palace",
-  "kind": "news",
+  "at": 1797404041,
+  "t": "продажислэшераconcubineвраннемдоступедостигли50тысячкопий",
+  "title": "Продажи слэшера Concubine в раннем доступе достигли 50 тысяч копий",
+  "kind": "beta",
   "store": null,
-  "title": "Состоялся релиз детективной RPG Silver Palace",
-  "text": "Путь к стимпанк-мегаполису Сильверния наконец свободен — детективная экшен-RPG Silver Palace уже доступна. В ней игроки примерят на себя роль умелого сыщика, расследующего дела в мире, который создан под вдохновением от викторианской эпохи.… […]",
-  "url": "https://stopgame.ru/newsdata/73825/sostoyalsya_reliz_detektivnoy_rpg_silver_palace",
-  "image": "https://images.stopgame.ru/news/2026/12/14/eI8QpfM.jpg",
+  "url": "https://www.playground.ru/concubine/news/prodazhi_sleshera_concubine_v_rannem_dostupe_dostigli_50_tysyach_kopij-1899930#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "price": null,
-  "expires": 1797439080,
-  "priority": 55,
-  "found": 1797266279
+  "expires": 1797576716,
+  "priority": 70,
+  "image": "https://i.playground.ru/e/9m0Slc05JiSu0UnqJwQNcw.jpeg",
+  "text": "Независимая студия Upgrade Entertainment объявила в официальном аккаунте в соцсетях, что темный фэнтезийный ARPG-слэшер Concubine в раннем доступе достиг 50000 игроков. Одновременно были раскрыты другие показатели: 96000 добавлений в список желаемого Steam и 14000 подписчиков..."
  }
 ]

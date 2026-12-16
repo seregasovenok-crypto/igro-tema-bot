@@ -1,41 +1,41 @@
 [
  {
-  "at": 1797266310,
-  "t": "letterquestgrimmsjourneyremasteredsteamkey",
-  "title": "Letter Quest: Grimm's Journey Remastered Steam Key",
+  "at": 1797403920,
+  "t": "courierofthedead",
+  "title": "Courier of the Dead",
   "kind": "free",
-  "store": "Steam",
-  "url": "https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway",
+  "store": "Epic Games",
+  "url": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway",
   "price": "Бесплатно",
-  "expires": 1797379140,
+  "expires": 1799020740,
   "priority": 92,
-  "image": "https://www.gamerpower.com/offers/1b/6aeb27dbc0e38.jpg",
+  "image": "https://www.gamerpower.com/offers/1b/6b21cfbee416f.jpg",
   "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $6.99."
  },
  {
-  "key": "steam-sale-2288340-1797530400",
+  "at": 1797341830,
+  "t": "icarus",
+  "title": "ICARUS",
   "kind": "discount",
   "store": "Steam",
-  "title": "ACE COMBAT 8: WINGS OF THEVE",
-  "text": "Скидка −30%.",
-  "url": "https://store.steampowered.com/app/2288340/",
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg?t=1796699261",
-  "price": "3 499 ₽ вместо 4 999 ₽",
+  "url": "https://store.steampowered.com/app/1149460/",
+  "price": "140 ₽ вместо 1 400 ₽",
   "expires": 1797530400,
-  "priority": 55,
-  "found": 1796978786
+  "priority": 85,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
+  "text": "Скидка −90%."
  },
  {
-  "at": 1797266370,
-  "t": "ввойнумировсибирьможнобесплатнопоигратьвsteamстартовалплейте",
-  "title": "В «Войну Миров: Сибирь» можно бесплатно поиграть в Steam — стартовал плейтест",
+  "at": 1797341892,
+  "t": "arkthesurvivalofthefittestотsnailgamesполучитвторойплейтест1",
+  "title": "ARK: The Survival of the Fittest от Snail Games получит второй плейтест 17-29 декабря",
   "kind": "beta",
   "store": null,
-  "url": "https://www.cybersport.ru/tags/games/v-voinu-mirov-sibir-mozhno-besplatno-poigrat-v-steam-startoval-pleitest",
+  "url": "https://www.playground.ru/ark_survival_of_the_fittest/news/ark_the_survival_of_the_fittest_ot_snail_games_poluchit_vtoroj_plejtest_17_29_dekabrya-1899766#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "price": null,
-  "expires": 1797439109,
+  "expires": 1797514564,
   "priority": 70,
-  "image": "https://images.cybersport.ru/images/as-is/plain/a4/a47a43ff-86f1-4791-808f-e27f70a786a5.jpg",
-  "text": "Студия «МГЛА» запустила в Steam открытый плейтест экшена «Война Миров: Сибирь». До 31 января геймеры могут опробовать непродолжительный экшен-эп..."
+  "image": "https://i.playground.ru/e/CLFDlyGfal7j4oQhnCkAMA.png",
+  "text": "Studio Siren проведёт второй плейтест ARK: The Survival of the Fittest - мультиплеерной extraction-королевской битвы во вселенной ARK. Тест пройдёт с 17 по 29 декабря."
  }
 ]
