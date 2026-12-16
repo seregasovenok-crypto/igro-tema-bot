@@ -1,41 +1,41 @@
 [
  {
-  "key": "gp-3886",
-  "kind": "free",
-  "store": "Epic Games",
-  "title": "Bunnyhop",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $4.99.",
-  "url": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
-  "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
-  "price": "Бесплатно",
-  "expires": 1798761540,
-  "priority": 92,
-  "found": 1797341758
- },
- {
-  "at": 1797403981,
-  "t": "remnantii",
-  "title": "REMNANT II®",
-  "kind": "discount",
-  "store": "Steam",
-  "url": "https://store.steampowered.com/app/1282100/",
-  "price": "286 ₽ вместо 2 869 ₽",
-  "expires": 1797530400,
-  "priority": 85,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/header.jpg?t=1764659459",
-  "text": "Скидка −90%."
- },
- {
-  "at": 1797404041,
-  "t": "продажислэшераconcubineвраннемдоступедостигли50тысячкопий",
-  "title": "Продажи слэшера Concubine в раннем доступе достигли 50 тысяч копий",
+  "key": "rss-https://www.goha.ru/startovalo-beta-testirovanie-dvizhka-unity-7-dN0pwq",
   "kind": "beta",
   "store": null,
-  "url": "https://www.playground.ru/concubine/news/prodazhi_sleshera_concubine_v_rannem_dostupe_dostigli_50_tysyach_kopij-1899930#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title": "Стартовало бета-тестирование движка Unity 7",
+  "text": "Unity Technologies открыла публичную бета-версию (Preview) платформы Unity 7 (ветка 7000.0) в преддверии полноценного релиза в начале 2027 года — спустя считанные дни после выхода мостовой сборки Unity 6.7 LTS. Читать дальше →",
+  "url": "https://www.goha.ru/startovalo-beta-testirovanie-dvizhka-unity-7-dN0pwq",
+  "image": "https://images.goha.ru/E:MZ/9L/QWv4Cnb7mF.jpg",
   "price": null,
-  "expires": 1797576716,
+  "expires": 1797618804,
   "priority": 70,
-  "image": "https://i.playground.ru/e/9m0Slc05JiSu0UnqJwQNcw.jpeg",
-  "text": "Независимая студия Upgrade Entertainment объявила в официальном аккаунте в соцсетях, что темный фэнтезийный ARPG-слэшер Concubine в раннем доступе достиг 50000 игроков. Одновременно были раскрыты другие показатели: 96000 добавлений в список желаемого Steam и 14000 подписчиков..."
+  "found": 1797445973
+ },
+ {
+  "at": 1797446127,
+  "t": "swordfingerr",
+  "title": "Sword Finger R",
+  "kind": "release",
+  "store": "Steam",
+  "url": "https://store.steampowered.com/app/5538800/",
+  "price": null,
+  "expires": 1797705173,
+  "priority": 60,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538800/04ed707acc7113c591aed2ad96a2c1a0a52d3913/header.jpg?t=1797445051",
+  "text": "Новинка уже доступна."
+ },
+ {
+  "key": "rss-https://stopgame.ru/newsdata/73922/u_squadron_42_poyavilas_tochnaya_data_reliza_30_iyunya_2027_go",
+  "kind": "news",
+  "store": null,
+  "title": "У Squadron 42 появилась точная дата релиза — 30 июня 2027-го",
+  "text": "Долгострой всё же доберётся до релиза! Сегодня коллектив Cloud Imperium Games при поддержке издателя Roberts Space Industries объявил точную дату выхода Squadron 42 — одиночный сюжетно-ориентированный спин-офф Star Citizen стартует … […]",
+  "url": "https://stopgame.ru/newsdata/73922/u_squadron_42_poyavilas_tochnaya_data_reliza_30_iyunya_2027_go",
+  "image": "https://images.stopgame.ru/news/2026/12/16/lOOr0BS.jpg",
+  "price": null,
+  "expires": 1797618775,
+  "priority": 55,
+  "found": 1797445973
  }
 ]
