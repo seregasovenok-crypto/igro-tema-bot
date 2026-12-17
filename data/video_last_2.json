@@ -1,41 +1,41 @@
 [
  {
-  "key": "rss-https://www.goha.ru/startovalo-beta-testirovanie-dvizhka-unity-7-dN0pwq",
+  "key": "rss-https://www.goha.ru/vojna-mirov-sibir-v-steam-nachalsya-otkrytyj-plejtest-lEDBmD",
   "kind": "beta",
   "store": null,
-  "title": "Стартовало бета-тестирование движка Unity 7",
-  "text": "Unity Technologies открыла публичную бета-версию (Preview) платформы Unity 7 (ветка 7000.0) в преддверии полноценного релиза в начале 2027 года — спустя считанные дни после выхода мостовой сборки Unity 6.7 LTS. Читать дальше →",
-  "url": "https://www.goha.ru/startovalo-beta-testirovanie-dvizhka-unity-7-dN0pwq",
-  "image": "https://images.goha.ru/E:MZ/9L/QWv4Cnb7mF.jpg",
+  "title": "Война Миров: Сибирь — в Steam начался открытый плейтест",
+  "text": "Вместе с началом тестирования разработчики показали сюжетный трейлер о вторжении в Российскую империю и путешествии героев. Читать дальше →",
+  "url": "https://www.goha.ru/vojna-mirov-sibir-v-steam-nachalsya-otkrytyj-plejtest-lEDBmD",
+  "image": "https://images.goha.ru/E:Mc/4j/ErawPkoUkM.jpg",
   "price": null,
-  "expires": 1797618804,
+  "expires": 1797642808,
   "priority": 70,
-  "found": 1797445973
+  "found": 1797470002
  },
  {
-  "at": 1797446127,
-  "t": "swordfingerr",
-  "title": "Sword Finger R",
+  "at": 1797518964,
+  "t": "maidlecafe",
+  "title": "Maidle Cafe",
   "kind": "release",
   "store": "Steam",
-  "url": "https://store.steampowered.com/app/5538800/",
-  "price": null,
-  "expires": 1797705173,
+  "url": "https://store.steampowered.com/app/4014030/",
+  "price": "195 ₽",
+  "expires": 1797778036,
   "priority": 60,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538800/04ed707acc7113c591aed2ad96a2c1a0a52d3913/header.jpg?t=1797445051",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014030/3164013d8198058c2a9d8dbc9227983ba72eb56b/header.jpg?t=1797516752",
   "text": "Новинка уже доступна."
  },
  {
-  "key": "rss-https://stopgame.ru/newsdata/73922/u_squadron_42_poyavilas_tochnaya_data_reliza_30_iyunya_2027_go",
+  "key": "rss-https://www.goha.ru/commandos-origins-deluxe-edition-vyshla-na-switch-2-xkJADj",
   "kind": "news",
   "store": null,
-  "title": "У Squadron 42 появилась точная дата релиза — 30 июня 2027-го",
-  "text": "Долгострой всё же доберётся до релиза! Сегодня коллектив Cloud Imperium Games при поддержке издателя Roberts Space Industries объявил точную дату выхода Squadron 42 — одиночный сюжетно-ориентированный спин-офф Star Citizen стартует … […]",
-  "url": "https://stopgame.ru/newsdata/73922/u_squadron_42_poyavilas_tochnaya_data_reliza_30_iyunya_2027_go",
-  "image": "https://images.stopgame.ru/news/2026/12/16/lOOr0BS.jpg",
+  "title": "Commandos: Origins – Deluxe Edition вышла на Switch 2",
+  "text": "Издатель H2 Interactive объявил тактический стелс-экшен Commandos: Origins – Deluxe Edition вышел на консоли Nintendo Switch 2. Читать дальше →",
+  "url": "https://www.goha.ru/commandos-origins-deluxe-edition-vyshla-na-switch-2-xkJADj",
+  "image": "https://images.goha.ru/E:DH/LW/GmJ7B7362K.jpg",
   "price": null,
-  "expires": 1797618775,
+  "expires": 1797691641,
   "priority": 55,
-  "found": 1797445973
+  "found": 1797518836
  }
 ]
