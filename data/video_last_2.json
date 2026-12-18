@@ -1,41 +1,41 @@
 [
  {
-  "key": "rss-https://www.goha.ru/vojna-mirov-sibir-v-steam-nachalsya-otkrytyj-plejtest-lEDBmD",
+  "at": 1797579192,
+  "t": "thedarkmeadowmobile",
+  "title": "The Dark Meadow (Mobile)",
+  "kind": "free",
+  "store": "Epic Games",
+  "url": "https://www.gamerpower.com/open/the-dark-meadow-mobile-giveaway",
+  "price": "Бесплатно",
+  "expires": 1798156740,
+  "priority": 92,
+  "image": "https://www.gamerpower.com/offers/1b/6b24205b9fe59.jpg",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $5.99."
+ },
+ {
+  "at": 1797604347,
+  "t": "slimerancher",
+  "title": "Slime Rancher",
+  "kind": "discount",
+  "store": "Steam",
+  "url": "https://store.steampowered.com/app/433340/",
+  "price": "79 ₽ вместо 799 ₽",
+  "expires": 1799085600,
+  "priority": 85,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/header.jpg?t=1758651509",
+  "text": "Скидка −90%."
+ },
+ {
+  "key": "rss-https://www.goha.ru/igrokam-no-rest-for-the-wicked-pozvolyat-oprobovat-24-klassa-chto-zhdyot-igrokov-v-otkrytoj-bete-ln7YRJ",
   "kind": "beta",
   "store": null,
-  "title": "Война Миров: Сибирь — в Steam начался открытый плейтест",
-  "text": "Вместе с началом тестирования разработчики показали сюжетный трейлер о вторжении в Российскую империю и путешествии героев. Читать дальше →",
-  "url": "https://www.goha.ru/vojna-mirov-sibir-v-steam-nachalsya-otkrytyj-plejtest-lEDBmD",
-  "image": "https://images.goha.ru/E:Mc/4j/ErawPkoUkM.jpg",
+  "title": "Игрокам No Rest for the Wicked позволят опробовать 24 класса: что ждёт игроков в открытой бете",
+  "text": "Moon Studios запустила открытую бету No Rest for the Wicked с масштабной переработкой классовой системы. Тестирование продлится до 11 января 2027 года и доступно бесплатно всем владельцам игры в Steam. Это возможность оценить изменения до выхода версии 1.0, запланированного на март. Читать дальше →",
+  "url": "https://www.goha.ru/igrokam-no-rest-for-the-wicked-pozvolyat-oprobovat-24-klassa-chto-zhdyot-igrokov-v-otkrytoj-bete-ln7YRJ",
+  "image": "https://images.goha.ru/E:Co/tK/kRGNyK8gsi.jpg",
   "price": null,
-  "expires": 1797642808,
+  "expires": 1797777082,
   "priority": 70,
-  "found": 1797470002
- },
- {
-  "at": 1797518964,
-  "t": "maidlecafe",
-  "title": "Maidle Cafe",
-  "kind": "release",
-  "store": "Steam",
-  "url": "https://store.steampowered.com/app/4014030/",
-  "price": "195 ₽",
-  "expires": 1797778036,
-  "priority": 60,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014030/3164013d8198058c2a9d8dbc9227983ba72eb56b/header.jpg?t=1797516752",
-  "text": "Новинка уже доступна."
- },
- {
-  "key": "rss-https://www.goha.ru/commandos-origins-deluxe-edition-vyshla-na-switch-2-xkJADj",
-  "kind": "news",
-  "store": null,
-  "title": "Commandos: Origins – Deluxe Edition вышла на Switch 2",
-  "text": "Издатель H2 Interactive объявил тактический стелс-экшен Commandos: Origins – Deluxe Edition вышел на консоли Nintendo Switch 2. Читать дальше →",
-  "url": "https://www.goha.ru/commandos-origins-deluxe-edition-vyshla-na-switch-2-xkJADj",
-  "image": "https://images.goha.ru/E:DH/LW/GmJ7B7362K.jpg",
-  "price": null,
-  "expires": 1797691641,
-  "priority": 55,
-  "found": 1797518836
+  "found": 1797604274
  }
 ]

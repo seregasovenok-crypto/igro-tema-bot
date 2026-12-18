@@ -1,41 +1,41 @@
 [
  {
-  "at": 1797494214,
-  "t": "everlastundyingtaleполучилакрупнейшееобновлениесначалараннег",
-  "title": "Everlast: Undying Tale получила крупнейшее обновление с начала раннего доступа",
+  "at": 1797538260,
+  "t": "mytimeatsandrock",
+  "title": "My Time at Sandrock",
+  "kind": "free",
+  "store": "Epic Games",
+  "url": "https://www.gamerpower.com/open/my-time-at-sandrock-epic-games-giveaway",
+  "price": "Бесплатно",
+  "expires": 1797638340,
+  "priority": 92,
+  "image": "https://www.gamerpower.com/offers/1b/6b24080c80934.jpg",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $39.99."
+ },
+ {
+  "at": 1797579253,
+  "t": "detroitbecomehuman",
+  "title": "Detroit: Become Human",
+  "kind": "discount",
+  "store": "Steam",
+  "url": "https://store.steampowered.com/app/1222140/",
+  "price": "299 ₽ вместо 2 999 ₽",
+  "expires": 1799085600,
+  "priority": 85,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/header.jpg?t=1667468479",
+  "text": "Скидка −90%."
+ },
+ {
+  "at": 1797604407,
+  "t": "кооперативноеприключениеwyldheartвыйдетвраннийдоступвпервойп",
+  "title": "Кооперативное приключение Wyldheart выйдет в ранний доступ в первой половине 2027 года",
   "kind": "beta",
   "store": null,
-  "url": "https://www.goha.ru/everlast-undying-tale-poluchila-krupnejshee-obnovlenie-s-nachala-rannego-dostupa-xqZ2g1",
+  "url": "https://www.goha.ru/kooperativnoe-priklyuchenie-wyldheart-vyjdet-v-rannij-dostup-v-pervoj-polovine-2027-goda-48085M",
   "price": null,
-  "expires": 1797666951,
+  "expires": 1797777082,
   "priority": 70,
-  "image": "https://images.goha.ru/E:Mn/Qt/28zbyCoAtj.jpg",
-  "text": "С 18 по 31 декабря в Sarkis можно будет обмениваться праздничными подарками. Во время зимней распродажи Steam игру предложат со скидкой 25%. Читать дальше →"
- },
- {
-  "at": 1797494275,
-  "t": "ぷにぽんドリーム",
-  "title": "ぷにぽんドリーム",
-  "kind": "release",
-  "store": "Steam",
-  "url": "https://store.steampowered.com/app/5636030/",
-  "price": "136 ₽",
-  "expires": 1797753345,
-  "priority": 60,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636030/3529d792f635162794c1880cd0fb529decbb567d/header.jpg?t=1797491435",
-  "text": "Новинка уже доступна."
- },
- {
-  "key": "rss-https://www.playground.ru/scream_operator_haunted_house_manager/news/stala_izvestna_data_vyhoda_scream_operator_haunted_house_manager-1900521#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "kind": "news",
-  "store": null,
-  "title": "Стала известна дата выхода Scream Operator: Haunted House Manager",
-  "text": "В ролике Scream Operator: Haunted House Manager показали симулятор управления домом ужасов: работу из тесной операторской, отправку вагонеток с гостями, контроль очереди и расхода энергии.",
-  "url": "https://www.playground.ru/scream_operator_haunted_house_manager/news/stala_izvestna_data_vyhoda_scream_operator_haunted_house_manager-1900521#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "image": "https://i.playground.ru/e/RzkXKCzGlP3RZK24mljnkQ.jpeg",
-  "price": null,
-  "expires": 1797691640,
-  "priority": 55,
-  "found": 1797518836
+  "image": "https://images.goha.ru/E:Bs/rY/Sq0BvedazS.jpg",
+  "text": "Разработчики Wyldheart перенесли запуск раннего доступа на первую половину 2027 года. Изначально команда рассчитывала выпустить игру раньше, но решила потратить дополнительное время на полировку и доработку основных систем, чтобы подготовить более прочную основу для дальнейшего развития. Читать дальше →"
  }
 ]
