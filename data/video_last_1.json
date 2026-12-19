@@ -1,41 +1,41 @@
 [
  {
-  "at": 1797538260,
-  "t": "mytimeatsandrock",
-  "title": "My Time at Sandrock",
+  "at": 1797624955,
+  "t": "plateup",
+  "title": "PlateUp!",
   "kind": "free",
   "store": "Epic Games",
-  "url": "https://www.gamerpower.com/open/my-time-at-sandrock-epic-games-giveaway",
+  "url": "https://www.gamerpower.com/open/plateup-epic-games-giveaway",
   "price": "Бесплатно",
-  "expires": 1797638340,
+  "expires": 1797724740,
   "priority": 92,
-  "image": "https://www.gamerpower.com/offers/1b/6b24080c80934.jpg",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $39.99."
+  "image": "https://www.gamerpower.com/offers/1b/6b255922cf6b2.jpg",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $19.99."
  },
  {
-  "at": 1797579253,
-  "t": "detroitbecomehuman",
-  "title": "Detroit: Become Human",
+  "at": 1797625016,
+  "t": "warhammer40000spacemarine2",
+  "title": "Warhammer 40,000: Space Marine 2",
   "kind": "discount",
   "store": "Steam",
-  "url": "https://store.steampowered.com/app/1222140/",
-  "price": "299 ₽ вместо 2 999 ₽",
+  "url": "https://store.steampowered.com/app/2183900/",
+  "price": "767 ₽ вместо 3 199 ₽",
   "expires": 1799085600,
-  "priority": 85,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/header.jpg?t=1667468479",
-  "text": "Скидка −90%."
+  "priority": 78,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg?t=1796377677",
+  "text": "Скидка −76%."
  },
  {
-  "at": 1797604407,
-  "t": "кооперативноеприключениеwyldheartвыйдетвраннийдоступвпервойп",
-  "title": "Кооперативное приключение Wyldheart выйдет в ранний доступ в первой половине 2027 года",
+  "at": 1797664664,
+  "t": "кооперативныйхоррорrepoполучилдатувыходаизраннегодоступа",
+  "title": "Кооперативный хоррор R.E.P.O. получил дату выхода из раннего доступа",
   "kind": "beta",
   "store": null,
-  "url": "https://www.goha.ru/kooperativnoe-priklyuchenie-wyldheart-vyjdet-v-rannij-dostup-v-pervoj-polovine-2027-goda-48085M",
+  "url": "https://www.cybersport.ru/tags/games/kooperativnyi-khorror-r-e-p-o-poluchil-datu-vykhoda-iz-rannego-dostupa",
   "price": null,
-  "expires": 1797777082,
+  "expires": 1797837342,
   "priority": 70,
-  "image": "https://images.goha.ru/E:Bs/rY/Sq0BvedazS.jpg",
-  "text": "Разработчики Wyldheart перенесли запуск раннего доступа на первую половину 2027 года. Изначально команда рассчитывала выпустить игру раньше, но решила потратить дополнительное время на полировку и доработку основных систем, чтобы подготовить более прочную основу для дальнейшего развития. Читать дальше →"
+  "image": "https://images.cybersport.ru/images/as-is/plain/3f/3fc3396e-eee6-47a9-9534-92ba86b29c69.jpg",
+  "text": "Студия semiwork анонсировала релиз версии 1.0 для кооперативного хоррораR.E.P.O.. Трейлер с обращением к фанатам разработчики опубликовали на Yo..."
  }
 ]
