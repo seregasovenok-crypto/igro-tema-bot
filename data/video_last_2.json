@@ -1,41 +1,41 @@
 [
  {
-  "at": 1797664543,
-  "t": "vampireparty",
-  "title": "Vampire Party",
+  "at": 1797713883,
+  "t": "1000xresist",
+  "title": "1000xRESIST",
   "kind": "free",
-  "store": "Steam",
-  "url": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
+  "store": "Epic Games",
+  "url": "https://www.gamerpower.com/open/1000xresist-epic-games-giveaway",
   "price": "Бесплатно",
   "expires": 1797811140,
   "priority": 92,
-  "image": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $1.99."
+  "image": "https://www.gamerpower.com/offers/1b/6b26ab3809a03.jpg",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $19.99."
  },
  {
-  "at": 1797664604,
-  "t": "sonsoftheforest",
-  "title": "Sons Of The Forest",
+  "at": 1797703281,
+  "t": "arcraiders",
+  "title": "ARC Raiders",
   "kind": "discount",
   "store": "Steam",
-  "url": "https://store.steampowered.com/app/1326470/",
-  "price": "297 ₽ вместо 1 100 ₽",
+  "url": "https://store.steampowered.com/app/1808500/",
+  "price": "1 610 ₽ вместо 3 220 ₽",
   "expires": 1799085600,
-  "priority": 76,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
-  "text": "Скидка −73%."
+  "priority": 65,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/11ddff01a57313a3cc3fa0b74dc78a13b3a3fce1/header_alt_assets_11.jpg?t=1796894673",
+  "text": "Скидка −50%."
  },
  {
-  "at": 1797687853,
-  "t": "средневековаястратегияcoronaregni1241выйдетвраннемдоступеste",
-  "title": "Средневековая стратегия Corona Regni: 1241 выйдет в раннем доступе Steam 15 января 2027 года",
+  "at": 1797790117,
+  "t": "историческаястратегияcoronaregni1241выйдетвраннийдоступsteam",
+  "title": "Историческая стратегия Corona Regni: 1241 выйдет в ранний доступ Steam 15 января 2027 года",
   "kind": "beta",
   "store": null,
-  "url": "https://www.playground.ru/corona_regni_1241/news/srednevekovaya_strategiya_corona_regni_1241_vyjdet_v_rannem_dostupe_steam_15_yanvarya_2027_goda-1901205#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "url": "https://www.goha.ru/istoricheskaya-strategiya-corona-regni-1241-vyjdet-v-rannij-dostup-steam-15-yanvarya-2027-goda-dJ0pQz",
   "price": null,
-  "expires": 1797860649,
+  "expires": 1797962854,
   "priority": 70,
-  "image": "https://i.playground.ru/e/7Ou-Nggi7x6bpO5q_q_7ew.jpeg",
-  "text": "Польская инди-студия Krisoft Games представила дебютный геймплейный трейлер глобальной средневековой стратегии Corona Regni: 1241 и объявила дату запуска игры в раннем доступе Steam - релиз состоится 15 января 2027 года. Действие основной кампании Корона Пястов..."
+  "image": "https://images.goha.ru/E:Bh/HI/tmPFpr97OY.jpg",
+  "text": "Стратегия Corona Regni: 1241 выйдет в ранний доступ Steam 15 января 2027 года. Одновременно с анонсом даты разработчики представили первый геймплейный трейлер игры, который уже можно посмотреть на странице проекта в магазине Valve. Читать дальше →"
  }
 ]

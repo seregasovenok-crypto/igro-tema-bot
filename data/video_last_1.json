@@ -1,41 +1,41 @@
 [
  {
-  "at": 1797624955,
-  "t": "plateup",
-  "title": "PlateUp!",
+  "at": 1797703160,
+  "t": "townofillustivestove",
+  "title": "Town of illustive (STOVE)",
   "kind": "free",
-  "store": "Epic Games",
-  "url": "https://www.gamerpower.com/open/plateup-epic-games-giveaway",
+  "store": null,
+  "url": "https://www.gamerpower.com/open/town-of-illustive-stove-giveaway",
   "price": "Бесплатно",
-  "expires": 1797724740,
+  "expires": 1797811140,
   "priority": 92,
-  "image": "https://www.gamerpower.com/offers/1b/6b255922cf6b2.jpg",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $19.99."
+  "image": "https://www.gamerpower.com/offers/1b/6b26a318536cc.jpg",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $9.99."
  },
  {
-  "at": 1797625016,
-  "t": "warhammer40000spacemarine2",
-  "title": "Warhammer 40,000: Space Marine 2",
+  "at": 1797751523,
+  "t": "atomicheart",
+  "title": "Atomic Heart",
   "kind": "discount",
   "store": "Steam",
-  "url": "https://store.steampowered.com/app/2183900/",
-  "price": "767 ₽ вместо 3 199 ₽",
+  "url": "https://store.steampowered.com/app/668580/",
+  "price": "499 ₽ вместо 2 499 ₽",
   "expires": 1799085600,
-  "priority": 78,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg?t=1796377677",
-  "text": "Скидка −76%."
+  "priority": 80,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg?t=1786632138",
+  "text": "Скидка −80%."
  },
  {
-  "at": 1797664664,
-  "t": "кооперативныйхоррорrepoполучилдатувыходаизраннегодоступа",
-  "title": "Кооперативный хоррор R.E.P.O. получил дату выхода из раннего доступа",
+  "at": 1797775030,
+  "t": "зимняяхижинаприближаетсякполноценномурелизуавторырассчитываю",
+  "title": "\"Зимняя Хижина\" приближается к полноценному релизу - авторы рассчитывают покинуть ранний доступ в 2027 году",
   "kind": "beta",
   "store": null,
-  "url": "https://www.cybersport.ru/tags/games/kooperativnyi-khorror-r-e-p-o-poluchil-datu-vykhoda-iz-rannego-dostupa",
+  "url": "https://www.playground.ru/zimnyaya_hizhina/news/zimnyaya_hizhina_priblizhaetsya_k_polnotsennomu_relizu_avtory_rasschityvayut_pokinut_rannij_dostup_v_2027_godu-1901518#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "price": null,
-  "expires": 1797837342,
+  "expires": 1797947824,
   "priority": 70,
-  "image": "https://images.cybersport.ru/images/as-is/plain/3f/3fc3396e-eee6-47a9-9534-92ba86b29c69.jpg",
-  "text": "Студия semiwork анонсировала релиз версии 1.0 для кооперативного хоррораR.E.P.O.. Трейлер с обращением к фанатам разработчики опубликовали на Yo..."
+  "image": "https://i.playground.ru/e/X7H_uV0lFH3mhLEdAE5Hxw.jpeg",
+  "text": "Создатели \"Зимней Хижины\" продолжают готовить игру к полноценному релизу и выпустили очередное обновление в VK Play. По словам разработчиков, проект уже можно пройти от начала до финальных титров, а основная работа теперь сосредоточена на полировке..."
  }
 ]
