@@ -1,41 +1,41 @@
 [
  {
-  "at": 1797713883,
-  "t": "1000xresist",
-  "title": "1000xRESIST",
-  "kind": "free",
-  "store": "Epic Games",
-  "url": "https://www.gamerpower.com/open/1000xresist-epic-games-giveaway",
-  "price": "Бесплатно",
-  "expires": 1797811140,
-  "priority": 92,
-  "image": "https://www.gamerpower.com/offers/1b/6b26ab3809a03.jpg",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $19.99."
- },
- {
-  "at": 1797703281,
-  "t": "arcraiders",
-  "title": "ARC Raiders",
+  "key": "steam-sale-1903340-1799085600",
   "kind": "discount",
   "store": "Steam",
-  "url": "https://store.steampowered.com/app/1808500/",
-  "price": "1 610 ₽ вместо 3 220 ₽",
+  "title": "Clair Obscur: Expedition 33",
+  "text": "Скидка −30%.",
+  "url": "https://store.steampowered.com/app/1903340/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/be3305b02d4db0dffa3458537118423bf2792d7e/header.jpg?t=1797521634",
+  "price": "2 449 ₽ вместо 3 499 ₽",
   "expires": 1799085600,
-  "priority": 65,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/11ddff01a57313a3cc3fa0b74dc78a13b3a3fce1/header_alt_assets_11.jpg?t=1796894673",
-  "text": "Скидка −50%."
+  "priority": 55,
+  "found": 1797641897
  },
  {
-  "at": 1797790117,
-  "t": "историческаястратегияcoronaregni1241выйдетвраннийдоступsteam",
-  "title": "Историческая стратегия Corona Regni: 1241 выйдет в ранний доступ Steam 15 января 2027 года",
+  "at": 1797885489,
+  "t": "вдохновениемдляhungerсталисоветскийфильмватерлооивспышкаярос",
+  "title": "Вдохновением для HUNGER стали советский фильм \"Ватерлоо\" и вспышка ярости коллеги на плейтесте",
   "kind": "beta",
   "store": null,
-  "url": "https://www.goha.ru/istoricheskaya-strategiya-corona-regni-1241-vyjdet-v-rannij-dostup-steam-15-yanvarya-2027-goda-dJ0pQz",
+  "url": "https://www.playground.ru/hunger/news/vdohnoveniem_dlya_hunger_stali_sovetskij_film_vaterloo_i_vspyshka_yarosti_kollegi_na_plejteste-1901932#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "price": null,
-  "expires": 1797962854,
+  "expires": 1798058225,
   "priority": 70,
-  "image": "https://images.goha.ru/E:Bh/HI/tmPFpr97OY.jpg",
-  "text": "Стратегия Corona Regni: 1241 выйдет в ранний доступ Steam 15 января 2027 года. Одновременно с анонсом даты разработчики представили первый геймплейный трейлер игры, который уже можно посмотреть на странице проекта в магазине Valve. Читать дальше →"
+  "image": "https://i.playground.ru/e/df9i7010ZwPwk2MAvBUKWQ.png",
+  "text": "Геймдиректор, генеральный директор и соучредитель независимой студии Good Fun Corp Макс Ри в свежем интервью автору канала Your Boy Blinn раскрыл неожиданные культурные корни экстракшен-RPG HUNGER и объяснил, почему команда отказалась от современной военной эстетики..."
+ },
+ {
+  "at": 1797852353,
+  "t": "отмывочная",
+  "title": "Отмывочная",
+  "kind": "release",
+  "store": "Steam",
+  "url": "https://store.steampowered.com/app/4689930/",
+  "price": "269 ₽",
+  "expires": 1798111425,
+  "priority": 60,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4689930/c8e325ca0d678f9250f43abfa2c678fa616cd64a/header.jpg?t=1797848675",
+  "text": "Новинка уже доступна."
  }
 ]

@@ -1,41 +1,41 @@
 [
  {
-  "at": 1797703160,
-  "t": "townofillustivestove",
-  "title": "Town of illustive (STOVE)",
+  "at": 1797885429,
+  "t": "demonicmahjong",
+  "title": "Demonic Mahjong",
   "kind": "free",
-  "store": null,
-  "url": "https://www.gamerpower.com/open/town-of-illustive-stove-giveaway",
+  "store": "Epic Games",
+  "url": "https://www.gamerpower.com/open/demonic-mahjong-epic-games-giveaway",
   "price": "Бесплатно",
-  "expires": 1797811140,
+  "expires": 1797983940,
   "priority": 92,
-  "image": "https://www.gamerpower.com/offers/1b/6b26a318536cc.jpg",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $9.99."
+  "image": "https://www.gamerpower.com/offers/1b/6b294df24ad5d.jpg",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $16.99."
  },
  {
-  "at": 1797751523,
-  "t": "atomicheart",
-  "title": "Atomic Heart",
+  "at": 1797885611,
+  "t": "projectzomboid",
+  "title": "Project Zomboid",
   "kind": "discount",
   "store": "Steam",
-  "url": "https://store.steampowered.com/app/668580/",
-  "price": "499 ₽ вместо 2 499 ₽",
+  "url": "https://store.steampowered.com/app/108600/",
+  "price": "703 ₽ вместо 1 050 ₽",
   "expires": 1799085600,
-  "priority": 80,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg?t=1786632138",
-  "text": "Скидка −80%."
+  "priority": 56,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+  "text": "Скидка −33%."
  },
  {
-  "at": 1797775030,
-  "t": "зимняяхижинаприближаетсякполноценномурелизуавторырассчитываю",
-  "title": "\"Зимняя Хижина\" приближается к полноценному релизу - авторы рассчитывают покинуть ранний доступ в 2027 году",
+  "at": 1797852292,
+  "t": "blizzardпообещалаостановитьбесконечныйпотокнерфоввworldofwar",
+  "title": "Blizzard пообещала остановить бесконечный поток нерфов в World of Warcraft Forever — но игроки уже устали от «вечной беты»",
   "kind": "beta",
   "store": null,
-  "url": "https://www.playground.ru/zimnyaya_hizhina/news/zimnyaya_hizhina_priblizhaetsya_k_polnotsennomu_relizu_avtory_rasschityvayut_pokinut_rannij_dostup_v_2027_godu-1901518#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "url": "https://www.goha.ru/blizzard-poobeshhala-ostanovit-beskonechnyj-potok-nerfov-v-world-of-warcraft-forever-no-igroki-uzhe-ustali-ot-vechnoj-bety-dvLVX3",
   "price": null,
-  "expires": 1797947824,
+  "expires": 1798025030,
   "priority": 70,
-  "image": "https://i.playground.ru/e/X7H_uV0lFH3mhLEdAE5Hxw.jpeg",
-  "text": "Создатели \"Зимней Хижины\" продолжают готовить игру к полноценному релизу и выпустили очередное обновление в VK Play. По словам разработчиков, проект уже можно пройти от начала до финальных титров, а основная работа теперь сосредоточена на полировке..."
+  "image": "https://images.goha.ru/E:C7/R5/Ru7h298zlD.jpg",
+  "text": "Разработчики Blizzard Entertainment отреагировали на растущее недовольство сообщества World of Warcraft: Forever: бесконечная череда масштабных правок, превратившая старт долгожданного «Classic+» в ежедневную лотерею, должна пойти на спад. Читать дальше →"
  }
 ]
