@@ -1,41 +1,41 @@
 [
  {
-  "at": 1798045106,
-  "t": "анонсировализакрытоебетатестированиеwonderpaws",
-  "title": "Анонсировали закрытое бета-тестирование WonderPaws",
+  "at": 1798141662,
+  "t": "calicomobile",
+  "title": "Calico (Mobile)",
+  "kind": "free",
+  "store": "Epic Games",
+  "url": "https://www.gamerpower.com/open/calico-mobile-giveaway",
+  "price": "Бесплатно",
+  "expires": 1798761540,
+  "priority": 92,
+  "image": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $11.99."
+ },
+ {
+  "at": 1798117239,
+  "t": "ремейкtrailsfromzeroнаходитсянараннейстадииfalcomпоказанимае",
+  "title": "Ремейк Trails from Zero находится на ранней стадии - Falcom пока занимается дизайном персонажей",
   "kind": "beta",
   "store": null,
-  "url": "https://www.playground.ru/wonderpaws/news/anonsirovali_zakrytoe_beta_testirovanie_wonderpaws-1902568#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "url": "https://www.playground.ru/legend_of_heroes_trails_from_zero/news/remejk_trails_from_zero_nahoditsya_na_rannej_stadii_falcom_poka_zanimaetsya_dizajnom_personazhej-1902737#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "price": null,
-  "expires": 1798217842,
+  "expires": 1798289913,
   "priority": 70,
-  "image": "https://i.playground.ru/e/-oPIo0yRZ8rTM3E54Uh0lg.jpeg",
-  "text": "Авторы многопользовательского симулятора жизни WonderPaws анонсировали закрытое бета-тестирование. Ролик показывает город Пау-Сити, населённый антропоморфными животными, обустройство жилья и жизнь среди местных жителей."
+  "image": "https://i.playground.ru/e/98pj_QbjuAOZRDQkKTYALQ.jpeg",
+  "text": "Nihon Falcom приступила к первоначальной подготовке ремейка The Legend of Heroes: Trails from Zero. Президент компании Тосихиро Кондо в интервью Weekly Famitsu рассказал, что разработчики уже работают над дизайном персонажей и отдельными элементами игрового мира."
  },
  {
-  "at": 1798013103,
-  "t": "buncărul",
-  "title": "Buncărul",
+  "at": 1798141541,
+  "t": "sweethanfu",
+  "title": "Sweet Hanfu",
   "kind": "release",
   "store": "Steam",
-  "url": "https://store.steampowered.com/app/4891740/",
-  "price": null,
-  "expires": 1798272234,
+  "url": "https://store.steampowered.com/app/5319540/",
+  "price": "45 ₽",
+  "expires": 1798400649,
   "priority": 60,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4891740/cd6d753391027d026e6e769ab6079e60e43475af/header.jpg?t=1798009456",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5319540/49e6c7057bf330c109e795157b2d4750d276abc1/header.jpg?t=1798131617",
   "text": "Новинка уже доступна."
- },
- {
-  "at": 1798013163,
-  "t": "хакерnatsueвыпустилфиксывзломовдляshinmegamitenseivиhatsunem",
-  "title": "Хакер Natsue выпустил фиксы взломов для Shin Megami Tensei V и Hatsune Miku: Project DIVA и пообещал новые релизы",
-  "kind": "news",
-  "store": null,
-  "url": "https://www.playground.ru/shin_megami_tensei_5/news/haker_natsue_vypustil_fiksy_vzlomov_dlya_shin_megami_tensei_v_i_hatsune_miku_project_diva_i_poobeschal_novye_relizy-1902331#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "price": null,
-  "expires": 1798185838,
-  "priority": 55,
-  "image": "https://i.playground.ru/e/MOGCouxrrw3FNvtfiHqhUg.jpeg",
-  "text": "Взломщик под псевдонимом Natsue, недавно заявивший о себе серией полноценных взломов игр SEGA с защитой Denuvo, опубликовал исправления для двух своих релизов от 18 декабря - Shin Megami Tensei V: Vengeance и Hatsune Miku: Project..."
  }
 ]
