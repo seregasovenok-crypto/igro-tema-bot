@@ -1,41 +1,41 @@
 [
  {
-  "at": 1798141662,
-  "t": "calicomobile",
-  "title": "Calico (Mobile)",
+  "key": "gp-3096",
   "kind": "free",
-  "store": "Epic Games",
-  "url": "https://www.gamerpower.com/open/calico-mobile-giveaway",
+  "store": "itch.io",
+  "title": "Madness Inside",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $6.99.",
+  "url": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway",
+  "image": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
   "price": "Бесплатно",
-  "expires": 1798761540,
+  "expires": 1798761599,
   "priority": 92,
-  "image": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $11.99."
+  "found": 1798221996
  },
  {
-  "at": 1798117239,
-  "t": "ремейкtrailsfromzeroнаходитсянараннейстадииfalcomпоказанимае",
-  "title": "Ремейк Trails from Zero находится на ранней стадии - Falcom пока занимается дизайном персонажей",
+  "at": 1798222064,
+  "t": "dustdebtизометрическийлутершутерrpgвышелвраннемдоступеsteam",
+  "title": "DUST & DEBT: изометрический лутер-шутер RPG вышел в раннем доступе Steam",
   "kind": "beta",
   "store": null,
-  "url": "https://www.playground.ru/legend_of_heroes_trails_from_zero/news/remejk_trails_from_zero_nahoditsya_na_rannej_stadii_falcom_poka_zanimaetsya_dizajnom_personazhej-1902737#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "url": "https://www.playground.ru/dust_debt/news/dust_debt_izometricheskij_luter_shuter_rpg_vyshel_v_rannem_dostupe_steam-1903087#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "price": null,
-  "expires": 1798289913,
+  "expires": 1798394801,
   "priority": 70,
-  "image": "https://i.playground.ru/e/98pj_QbjuAOZRDQkKTYALQ.jpeg",
-  "text": "Nihon Falcom приступила к первоначальной подготовке ремейка The Legend of Heroes: Trails from Zero. Президент компании Тосихиро Кондо в интервью Weekly Famitsu рассказал, что разработчики уже работают над дизайном персонажей и отдельными элементами игрового мира."
+  "image": "https://i.playground.ru/e/0amiYE6LXPGoJz4fXv5QZA.png",
+  "text": "Японская студия OwlGameStudio выпустила в раннем доступе Steam амбициозный изометрический лутер-шутер RPG DUST & DEBT, действие которого разворачивается в разрушенном городе Ашфолл. Игра доступна по всему миру на Windows PC, а также имеет играбельную демоверсию."
  },
  {
-  "at": 1798141541,
-  "t": "sweethanfu",
-  "title": "Sweet Hanfu",
+  "at": 1798222125,
+  "t": "mywifeisapornstartokyo",
+  "title": "MY WIFE IS A PORN STAR: TOKYO",
   "kind": "release",
   "store": "Steam",
-  "url": "https://store.steampowered.com/app/5319540/",
-  "price": "45 ₽",
-  "expires": 1798400649,
+  "url": "https://store.steampowered.com/app/5448380/",
+  "price": "187 ₽",
+  "expires": 1798481197,
   "priority": 60,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5319540/49e6c7057bf330c109e795157b2d4750d276abc1/header.jpg?t=1798131617",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5448380/65dc2b95959c63a5de659ff2847b4c9059c5bd8d/header.jpg?t=1798220225",
   "text": "Новинка уже доступна."
  }
 ]
