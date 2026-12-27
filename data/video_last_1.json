@@ -1,41 +1,41 @@
 [
  {
-  "at": 1798281888,
-  "t": "thesevenenchantments",
-  "title": "The Seven Enchantments",
+  "at": 1798319654,
+  "t": "liminallane",
+  "title": "Liminal Lane",
   "kind": "free",
-  "store": "Epic Games",
-  "url": "https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway",
+  "store": "itch.io",
+  "url": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway",
   "price": "Бесплатно",
-  "expires": 1798588740,
+  "expires": 1798847940,
   "priority": 92,
-  "image": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $9.99."
+  "image": "https://www.gamerpower.com/offers/1b/69fe517a04b6a.jpg",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $1.99."
  },
  {
-  "at": 1798281949,
-  "t": "авторыcindercityпообещалиглубокуюпеределкуоружияирасширениео",
-  "title": "Авторы CINDER CITY пообещали глубокую переделку оружия и расширение отрядов до 16 человек к бета-тесту",
+  "at": 1798319715,
+  "t": "betadecayпредставиладорожнуюкартураннегодоступамрачнаяrpgотп",
+  "title": "beta decay представила дорожную карту раннего доступа - мрачная RPG отправит игроков в колонию на грани гибели",
   "kind": "beta",
   "store": null,
-  "url": "https://www.playground.ru/cinder_city/news/avtory_cinder_city_poobeschali_glubokuyu_peredelku_oruzhiya_i_rasshirenie_otryadov_do_16_chelovek_k_beta_testu-1903217#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "url": "https://www.playground.ru/beta_decay/news/beta_decay_predstavila_dorozhnuyu_kartu_rannego_dostupa_mrachnaya_rpg_otpravit_igrokov_v_koloniyu_na_grani_gibeli-1903403#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "price": null,
-  "expires": 1798430049,
+  "expires": 1798492451,
   "priority": 70,
-  "image": "https://i.playground.ru/e/5FPOLG761nRZ_G2mRMW5tQ.png",
-  "text": "Глава BigFire Games и вице-президент NC Пэ Джэхён, ранее работавший над Lineage II, раскрыл подробности о следующем этапе тестирования открытого шутера CINDER CITY. Глобальный закрытый бета-тест проекта в Steam запланирован на март 2027 года, и..."
+  "image": "https://i.playground.ru/e/bMEdH-kygcapOSGH1cvuUA.png",
+  "text": "Rotoscope Studios опубликовала дорожную карту раннего доступа и показала официальный тизер beta decay - мрачной ролевой игры с открытым миром, действие которой разворачивается в системе Альфа Центавра. Человечество давно вышло за пределы Солнечной системы, но..."
  },
  {
-  "at": 1798282009,
-  "t": "tactictoe",
-  "title": "TACTICTOE",
+  "at": 1798319775,
+  "t": "asciidungeoncrawldoorfall",
+  "title": "ASCII Dungeon Crawl: Doorfall",
   "kind": "release",
   "store": "Steam",
-  "url": "https://store.steampowered.com/app/5554130/",
-  "price": null,
-  "expires": 1798541081,
+  "url": "https://store.steampowered.com/app/4984210/",
+  "price": "240 ₽",
+  "expires": 1798578848,
   "priority": 60,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5554130/aae1366ef0b42fd0cab6224023db948f9aa1e3a5/header.jpg?t=1798278765",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4984210/f82921b81e24ef2d134d1f1e48b45ae359e79ed5/header.jpg?t=1798317612",
   "text": "Новинка уже доступна."
  }
 ]
