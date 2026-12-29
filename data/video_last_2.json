@@ -1,41 +1,41 @@
 [
  {
-  "at": 1798489767,
-  "t": "alienisolation",
-  "title": "Alien: Isolation",
+  "key": "gp-3914",
   "kind": "free",
-  "store": "Epic Games",
-  "url": "https://www.gamerpower.com/open/free-alien-isolation-epic-store",
+  "store": "itch.io",
+  "title": "Labyrinthine Dreams",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $5.00.",
+  "url": "https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway",
+  "image": "https://www.gamerpower.com/offers/1b/6b2e85f969f1b.jpg",
   "price": "Бесплатно",
-  "expires": 1798588740,
+  "expires": 1799193540,
   "priority": 92,
-  "image": "https://www.gamerpower.com/offers/1b/6b32885ca554c.jpg",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $39.99."
+  "found": 1798221996
  },
  {
-  "key": "steam-sale-3241660-1799085600",
-  "kind": "discount",
-  "store": "Steam",
-  "title": "R.E.P.O.",
-  "text": "Скидка −35%.",
-  "url": "https://store.steampowered.com/app/3241660/",
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897",
-  "price": "275 ₽ вместо 424 ₽",
-  "expires": 1799085600,
-  "priority": 57,
-  "found": 1798489734
- },
- {
-  "key": "rss-https://www.goha.ru/bezumnyj-maks-v-mire-fallout-postapokalipticheskaya-rpg-rad-new-world-skoro-vyjdet-v-rannij-dostup-steam-dyYJ0M",
+  "key": "rss-https://www.playground.ru/waterfall_dreams/news/startoval_plejtest_konstruktora_dioram_waterfall_dreams-1904162#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "kind": "beta",
   "store": null,
-  "title": "Безумный Макс в мире Fallout: постапокалиптическая RPG Rad New World скоро выйдет в ранний доступ Steam",
-  "text": "Независимая студия Frontline: Games Series готовит к скорому выходу в ранний доступ Steam постапокалиптическую ролевую игру Rad New World. Читать дальше →",
-  "url": "https://www.goha.ru/bezumnyj-maks-v-mire-fallout-postapokalipticheskaya-rpg-rad-new-world-skoro-vyjdet-v-rannij-dostup-steam-dyYJ0M",
-  "image": "https://images.goha.ru/E:D5/lu/Q101XU1Rmi.jpg",
+  "title": "Стартовал плейтест конструктора диорам Waterfall Dreams",
+  "text": "Плейтест Waterfall Dreams уже доступен на Itch.io. Ему посвятили трейлер, который знакомит с игрой о создании природных диорам с водопадами.",
+  "url": "https://www.playground.ru/waterfall_dreams/news/startoval_plejtest_konstruktora_dioram_waterfall_dreams-1904162#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "image": "https://i.playground.ru/e/b5w0obEeif2GW2HIas_5cA.jpeg",
   "price": null,
-  "expires": 1798662565,
+  "expires": 1798689878,
   "priority": 70,
-  "found": 1798489734
+  "found": 1798517073
+ },
+ {
+  "at": 1798489889,
+  "t": "mutantfarm",
+  "title": "Mutant Farm",
+  "kind": "release",
+  "store": "Steam",
+  "url": "https://store.steampowered.com/app/5478930/",
+  "price": "195 ₽",
+  "expires": 1798748935,
+  "priority": 60,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478930/2c1f135f59a974028a80da22653c978fabf7a268/header.jpg?t=1798486098",
+  "text": "Новинка уже доступна."
  }
 ]
