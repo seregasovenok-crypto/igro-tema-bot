@@ -1,41 +1,41 @@
 [
  {
-  "at": 1798319654,
-  "t": "liminallane",
-  "title": "Liminal Lane",
+  "at": 1798448629,
+  "t": "twoskateboardsdrivingsimulator",
+  "title": "Two Skateboards Driving Simulator",
   "kind": "free",
-  "store": "itch.io",
-  "url": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway",
+  "store": "Epic Games",
+  "url": "https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway",
   "price": "Бесплатно",
-  "expires": 1798847940,
+  "expires": 1799625540,
   "priority": 92,
-  "image": "https://www.gamerpower.com/offers/1b/69fe517a04b6a.jpg",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $1.99."
+  "image": "https://www.gamerpower.com/offers/1b/6b319c067c7f1.jpg",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $1.79."
  },
  {
-  "at": 1798319715,
-  "t": "betadecayпредставиладорожнуюкартураннегодоступамрачнаяrpgотп",
-  "title": "beta decay представила дорожную карту раннего доступа - мрачная RPG отправит игроков в колонию на грани гибели",
+  "at": 1798448750,
+  "t": "7daystodie",
+  "title": "7 Days to Die",
+  "kind": "discount",
+  "store": "Steam",
+  "url": "https://store.steampowered.com/app/251570/",
+  "price": "825 ₽ вместо 1 500 ₽",
+  "expires": 1799085600,
+  "priority": 62,
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1797530681",
+  "text": "Скидка −45%."
+ },
+ {
+  "at": 1798448689,
+  "t": "defiladeполучилакрупнейшееобновлениесначалараннегодоступамас",
+  "title": "Defilade получила крупнейшее обновление с начала раннего доступа - масштабные сражения стали заметно быстрее",
   "kind": "beta",
   "store": null,
-  "url": "https://www.playground.ru/beta_decay/news/beta_decay_predstavila_dorozhnuyu_kartu_rannego_dostupa_mrachnaya_rpg_otpravit_igrokov_v_koloniyu_na_grani_gibeli-1903403#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "url": "https://www.playground.ru/defilade/news/defilade_poluchila_krupnejshee_obnovlenie_s_nachala_rannego_dostupa_masshtabnye_srazheniya_stali_zametno_bystree-1903910#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "price": null,
-  "expires": 1798492451,
+  "expires": 1798621425,
   "priority": 70,
-  "image": "https://i.playground.ru/e/bMEdH-kygcapOSGH1cvuUA.png",
-  "text": "Rotoscope Studios опубликовала дорожную карту раннего доступа и показала официальный тизер beta decay - мрачной ролевой игры с открытым миром, действие которой разворачивается в системе Альфа Центавра. Человечество давно вышло за пределы Солнечной системы, но..."
- },
- {
-  "at": 1798319775,
-  "t": "asciidungeoncrawldoorfall",
-  "title": "ASCII Dungeon Crawl: Doorfall",
-  "kind": "release",
-  "store": "Steam",
-  "url": "https://store.steampowered.com/app/4984210/",
-  "price": "240 ₽",
-  "expires": 1798578848,
-  "priority": 60,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4984210/f82921b81e24ef2d134d1f1e48b45ae359e79ed5/header.jpg?t=1798317612",
-  "text": "Новинка уже доступна."
+  "image": "https://i.playground.ru/e/LPN_EKzTkUoYIuuAKn85-Q.jpeg",
+  "text": "Разработчики Defilade выпустили The Christmas Update - самое масштабное обновление игры с момента выхода в ранний доступ. Главным нововведением стала серьёзная оптимизация: крупные сражения теперь работают значительно быстрее, а нагрузка на компьютер заметно снизилась. Изменения..."
  }
 ]

@@ -1,41 +1,41 @@
 [
  {
-  "at": 1798319896,
-  "t": "exitlimboopening",
-  "title": "Exit Limbo: Opening",
+  "at": 1798489767,
+  "t": "alienisolation",
+  "title": "Alien: Isolation",
   "kind": "free",
-  "store": null,
-  "url": "https://www.gamerpower.com/open/exit-limbo-opening-pc",
+  "store": "Epic Games",
+  "url": "https://www.gamerpower.com/open/free-alien-isolation-epic-store",
   "price": "Бесплатно",
-  "expires": null,
+  "expires": 1798588740,
   "priority": 92,
-  "image": "https://www.gamerpower.com/offers/1b/6079878af2b57.jpg",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $6.99."
+  "image": "https://www.gamerpower.com/offers/1b/6b32885ca554c.jpg",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $39.99."
  },
  {
-  "at": 1798358409,
-  "t": "оригинальнаяcrysisполучилабетаверсиюмодасполноценнойтрассиро",
-  "title": "Оригинальная Crysis получила бета-версию мода с полноценной трассировкой путей, Vulkan и кооперативом на 20 игроков",
+  "key": "steam-sale-3241660-1799085600",
+  "kind": "discount",
+  "store": "Steam",
+  "title": "R.E.P.O.",
+  "text": "Скидка −35%.",
+  "url": "https://store.steampowered.com/app/3241660/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897",
+  "price": "275 ₽ вместо 424 ₽",
+  "expires": 1799085600,
+  "priority": 57,
+  "found": 1798489734
+ },
+ {
+  "key": "rss-https://www.goha.ru/bezumnyj-maks-v-mire-fallout-postapokalipticheskaya-rpg-rad-new-world-skoro-vyjdet-v-rannij-dostup-steam-dyYJ0M",
   "kind": "beta",
   "store": null,
-  "url": "https://www.playground.ru/crysis/news/originalnaya_crysis_poluchila_beta_versiyu_moda_s_polnotsennoj_trassirovkoj_putej_vulkan_i_kooperativom_na_20_igrokov-1903580#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title": "Безумный Макс в мире Fallout: постапокалиптическая RPG Rad New World скоро выйдет в ранний доступ Steam",
+  "text": "Независимая студия Frontline: Games Series готовит к скорому выходу в ранний доступ Steam постапокалиптическую ролевую игру Rad New World. Читать дальше →",
+  "url": "https://www.goha.ru/bezumnyj-maks-v-mire-fallout-postapokalipticheskaya-rpg-rad-new-world-skoro-vyjdet-v-rannij-dostup-steam-dyYJ0M",
+  "image": "https://images.goha.ru/E:D5/lu/Q101XU1Rmi.jpg",
   "price": null,
-  "expires": 1798531143,
+  "expires": 1798662565,
   "priority": 70,
-  "image": "https://i.playground.ru/e/QI8ldBwYiKOeOSp6e5OX6g.png",
-  "text": "Энтузиаст под ником astroskyoffical разрабатывает масштабную неофициальную модификацию для оригинальной Crysis 2007 года. Проект не просто добавляет трассировку путей, а фактически переносит техническую основу игры на новый рендерер Vulkan, одновременно улучшая многопоточность, производительность и сетевые..."
- },
- {
-  "at": 1798358470,
-  "t": "thehardestgameever",
-  "title": "The Hardest Game Ever",
-  "kind": "release",
-  "store": "Steam",
-  "url": "https://store.steampowered.com/app/5445570/",
-  "price": "175 ₽",
-  "expires": 1798617538,
-  "priority": 60,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445570/49f8f73b8224a803638e631d4c67bda801d5f32f/header.jpg?t=1798353959",
-  "text": "Новинка уже доступна."
+  "found": 1798489734
  }
 ]
