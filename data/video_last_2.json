@@ -1,41 +1,41 @@
 [
  {
-  "key": "gp-3914",
+  "key": "gp-3676",
   "kind": "free",
   "store": "itch.io",
-  "title": "Labyrinthine Dreams",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $5.00.",
-  "url": "https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway",
-  "image": "https://www.gamerpower.com/offers/1b/6b2e85f969f1b.jpg",
+  "title": "Dire Echo (itchio)",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $5.99.",
+  "url": "https://www.gamerpower.com/open/dire-echo-itchio-giveaway",
+  "image": "https://www.gamerpower.com/offers/1b/6a27eafa35794.jpg",
   "price": "Бесплатно",
-  "expires": 1799193540,
+  "expires": 1798761540,
   "priority": 92,
-  "found": 1798221996
+  "found": 1798597649
  },
  {
-  "key": "rss-https://www.playground.ru/waterfall_dreams/news/startoval_plejtest_konstruktora_dioram_waterfall_dreams-1904162#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "at": 1798630088,
+  "t": "создателиatomrpg2планируютоткрытьраннийдоступдлявсехигроковв",
+  "title": "Создатели ATOM RPG 2 планируют открыть ранний доступ для всех игроков в апреле",
   "kind": "beta",
   "store": null,
-  "title": "Стартовал плейтест конструктора диорам Waterfall Dreams",
-  "text": "Плейтест Waterfall Dreams уже доступен на Itch.io. Ему посвятили трейлер, который знакомит с игрой о создании природных диорам с водопадами.",
-  "url": "https://www.playground.ru/waterfall_dreams/news/startoval_plejtest_konstruktora_dioram_waterfall_dreams-1904162#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "image": "https://i.playground.ru/e/b5w0obEeif2GW2HIas_5cA.jpeg",
+  "url": "https://www.igromania.ru/news/171099/sozdateli-atom-rpg-2-planiruyut-otkryit-rannij-dostup-dlya-vseh-igrokov-v-aprele/",
   "price": null,
-  "expires": 1798689878,
+  "expires": 1798802822,
   "priority": 70,
-  "found": 1798517073
+  "image": "https://newcdn.igromania.ru//r/60e6199856a24c14c9846659f67a598d/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/30/1dae4382-8a2a-4238-bc64-330629dfca1e.jpg",
+  "text": "Создатели ролевого экшена с глубоким сюжетом ATOM RPG 2 рассказали о сроках запуска раннего доступа."
  },
  {
-  "at": 1798489889,
-  "t": "mutantfarm",
-  "title": "Mutant Farm",
+  "at": 1798630149,
+  "t": "whiskerroamdesktopcat",
+  "title": "WhiskerRoam: Desktop Cat",
   "kind": "release",
   "store": "Steam",
-  "url": "https://store.steampowered.com/app/5478930/",
+  "url": "https://store.steampowered.com/app/5668090/",
   "price": "195 ₽",
-  "expires": 1798748935,
+  "expires": 1798889219,
   "priority": 60,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478930/2c1f135f59a974028a80da22653c978fabf7a268/header.jpg?t=1798486098",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668090/94d51313344932cb5277fd2a71bda52be33d3b4c/header.jpg?t=1798625197",
   "text": "Новинка уже доступна."
  }
 ]
