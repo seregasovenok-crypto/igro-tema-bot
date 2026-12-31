@@ -1,41 +1,41 @@
 [
  {
-  "key": "gp-3676",
+  "at": 1798738671,
+  "t": "payday3",
+  "title": "PAYDAY 3",
   "kind": "free",
-  "store": "itch.io",
-  "title": "Dire Echo (itchio)",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $5.99.",
-  "url": "https://www.gamerpower.com/open/dire-echo-itchio-giveaway",
-  "image": "https://www.gamerpower.com/offers/1b/6a27eafa35794.jpg",
+  "store": "Epic Games",
+  "url": "https://www.gamerpower.com/open/payday-3-epic-games-giveaway",
   "price": "Бесплатно",
-  "expires": 1798761540,
+  "expires": 1799366340,
   "priority": 92,
-  "found": 1798597649
+  "image": "https://www.gamerpower.com/offers/1b/6b367c9252a53.jpg",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $29.99."
  },
  {
-  "at": 1798630088,
-  "t": "создателиatomrpg2планируютоткрытьраннийдоступдлявсехигроковв",
-  "title": "Создатели ATOM RPG 2 планируют открыть ранний доступ для всех игроков в апреле",
+  "at": 1798738731,
+  "t": "открытаябетафанатскойонлайнrpgпоharrypotterandthechamberofse",
+  "title": "Открытая бета фанатской онлайн-RPG по Harry Potter and the Chamber of Secrets 2002 года стартует 31 декабря",
   "kind": "beta",
   "store": null,
-  "url": "https://www.igromania.ru/news/171099/sozdateli-atom-rpg-2-planiruyut-otkryit-rannij-dostup-dlya-vseh-igrokov-v-aprele/",
+  "url": "https://www.playground.ru/harry_potter_and_the_chamber_of_secrets/news/otkrytaya_beta_fanatskoj_onlajn_rpg_po_harry_potter_and_the_chamber_of_secrets_2002_goda_startuet_31_dekabrya-1904789#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "price": null,
-  "expires": 1798802822,
+  "expires": 1798845929,
   "priority": 70,
-  "image": "https://newcdn.igromania.ru//r/60e6199856a24c14c9846659f67a598d/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/30/1dae4382-8a2a-4238-bc64-330629dfca1e.jpg",
-  "text": "Создатели ролевого экшена с глубоким сюжетом ATOM RPG 2 рассказали о сроках запуска раннего доступа."
+  "image": "https://i.playground.ru/e/JhYqZFnFMbdssn2eY7ZRqQ.jpeg",
+  "text": "Энтузиасты представили геймплейный трейлер Staircase 143 - неофициальной многопользовательской социальной RPG, созданной на базе ПК-версии Harry Potter and the Chamber of Secrets от KnowWonder и Electronic Arts, вышедшей в 2002 году. Открытое бета-тестирование проекта стартует..."
  },
  {
-  "at": 1798630149,
-  "t": "whiskerroamdesktopcat",
-  "title": "WhiskerRoam: Desktop Cat",
+  "at": 1798738792,
+  "t": "karnagethelegendgrows",
+  "title": "Karnage: The Legend Grows",
   "kind": "release",
   "store": "Steam",
-  "url": "https://store.steampowered.com/app/5668090/",
-  "price": "195 ₽",
-  "expires": 1798889219,
+  "url": "https://store.steampowered.com/app/4713320/",
+  "price": "200 ₽",
+  "expires": 1798997864,
   "priority": 60,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668090/94d51313344932cb5277fd2a71bda52be33d3b4c/header.jpg?t=1798625197",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4713320/2912daf3a23b4095293d87b018c0b1be1f7135ba/header.jpg?t=1798737822",
   "text": "Новинка уже доступна."
  }
 ]
