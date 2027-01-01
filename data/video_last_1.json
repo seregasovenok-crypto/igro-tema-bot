@@ -1,41 +1,41 @@
 [
  {
-  "at": 1798812866,
-  "t": "assassinatcrimsonkeep",
-  "title": "Assassin at Crimson Keep",
+  "key": "gp-3924",
   "kind": "free",
-  "store": "itch.io",
-  "url": "https://www.gamerpower.com/open/assassin-at-crimson-keep",
+  "store": "Epic Games",
+  "title": "Mark of the Deep (Mobile)",
+  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $19.99.",
+  "url": "https://www.gamerpower.com/open/mark-of-the-deep-mobile-epic-games-giveaway",
+  "image": "https://www.gamerpower.com/offers/1b/6b3683c6f3c55.jpg",
   "price": "Бесплатно",
-  "expires": 1799193599,
+  "expires": 1799366340,
   "priority": 92,
-  "image": "https://www.gamerpower.com/offers/1b/62e41a3c35b09.jpg",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $4.99."
+  "found": 1798738664
  },
  {
-  "at": 1798812927,
-  "t": "hawthornполучитпрологвраннемдоступе21январяразработчикиготов",
-  "title": "Hawthorn получит пролог в раннем доступе 21 января — разработчики готовят новые анонсы",
+  "key": "rss-https://www.goha.ru/mod-freedom-arrow-dlya-broken-arrow-otkryl-beta-test-s-armiej-kitaya-i-botom-deepseek-la5Zwp",
   "kind": "beta",
   "store": null,
-  "url": "https://www.goha.ru/hawthorn-poluchit-prolog-v-rannem-dostupe-21-yanvarya-razrabotchiki-gotovyat-novye-anonsy-doKrG6",
+  "title": "Мод Freedom Arrow для Broken Arrow открыл бета-тест с армией Китая и ботом DeepSeek",
+  "text": "Для Broken Arrow стартовала открытая бета мода Freedom Arrow, который опередил планы Steel Balalaika и Slitherine по вводу Китая (официальное дополнение ждут не раньше конца 2027 или начала 2028 года). Читать дальше →",
+  "url": "https://www.goha.ru/mod-freedom-arrow-dlya-broken-arrow-otkryl-beta-test-s-armiej-kitaya-i-botom-deepseek-la5Zwp",
+  "image": "https://images.goha.ru/E:C7/Mw/lXrPMUDa3R.jpg",
   "price": null,
   "expires": 1798985664,
   "priority": 70,
-  "image": "https://images.goha.ru/E:Mb/qk/ura0Uu5Ama.jpg",
-  "text": "Создатели уютной приключенческой игры Hawthorn поздравили сообщество с наступающим Новым годом и поблагодарили игроков за поддержку. Небольшая независимая команда также напомнила о ближайшем этапе развития проекта и пообещала поделиться новыми новостями уже в январе. Читать дальше →"
+  "found": 1798812833
  },
  {
-  "at": 1798812987,
-  "t": "eurekaspuffkitty",
-  "title": "Eureka's Puff Kitty",
+  "key": "steam-release-4713090",
   "kind": "release",
   "store": "Steam",
-  "url": "https://store.steampowered.com/app/5268510/",
-  "price": "450 ₽",
+  "title": "ai.ai",
+  "text": "Новинка уже доступна.",
+  "url": "https://store.steampowered.com/app/4713090/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4713090/713376255e92e6c6972ae594c34d00debaa9cd3f/header.jpg?t=1798809145",
+  "price": "395 ₽",
   "expires": 1799072034,
   "priority": 60,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5268510/227abba60aa8ccd46c4dbb5020230b8040824483/header.jpg?t=1798809863",
-  "text": "Новинка уже доступна."
+  "found": 1798812833
  }
 ]

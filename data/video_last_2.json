@@ -1,41 +1,41 @@
 [
  {
-  "at": 1798738671,
-  "t": "payday3",
-  "title": "PAYDAY 3",
-  "kind": "free",
-  "store": "Epic Games",
-  "url": "https://www.gamerpower.com/open/payday-3-epic-games-giveaway",
-  "price": "Бесплатно",
-  "expires": 1799366340,
-  "priority": 92,
-  "image": "https://www.gamerpower.com/offers/1b/6b367c9252a53.jpg",
-  "text": "Раздают бесплатно, игра остаётся навсегда. Обычно стоит $29.99."
- },
- {
-  "at": 1798738731,
-  "t": "открытаябетафанатскойонлайнrpgпоharrypotterandthechamberofse",
-  "title": "Открытая бета фанатской онлайн-RPG по Harry Potter and the Chamber of Secrets 2002 года стартует 31 декабря",
+  "key": "rss-https://www.goha.ru/misa-online-otkrytoe-beta-testirovanie-mmorpg-nachnetsya-8-yanvarya-lOmpeE",
   "kind": "beta",
   "store": null,
-  "url": "https://www.playground.ru/harry_potter_and_the_chamber_of_secrets/news/otkrytaya_beta_fanatskoj_onlajn_rpg_po_harry_potter_and_the_chamber_of_secrets_2002_goda_startuet_31_dekabrya-1904789#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title": "Misa Online: открытое бета-тестирование MMORPG начнется 8 января",
+  "text": "В трейлере показали поселение на воде, бой на круглой арене и большую огненную птицу. В Steam дата выхода игры пока не объявлена. Читать дальше →",
+  "url": "https://www.goha.ru/misa-online-otkrytoe-beta-testirovanie-mmorpg-nachnetsya-8-yanvarya-lOmpeE",
+  "image": "https://images.goha.ru/E:Mq/Pl/psoZNbtgTb.jpg",
   "price": null,
-  "expires": 1798845929,
+  "expires": 1798930704,
   "priority": 70,
-  "image": "https://i.playground.ru/e/JhYqZFnFMbdssn2eY7ZRqQ.jpeg",
-  "text": "Энтузиасты представили геймплейный трейлер Staircase 143 - неофициальной многопользовательской социальной RPG, созданной на базе ПК-версии Harry Potter and the Chamber of Secrets от KnowWonder и Electronic Arts, вышедшей в 2002 году. Открытое бета-тестирование проекта стартует..."
+  "found": 1798757897
  },
  {
-  "at": 1798738792,
-  "t": "karnagethelegendgrows",
-  "title": "Karnage: The Legend Grows",
+  "key": "steam-release-4845440",
   "kind": "release",
   "store": "Steam",
-  "url": "https://store.steampowered.com/app/4713320/",
-  "price": "200 ₽",
-  "expires": 1798997864,
+  "title": "Upscale Video Photo Image - Huiyu AI",
+  "text": "Новинка уже доступна.",
+  "url": "https://store.steampowered.com/app/4845440/",
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4845440/5766d5cd6b7cc52cc33fd340e60e05027f032764/header.jpg?t=1798808267",
+  "price": "196 ₽",
+  "expires": 1799072034,
   "priority": 60,
-  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4713320/2912daf3a23b4095293d87b018c0b1be1f7135ba/header.jpg?t=1798737822",
-  "text": "Новинка уже доступна."
+  "found": 1798812833
+ },
+ {
+  "key": "rss-https://www.goha.ru/kooperativnyj-ekstrakshen-gravebound-dobralsya-do-polnocennogo-reliza-lb2V8Y",
+  "kind": "news",
+  "store": null,
+  "title": "Кооперативный экстракшен Gravebound добрался до полноценного релиза",
+  "text": "Постапокалиптическая охота за добычей вышла на новый этап: Gravebound официально покинула ранний доступ и добралась до версии 1.0. Разработчики поблагодарили игроков за помощь в тестировании и подтвердили, что развитие проекта на этом не закончится. Читать дальше →",
+  "url": "https://www.goha.ru/kooperativnyj-ekstrakshen-gravebound-dobralsya-do-polnocennogo-reliza-lb2V8Y",
+  "image": "https://images.goha.ru/E:Ca/OV/tAoPGWsJ8r.jpg",
+  "price": null,
+  "expires": 1798985664,
+  "priority": 55,
+  "found": 1798812833
  }
 ]
